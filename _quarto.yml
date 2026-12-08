@@ -1,0 +1,25 @@
+project:
+  type: book
+  output-dir: docs
+
+book:
+  title: "Research Methods"
+  reader-mode: true
+
+  page-footer:
+    left: |
+      Research Methods was written by Jacob T.N. Young.
+
+  chapters:
+    - index.qmd
+
+format:
+  html:
+    theme:
+      - cosmo
+      - crj-302-textbook.scss
+    code-link: true
+    author-meta: "Jacob T.N. Young"
+    callout-appearance: simple
+
+editor: source
