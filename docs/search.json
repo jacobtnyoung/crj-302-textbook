@@ -2,7 +2,7 @@
   {
     "objectID": "index.html",
     "href": "index.html",
-    "title": "Research Methods",
+    "title": "Research Methods Course Notes",
     "section": "",
     "text": "Preface\nStatistics is an essential part of understanding crime, justice, and the institutions created to respond to them. Claims about crime rates, disparities, program effectiveness, public opinion, and system performance all rely on data. To evaluate those claims, students need more than formulas: they need to understand where data come from, what statistical results mean, and what conclusions the evidence can support.\nThis book was created as an accessible introduction to statistics for students of criminology and criminal justice. It emphasizes statistical reasoning, interpretation, and application. Mathematical notation and calculation are included when they help explain an idea, but the main goal is to help students use statistics thoughtfully and communicate conclusions clearly.",
     "crumbs": [
@@ -12,7 +12,7 @@
   {
     "objectID": "index.html#what-this-book-covers",
     "href": "index.html#what-this-book-covers",
-    "title": "Research Methods",
+    "title": "Research Methods Course Notes",
     "section": "What This Book Covers",
     "text": "What This Book Covers\nThe book is organized in three parts. Part I: Understanding and Describing Data introduces the foundations of statistical reasoning. It examines how questions become data, how concepts are measured, and how distributions can be organized and displayed. It also introduces measures of central tendency and variation, which summarize what is typical in a distribution and how much observations differ from one another.\nPart II: Statistical Inference explains how researchers use samples to learn about larger populations. It introduces probability, the normal distribution, sampling distributions, estimation, confidence intervals, and hypothesis testing. The final chapters apply these ideas using the t distribution to evaluate one mean and to compare two means.\nPart III: Examining Relationships turns from individual variables and group means to relationships between variables. It introduces bivariate tables and conditional proportions, uses the chi-square test to evaluate relationships between categorical variables, and uses scatterplots and correlation to examine relationships between quantitative variables.\nTogether, the three parts move from describing the data we have, to evaluating what a sample may tell us about a broader population, to examining how variables are related. Throughout the book, examples are drawn from criminal justice settings so that statistical ideas remain connected to substantive questions.",
     "crumbs": [
@@ -22,161 +22,11 @@
   {
     "objectID": "index.html#how-to-use-this-book",
     "href": "index.html#how-to-use-this-book",
-    "title": "Research Methods",
+    "title": "Research Methods Course Notes",
     "section": "How to Use This Book",
     "text": "How to Use This Book\nThe chapters build on one another, so they are best read in order. As you work through each chapter:\n\nBegin with the opening question and learning objectives. They identify the main ideas you should be able to explain or apply.\nWork through the examples rather than reading past them. Pause before each solution and try to determine what you would do next.\nUse the Check Your Understanding questions to make sure the central ideas are clear before continuing.\nComplete the Test Your Knowledge exercises without looking at the answers first. The answer explanations are designed to help you identify and correct misunderstandings.\nUse the Data Investigation activities to practice connecting statistical concepts to real data and research decisions.\nReview the chapter summary and key terms before moving on. If a term is unfamiliar, return to the section where it was introduced.\n\nThe appendices provide the standard normal, t, and chi-square tables used in Parts II and III. You do not need to memorize these tables. Instead, practice identifying the correct table, locating the appropriate value, and explaining how that value contributes to a statistical conclusion.\nStatistics becomes easier through repeated practice. Focus first on the question being asked, the meaning of the variables, and the conclusion the analysis is intended to support. Calculations matter, but a correct calculation is useful only when it is paired with careful interpretation.\nThe aim of this book is not simply to teach a collection of statistical procedures. It is to help you become a more careful reader, user, and evaluator of evidence in criminology and criminal justice.",
     "crumbs": [
       "Preface"
-    ]
-  },
-  {
-    "objectID": "chapter-02-purpose-theory-units.html",
-    "href": "chapter-02-purpose-theory-units.html",
-    "title": "2  Research Purposes, Theory, and Units of Analysis",
-    "section": "",
-    "text": "2.1 The Question\nWhen police departments began introducing body-worn cameras, the technology was often described as a way to make police–citizen encounters more transparent. Department leaders saw cameras as a way to document encounters, respond to complaints, and collect evidence. But cameras would not accomplish those goals if officers did not see them as useful—or did not use them.\nThe two studies we have discussed examine body-worn cameras from different angles. In The Impact of On-Officer Video Cameras on Police–Citizen Contacts, Justin Ready and I asked whether assigning cameras to officers changed outcomes during police–citizen encounters, such as stop-and-frisks, citations, and arrests [@readyyoung2015impact]. This was primarily an evaluative question: did the camera program affect the outcomes it was intended to influence?\nIn “Diffusion of Ideas and Technology,” we asked a different question: where do officers’ views of a new technology come from? We examined whether officers’ shared work experiences and social connections were related to how they viewed cameras [@youngready2015diffusion]. This was primarily an explanatory question because it focused on how officers’ views might develop. Together, the studies show how researchers can investigate the same technology while pursuing different research purposes.\nThis chapter introduces three decisions that help shape a research study:\nWe will use the camera study to see how these decisions fit into the larger research process.",
-    "crumbs": [
-      "<span class='chapter-number'>2</span>  <span class='chapter-title'>Research Purposes, Theory, and Units of Analysis</span>"
-    ]
-  },
-  {
-    "objectID": "chapter-02-purpose-theory-units.html#the-question",
-    "href": "chapter-02-purpose-theory-units.html#the-question",
-    "title": "2  Research Purposes, Theory, and Units of Analysis",
-    "section": "",
-    "text": "NoteCentral question\n\n\n\nWhy do some officers see body-worn cameras as useful while others do not?\n\n\n\n\n\n\n\nPurpose: What is the study trying to accomplish?\nTheory: What explanation guides the study?\nUnit of analysis: What people, events, or other entities does the study examine?",
-    "crumbs": [
-      "<span class='chapter-number'>2</span>  <span class='chapter-title'>Research Purposes, Theory, and Units of Analysis</span>"
-    ]
-  },
-  {
-    "objectID": "chapter-02-purpose-theory-units.html#what-you-will-learn",
-    "href": "chapter-02-purpose-theory-units.html#what-you-will-learn",
-    "title": "2  Research Purposes, Theory, and Units of Analysis",
-    "section": "2.2 What You Will Learn",
-    "text": "2.2 What You Will Learn\nAfter completing this chapter, you should be able to:\n\nDistinguish among exploratory, descriptive, explanatory, predictive, and evaluative research purposes.\nExplain how theory helps researchers describe and explain patterns.\nDescribe how a theoretical explanation can lead to research questions and expectations.\nDefine a unit of analysis and distinguish it from a source of data or observation.\nIdentify the purpose, theoretical ideas, and units of analysis in a published study.\nExplain how the first and second parts of this book connect.",
-    "crumbs": [
-      "<span class='chapter-number'>2</span>  <span class='chapter-title'>Research Purposes, Theory, and Units of Analysis</span>"
-    ]
-  },
-  {
-    "objectID": "chapter-02-purpose-theory-units.html#from-an-interest-to-a-study",
-    "href": "chapter-02-purpose-theory-units.html#from-an-interest-to-a-study",
-    "title": "2  Research Purposes, Theory, and Units of Analysis",
-    "section": "2.3 From an Interest to a Study",
-    "text": "2.3 From an Interest to a Study\nA research project often begins with an interest, a puzzle, or something that seems worth understanding. That starting point is important, but it is not yet a research plan. Researchers need to clarify what they want to learn, what ideas can help explain it, and what evidence could help them answer their question.\nThe process is not a straight line. The question may change as researchers learn more. A theory may lead to new questions. A proposed measure may not capture the concept well. The evidence may suggest that an assumption should be reconsidered.\nThe figure below gives a roadmap for this book. Part I develops a researchable question and plans what evidence would be useful. Part II examines how different methods can investigate that same question. The process ends with conclusions, but those conclusions may also lead researchers to ask new questions.\n\n\n\n\n\n\n\nflowchart TD\n    A[\"An observation or problem\"] --&gt; B[\"A researchable question\"]\n\n    subgraph P1[\"Part I: Build the question\"]\n        direction LR\n        C[\"Purpose and theory\"] --&gt; D[\"Relationships and concepts\"]\n        D --&gt; E[\"Define and measure concepts\"]\n        E --&gt; F[\"Reliability, validity, population, and sample\"]\n    end\n\n    subgraph P2[\"Part II: Investigate the question\"]\n        direction LR\n        G[\"Study the same question using different methods&lt;br/&gt;Surveys, experiments, interviews, observation,&lt;br/&gt;administrative and network data, content analysis, and more\"]\n        G --&gt; H[\"Compare the evidence each method produces\"]\n    end\n\n    B --&gt; P1\n    P1 --&gt; P2\n    P2 --&gt; I[\"Draw conclusions and identify what remains uncertain\"]\n\n    classDef endpoint fill:#ffffff,stroke:#52677a,stroke-width:1.5px,color:#1b2e40;\n    classDef stage fill:#ffffff,stroke:#8292a2,stroke-width:1px,color:#1b2e40;\n\n    class A,B,I endpoint;\n    class C,D,E,F,G,H stage;\n    class C purpose_theory;\n    class D relationships_concepts;\n\n    style P1 fill:#f4f7fa,stroke:#52677a,stroke-width:1.5px,color:#1b2e40;\n    style P2 fill:#f4f7fa,stroke:#52677a,stroke-width:1.5px,color:#1b2e40;\n\n\n\n\n\n\n\nThe boxes show the two large movements of the book. Part I asks what a question means, what ideas or relationships it involves, and what evidence could address it. Part II asks how researchers can use different methods to study that question—and what each method can and cannot show. The highlighted step shows where we are now.",
-    "crumbs": [
-      "<span class='chapter-number'>2</span>  <span class='chapter-title'>Research Purposes, Theory, and Units of Analysis</span>"
-    ]
-  },
-  {
-    "objectID": "chapter-02-purpose-theory-units.html#research-has-different-purposes",
-    "href": "chapter-02-purpose-theory-units.html#research-has-different-purposes",
-    "title": "2  Research Purposes, Theory, and Units of Analysis",
-    "section": "2.4 Research Has Different Purposes",
-    "text": "2.4 Research Has Different Purposes\nResearchers can study the same topic for different reasons. The purpose of a study describes what the researcher hopes to learn. Five common purposes are exploratory, descriptive, explanatory, predictive, and evaluative.\n\n\n\n\n\n\n\n\nResearch purpose\nWhat the researcher wants to learn\nExample about body-worn cameras\n\n\n\n\nExploratory\nWhat is happening, or what questions should be asked?\nHow do officers describe their experiences with cameras?\n\n\nDescriptive\nWhat are the characteristics or patterns of a situation?\nHow many officers activate their cameras during recorded encounters?\n\n\nExplanatory\nWhy or how does a pattern occur?\nAre officers’ views related to the views of officers with whom they work?\n\n\nPredictive\nWhat is likely to happen under particular conditions?\nWhich officers are most likely to activate cameras during encounters?\n\n\nEvaluative\nIs a program or policy accomplishing its intended goals?\nDoes a camera program change police–citizen encounters or improve documentation?\n\n\n\nThese categories can overlap. A study may describe a pattern as it tries to explain it. An evaluation may examine both outcomes and the reasons a program succeeds or struggles. The categories help us identify a study’s main aim; they do not force every project into only one box.\nThe two studies discussed above illustrate different purposes. The body-camera outcomes study was primarily evaluative: it examined whether assigning cameras to officers was related to several outcomes during police–citizen contacts. The camera-network study was primarily explanatory: it examined whether officers’ shared work experiences and social connections were related to how they viewed cameras.\nThis distinction matters because research purpose is not the same as research method. “Explanatory” tells us what the researchers want to learn. It does not tell us whether they will use a survey, an experiment, interviews, or another method.\n\n\n\n\n\n\nTipQuick Learning Check\n\n\n\nMatch each research question with its primary purpose. Use each purpose once.\nResearch purposes\n\nA. Exploratory\nB. Descriptive\nC. Explanatory\nD. Predictive\nE. Evaluative\n\nResearch questions\n\nHow do officers describe the reasons they find body-worn cameras useful, intrusive, or both?\nWhat proportion of officers in a department view body-worn cameras as legitimate?\nAre officers’ views of cameras related to the views of officers with whom they share work incidents?\nWhich officers are most likely to activate their cameras during an encounter?\nDid introducing body-worn cameras change what happened during police–citizen encounters?\n\n\n\n\n\n\n\nNoteCheck your answers\n\n\n\n\n\n\nA. Exploratory — The question examines an issue to develop understanding and identify ideas for further study.\nB. Descriptive — The question asks how common a particular view is.\nC. Explanatory — The question examines a relationship that may help explain officers’ views.\nD. Predictive — The question asks which officers are likely to show a particular outcome.\nE. Evaluative — The question assesses whether a program or policy changed an intended outcome.",
-    "crumbs": [
-      "<span class='chapter-number'>2</span>  <span class='chapter-title'>Research Purposes, Theory, and Units of Analysis</span>"
-    ]
-  },
-  {
-    "objectID": "chapter-02-purpose-theory-units.html#theory-offers-an-explanation",
-    "href": "chapter-02-purpose-theory-units.html#theory-offers-an-explanation",
-    "title": "2  Research Purposes, Theory, and Units of Analysis",
-    "section": "2.5 Theory Offers an Explanation",
-    "text": "2.5 Theory Offers an Explanation\nA theory is an organized explanation of why or how a pattern occurs. Theories connect ideas and help researchers develop expectations about what they may observe.\nTheory does not mean a guess. A theory gives researchers a way to reason from an explanation to evidence. If a theory proposes that people’s views develop partly through their interactions with others, researchers can ask what pattern they would expect to see among people who interact frequently.\nThe camera study drew on ideas about technology, police culture, framing, and legitimacy. These ideas help explain why a department’s leaders and patrol officers might view the same technology differently.\nA frame is a way of interpreting an issue. An officer might see a camera as a useful tool for documenting an encounter or protecting the officer from a false complaint. Another officer might see it as unnecessary monitoring or as a limit on discretion. The technology is the same, but the meaning officers assign to it can differ.\nThe study also examined pragmatic legitimacy: whether officers saw cameras as reasonable and useful for achieving practical goals. If officers believed cameras could help them do their work, they might be more likely to regard the technology as legitimate and to use it.\nThe researchers proposed that officers’ views could develop through shared work experiences. Officers who participate in the same incidents have opportunities to discuss what happened and whether a camera would have been useful. Those exchanges may help shape how they understand the technology.\nIn simplified terms, the study’s theoretical expectation was:\n\nShared work experiences can connect officers and provide opportunities to exchange views. Those shared views may be related to whether officers consider cameras legitimate and use them.\n\nA theory helps researchers decide which relationships to examine. It also helps them explain why those relationships might occur. The evidence can support, challenge, or lead researchers to revise an explanation; a single study does not prove a theory once and for all.\n\n\n\n\n\n\nImportantTheory connects ideas to evidence\n\n\n\nA theory helps researchers explain why a pattern might occur. It also helps them decide what relationships to examine and what evidence could provide a test of the explanation.",
-    "crumbs": [
-      "<span class='chapter-number'>2</span>  <span class='chapter-title'>Research Purposes, Theory, and Units of Analysis</span>"
-    ]
-  },
-  {
-    "objectID": "chapter-02-purpose-theory-units.html#what-is-the-unit-of-analysis",
-    "href": "chapter-02-purpose-theory-units.html#what-is-the-unit-of-analysis",
-    "title": "2  Research Purposes, Theory, and Units of Analysis",
-    "section": "2.6 What Is the Unit of Analysis?",
-    "text": "2.6 What Is the Unit of Analysis?\nA study needs to make clear what it is studying. The unit of analysis is the person, group, event, organization, document, or other entity about which researchers want to draw conclusions.\nA common source of confusion is the difference between the unit of analysis and the data researchers collect. Researchers may collect several kinds of information, and those observations may not all be the same as the unit they want to understand.\n\n\n\n\n\n\n\nPossible unit of analysis\nExample question\n\n\n\n\nPeople\nDo officers who share work incidents have similar views of cameras?\n\n\nGroups\nDo police squads differ in how they regard cameras?\n\n\nEvents\nAre cameras activated during particular kinds of police–citizen encounters?\n\n\nOrganizations\nDo departments with different camera policies use the technology differently?\n\n\nDocuments or media\nHow do police departments describe cameras in public policy documents?\n\n\n\nIn the network analysis, the researchers were interested in officers: how officers’ views of camera legitimacy changed and whether those views were related to the views of officers with whom they shared incidents. An officer was therefore the main unit of analysis for that question.\nThe researchers also collected information about incidents. Field-contact forms documented what happened during police–citizen encounters, including whether an officer activated a camera. Those incident records helped researchers identify which officers shared incidents and examine camera activation.\nSo the study included information at more than one level:\n\nThe officer was the unit of analysis for questions about camera views and relationships among officers.\nThe incident was the unit for examining whether a camera was activated during a particular encounter.\nThe shared incident created a connection between officers in the network.\n\nThe unit of analysis depends on the question. If the question is whether officers who work together have similar views, the analysis focuses on officers and their relationships. If the question is whether cameras are activated during particular encounters, the analysis focuses on incidents.\n\n\n\n\n\n\nTipAsk what the conclusion is about\n\n\n\nTo identify a study’s unit of analysis, ask: What is the researcher trying to describe or explain? The answer may be a person, group, event, organization, or something else.",
-    "crumbs": [
-      "<span class='chapter-number'>2</span>  <span class='chapter-title'>Research Purposes, Theory, and Units of Analysis</span>"
-    ]
-  },
-  {
-    "objectID": "chapter-02-purpose-theory-units.html#working-through-the-research-process",
-    "href": "chapter-02-purpose-theory-units.html#working-through-the-research-process",
-    "title": "2  Research Purposes, Theory, and Units of Analysis",
-    "section": "2.7 Working Through the Research Process",
-    "text": "2.7 Working Through the Research Process\nThe roadmap in the figure gives us a way to locate each part of the study. We can trace the project from its starting puzzle to the evidence and conclusions.\n\n\n\n\n\n\n\nStage in the roadmap\nHow the camera-network study fits\n\n\n\n\nAn observation or problem\nPolice departments were adopting cameras, but leaders and patrol officers did not necessarily see the technology in the same way.\n\n\nA researchable question\nWhere do officers’ views of a new technology come from? More specifically, are officers’ views related to the views of officers with whom they share work incidents?\n\n\nPurpose and theory\nThe study’s main purpose was explanatory. Ideas about framing, legitimacy, police culture, and social interaction suggested that officers’ views might develop through shared experiences.\n\n\nRelationships, concepts, and units\nThe study examined the relationship between officers’ shared-incident connections and their views of camera legitimacy. Officers were the main unit of analysis for this network question; incidents supplied information about their connections and camera use.\n\n\nResearch design and evidence\nThe study included 100 officers in a large southwestern police department. Fifty officers were assigned to wear cameras; 50 served as a comparison group. Of the 50 in the camera group, 25 volunteered and 25 were randomly assigned. The comparison officers were matched to the camera group on characteristics such as age, race, gender, and patrol assignment.\n\n\nMethods and analysis\nOfficers completed surveys at two points in time. Field-contact forms documented 2,202 incidents over four months. The researchers used shared incidents to examine whether officers’ views were related to the views of other officers in their work network.\n\n\nConclusions and limits\nOfficers’ views of camera legitimacy were related to the views of officers in their shared-incident network, though the relationship was small. Officers’ views changed little simply because they had firsthand camera experience. The study suggests that social connections may matter, but it does not establish that those connections alone caused views to change.\n\n\n\nThis study also shows why a research question must be distinguished from the methods used to answer it. Its main question concerned where officers’ views came from. To investigate that question, the researchers used officer surveys, incident records, and information about shared work experiences. Later chapters will look more closely at surveys, experiments, and network data.\nThe study’s design also needs careful description. The authors characterized it as a quasi-experimental evaluation. Half of the camera group volunteered, while the other half were randomly assigned; comparison officers were matched to the camera group. This combination matters when interpreting what the study can tell us about camera assignment and officers’ views.\nThe study found a small relationship between officers’ views and the views of officers with whom they shared incidents. That finding is consistent with the idea that social interaction may help shape views. But the study was conducted in one department over a limited period. Other departments, policies, or work conditions might produce different patterns. And because officers were connected through shared incidents, the observed relationship does not by itself prove that one officer changed another officer’s mind.\nThe findings also raise a practical question: if officers’ views can spread through work relationships, might the way cameras are introduced affect how quickly they are accepted? The authors discussed the possibility of distributing early camera users across the department so more officers could encounter them in shared work. That is an implication to consider, not a rule that the study can establish for every department.",
-    "crumbs": [
-      "<span class='chapter-number'>2</span>  <span class='chapter-title'>Research Purposes, Theory, and Units of Analysis</span>"
-    ]
-  },
-  {
-    "objectID": "chapter-02-purpose-theory-units.html#check-your-understanding",
-    "href": "chapter-02-purpose-theory-units.html#check-your-understanding",
-    "title": "2  Research Purposes, Theory, and Units of Analysis",
-    "section": "2.8 Check Your Understanding",
-    "text": "2.8 Check Your Understanding\n\nA researcher asks, “How many officers in this department support body-worn cameras?” What is the primary purpose of this question?\nA researcher asks, “Are officers who share more incidents more likely to see cameras as legitimate?” Is this primarily descriptive or explanatory?\nIf the researcher wants to draw conclusions about officers’ views, what is the unit of analysis?\nIf the researcher examines camera activation during individual encounters, what is the unit of analysis?\nWhy does a relationship between officers’ views and their network connections not automatically prove that one officer influenced another?\n\n\n\n\n\n\n\nNoteCheck your answers\n\n\n\n\n\n\nIt is primarily descriptive because it asks how common a view is.\nIt is primarily explanatory because it examines a relationship that may help explain officers’ views.\nThe unit of analysis is the officer.\nThe unit of analysis is the incident or encounter.\nOfficers may be similar for other reasons, or they may select into work relationships with people who already share their views. A relationship in the data is evidence to examine, but it does not by itself establish the cause.",
-    "crumbs": [
-      "<span class='chapter-number'>2</span>  <span class='chapter-title'>Research Purposes, Theory, and Units of Analysis</span>"
-    ]
-  },
-  {
-    "objectID": "chapter-02-purpose-theory-units.html#test-your-knowledge-who-or-what-is-being-studied",
-    "href": "chapter-02-purpose-theory-units.html#test-your-knowledge-who-or-what-is-being-studied",
-    "title": "2  Research Purposes, Theory, and Units of Analysis",
-    "section": "2.9 Test Your Knowledge: Who or What Is Being Studied?",
-    "text": "2.9 Test Your Knowledge: Who or What Is Being Studied?\n\n2.9.1 The Scenario\nA researcher wants to know whether officers who work together are more likely to support a new department policy. The researcher surveys officers and uses schedules to identify which officers worked the same shifts. A second researcher wants to know whether the policy changes what happens during police–citizen encounters.\n\n\n2.9.2 Your Task\n\nWhat is the unit of analysis in the first researcher’s main question?\nWhat information helps identify the relationships among officers?\nWhat is the likely unit of analysis in the second researcher’s question?\nHow do the two questions differ in purpose?\nWhat additional evidence might help explain why officers support or oppose the policy?\n\n\n\n\n\n\n\nNoteReview the answers\n\n\n\n\n\n\nThe first researcher’s unit of analysis is the officer.\nWork schedules identify which officers worked together and therefore may have had opportunities to interact.\nThe second researcher’s unit of analysis is likely the encounter, because the question asks what happens during police–citizen encounters.\nThe first question is primarily explanatory because it examines whether officer relationships are related to policy support. The second is evaluative because it asks whether the policy changes outcomes.\nInterviews, open-ended survey responses, observations, or documents about the policy could help researchers understand the reasons behind officers’ views.",
-    "crumbs": [
-      "<span class='chapter-number'>2</span>  <span class='chapter-title'>Research Purposes, Theory, and Units of Analysis</span>"
-    ]
-  },
-  {
-    "objectID": "chapter-02-purpose-theory-units.html#data-investigation-find-the-unit",
-    "href": "chapter-02-purpose-theory-units.html#data-investigation-find-the-unit",
-    "title": "2  Research Purposes, Theory, and Units of Analysis",
-    "section": "2.10 Data Investigation: Find the Unit",
-    "text": "2.10 Data Investigation: Find the Unit\nChoose a published criminology, criminal justice, or social science study. Look at its research question and the description of its data.\n\nWhat is the study trying to understand?\nWhat is its main unit of analysis?\nWhat information did researchers collect?\nAre the data records the same as the unit of analysis? Explain.\nWhat is the study’s main purpose: exploratory, descriptive, explanatory, predictive, evaluative, or a combination?",
-    "crumbs": [
-      "<span class='chapter-number'>2</span>  <span class='chapter-title'>Research Purposes, Theory, and Units of Analysis</span>"
-    ]
-  },
-  {
-    "objectID": "chapter-02-purpose-theory-units.html#project-connection-clarify-your-question",
-    "href": "chapter-02-purpose-theory-units.html#project-connection-clarify-your-question",
-    "title": "2  Research Purposes, Theory, and Units of Analysis",
-    "section": "2.11 Project Connection: Clarify Your Question",
-    "text": "2.11 Project Connection: Clarify Your Question\nReturn to the question you began developing in Chapter 1. You may choose a criminological topic or another topic you are curious about.\n\nWhat is the main purpose of your question?\nWhat explanation or theory might help you think about it?\nWhat relationship, if any, are you trying to understand?\nWhat is the unit of analysis: people, groups, events, organizations, documents, or something else?\nDoes the question focus on one unit of analysis, or are you asking about more than one?\nWhat kind of evidence might help answer it?\n\nYou do not need to settle every decision now. As you move through this book, you will refine your question and consider how different methods could provide different kinds of evidence.",
-    "crumbs": [
-      "<span class='chapter-number'>2</span>  <span class='chapter-title'>Research Purposes, Theory, and Units of Analysis</span>"
-    ]
-  },
-  {
-    "objectID": "chapter-02-purpose-theory-units.html#looking-ahead",
-    "href": "chapter-02-purpose-theory-units.html#looking-ahead",
-    "title": "2  Research Purposes, Theory, and Units of Analysis",
-    "section": "2.12 Looking Ahead",
-    "text": "2.12 Looking Ahead\nA research question often contains a relationship between ideas. Before researchers can measure or study that relationship, they need to identify its concepts and decide what those concepts mean. The next chapter focuses on relationships and concepts.",
-    "crumbs": [
-      "<span class='chapter-number'>2</span>  <span class='chapter-title'>Research Purposes, Theory, and Units of Analysis</span>"
-    ]
-  },
-  {
-    "objectID": "chapter-02-purpose-theory-units.html#chapter-summary",
-    "href": "chapter-02-purpose-theory-units.html#chapter-summary",
-    "title": "2  Research Purposes, Theory, and Units of Analysis",
-    "section": "2.13 Chapter Summary",
-    "text": "2.13 Chapter Summary\n\nA research purpose describes what a study is trying to learn. Common purposes include exploratory, descriptive, explanatory, predictive, and evaluative.\nA single study may serve more than one purpose, but identifying its main purpose clarifies what kind of answer it seeks.\nTheory is an organized explanation of why or how a pattern occurs. It helps researchers identify relationships and develop expectations.\nThe camera-network study used ideas about technology, framing, legitimacy, police culture, and social interaction to examine where officers’ views might come from.\nThe unit of analysis is the person, group, event, organization, document, or other entity a researcher wants to describe or explain.\nA study may collect data at one level while drawing conclusions at another. The camera-network study used incident records to examine questions about officers and their relationships.\nPart I of this book builds a researchable question. Part II examines how different methods can investigate that same question.\nA relationship between two things does not by itself prove that one caused the other. Researchers must consider design, alternative explanations, and the limits of their evidence.",
-    "crumbs": [
-      "<span class='chapter-number'>2</span>  <span class='chapter-title'>Research Purposes, Theory, and Units of Analysis</span>"
-    ]
-  },
-  {
-    "objectID": "chapter-02-purpose-theory-units.html#key-terms",
-    "href": "chapter-02-purpose-theory-units.html#key-terms",
-    "title": "2  Research Purposes, Theory, and Units of Analysis",
-    "section": "2.14 Key Terms",
-    "text": "2.14 Key Terms\n\nExplanatory research: Research that examines why or how a pattern or relationship occurs.\nExploratory research: Research that examines a topic or problem to develop understanding and identify useful questions.\nDescriptive research: Research that describes the characteristics, frequency, or distribution of a phenomenon.\nEvaluative research: Research that assesses a program, policy, or intervention.\nPredictive research: Research that uses information to anticipate an outcome or pattern.\nPragmatic legitimacy: The perception that an action, policy, or technology is reasonable or acceptable because it serves practical goals.\nResearch purpose: What a study is trying to learn.\nTheory: An organized explanation of why or how a pattern occurs.\nUnit of analysis: The person, group, event, organization, document, or other entity about which a study seeks to draw conclusions.",
-    "crumbs": [
-      "<span class='chapter-number'>2</span>  <span class='chapter-title'>Research Purposes, Theory, and Units of Analysis</span>"
     ]
   },
   {
@@ -340,6 +190,156 @@
     ]
   },
   {
+    "objectID": "chapter-02-purpose-theory-units.html",
+    "href": "chapter-02-purpose-theory-units.html",
+    "title": "2  Research Purposes, Theory, and Units of Analysis",
+    "section": "",
+    "text": "2.1 The Question\nWhen police departments began introducing body-worn cameras, the technology was often described as a way to make police–citizen encounters more transparent. Department leaders saw cameras as a way to document encounters, respond to complaints, and collect evidence. But cameras would not accomplish those goals if officers did not see them as useful—or did not use them.\nThe two studies we have discussed examine body-worn cameras from different angles. In The Impact of On-Officer Video Cameras on Police–Citizen Contacts, Justin Ready and I asked whether assigning cameras to officers changed outcomes during police–citizen encounters, such as stop-and-frisks, citations, and arrests [@readyyoung2015impact]. This was primarily an evaluative question: did the camera program affect the outcomes it was intended to influence?\nIn “Diffusion of Ideas and Technology,” we asked a different question: where do officers’ views of a new technology come from? We examined whether officers’ shared work experiences and social connections were related to how they viewed cameras [@youngready2015diffusion]. This was primarily an explanatory question because it focused on how officers’ views might develop. Together, the studies show how researchers can investigate the same technology while pursuing different research purposes.\nThis chapter introduces three decisions that help shape a research study:\nWe will use the camera study to see how these decisions fit into the larger research process.",
+    "crumbs": [
+      "<span class='chapter-number'>2</span>  <span class='chapter-title'>Research Purposes, Theory, and Units of Analysis</span>"
+    ]
+  },
+  {
+    "objectID": "chapter-02-purpose-theory-units.html#the-question",
+    "href": "chapter-02-purpose-theory-units.html#the-question",
+    "title": "2  Research Purposes, Theory, and Units of Analysis",
+    "section": "",
+    "text": "NoteCentral question\n\n\n\nWhy do some officers see body-worn cameras as useful while others do not?\n\n\n\n\n\n\n\nPurpose: What is the study trying to accomplish?\nTheory: What explanation guides the study?\nUnit of analysis: What people, events, or other entities does the study examine?",
+    "crumbs": [
+      "<span class='chapter-number'>2</span>  <span class='chapter-title'>Research Purposes, Theory, and Units of Analysis</span>"
+    ]
+  },
+  {
+    "objectID": "chapter-02-purpose-theory-units.html#what-you-will-learn",
+    "href": "chapter-02-purpose-theory-units.html#what-you-will-learn",
+    "title": "2  Research Purposes, Theory, and Units of Analysis",
+    "section": "2.2 What You Will Learn",
+    "text": "2.2 What You Will Learn\nAfter completing this chapter, you should be able to:\n\nDistinguish among exploratory, descriptive, explanatory, predictive, and evaluative research purposes.\nExplain how theory helps researchers describe and explain patterns.\nDescribe how a theoretical explanation can lead to research questions and expectations.\nDefine a unit of analysis and distinguish it from a source of data or observation.\nIdentify the purpose, theoretical ideas, and units of analysis in a published study.\nExplain how the first and second parts of this book connect.",
+    "crumbs": [
+      "<span class='chapter-number'>2</span>  <span class='chapter-title'>Research Purposes, Theory, and Units of Analysis</span>"
+    ]
+  },
+  {
+    "objectID": "chapter-02-purpose-theory-units.html#from-an-interest-to-a-study",
+    "href": "chapter-02-purpose-theory-units.html#from-an-interest-to-a-study",
+    "title": "2  Research Purposes, Theory, and Units of Analysis",
+    "section": "2.3 From an Interest to a Study",
+    "text": "2.3 From an Interest to a Study\nA research project often begins with an interest, a puzzle, or something that seems worth understanding. That starting point is important, but it is not yet a research plan. Researchers need to clarify what they want to learn, what ideas can help explain it, and what evidence could help them answer their question.\nThe process is not a straight line. The question may change as researchers learn more. A theory may lead to new questions. A proposed measure may not capture the concept well. The evidence may suggest that an assumption should be reconsidered.\nThe figure below gives a roadmap for this book. Part I develops a researchable question and plans what evidence would be useful. Part II examines how different methods can investigate that same question. The process ends with conclusions, but those conclusions may also lead researchers to ask new questions.\n\n\n\n\n\n\n\nflowchart TD\n    A[\"An observation or problem\"] --&gt; B[\"A researchable question\"]\n\n    subgraph P1[\"Part I: Build the question\"]\n        direction LR\n        C[\"Purpose and theory\"] --&gt; D[\"Relationships and concepts\"]\n        D --&gt; E[\"Define concepts\"]\n        E --&gt; F[\"Operationalize and measure concepts\"]\n        F --&gt; G[\"Reliability, validity, population, and sample\"]\n    end\n\n    subgraph P2[\"Part II: Investigate the question\"]\n        direction LR\n        H[\"Study the same question using different methods&lt;br/&gt;Surveys, experiments, interviews, observation,&lt;br/&gt;administrative and network data, content analysis, and more\"]\n        H --&gt; I[\"Compare the evidence each method produces\"]\n    end\n\n    B --&gt; P1\n    P1 --&gt; P2\n    P2 --&gt; J[\"Draw conclusions and identify what remains uncertain\"]\n\n    classDef endpoint fill:#ffffff,stroke:#52677a,stroke-width:1.5px,color:#1b2e40;\n    classDef stage fill:#ffffff,stroke:#8292a2,stroke-width:1px,color:#1b2e40;\n\n    class A,B,J endpoint;\n    class C,D,E,F,G,H,I stage;\n    class C purpose_theory;\n    class D relationships_concepts;\n    class E conceptualization;\n    class F operationalization;\n\n    style P1 fill:#f4f7fa,stroke:#52677a,stroke-width:1.5px,color:#1b2e40;\n    style P2 fill:#f4f7fa,stroke:#52677a,stroke-width:1.5px,color:#1b2e40;\n\n\n\n\n\n\n\nThe boxes show the two large movements of the book. Part I asks what a question means, what ideas or relationships it involves, and what evidence could address it. Part II asks how researchers can use different methods to study that question—and what each method can and cannot show. The highlighted step shows where we are now.",
+    "crumbs": [
+      "<span class='chapter-number'>2</span>  <span class='chapter-title'>Research Purposes, Theory, and Units of Analysis</span>"
+    ]
+  },
+  {
+    "objectID": "chapter-02-purpose-theory-units.html#research-has-different-purposes",
+    "href": "chapter-02-purpose-theory-units.html#research-has-different-purposes",
+    "title": "2  Research Purposes, Theory, and Units of Analysis",
+    "section": "2.4 Research Has Different Purposes",
+    "text": "2.4 Research Has Different Purposes\nResearchers can study the same topic for different reasons. The purpose of a study describes what the researcher hopes to learn. Five common purposes are exploratory, descriptive, explanatory, predictive, and evaluative.\n\n\n\n\n\n\n\n\nResearch purpose\nWhat the researcher wants to learn\nExample about body-worn cameras\n\n\n\n\nExploratory\nWhat is happening, or what questions should be asked?\nHow do officers describe their experiences with cameras?\n\n\nDescriptive\nWhat are the characteristics or patterns of a situation?\nHow many officers activate their cameras during recorded encounters?\n\n\nExplanatory\nWhy or how does a pattern occur?\nAre officers’ views related to the views of officers with whom they work?\n\n\nPredictive\nWhat is likely to happen under particular conditions?\nWhich officers are most likely to activate cameras during encounters?\n\n\nEvaluative\nIs a program or policy accomplishing its intended goals?\nDoes a camera program change police–citizen encounters or improve documentation?\n\n\n\nThese categories can overlap. A study may describe a pattern as it tries to explain it. An evaluation may examine both outcomes and the reasons a program succeeds or struggles. The categories help us identify a study’s main aim; they do not force every project into only one box.\nThe two studies discussed above illustrate different purposes. The body-camera outcomes study was primarily evaluative: it examined whether assigning cameras to officers was related to several outcomes during police–citizen contacts. The camera-network study was primarily explanatory: it examined whether officers’ shared work experiences and social connections were related to how they viewed cameras.\nThis distinction matters because research purpose is not the same as research method. “Explanatory” tells us what the researchers want to learn. It does not tell us whether they will use a survey, an experiment, interviews, or another method.\n\n\n\n\n\n\nTipQuick Learning Check\n\n\n\nMatch each research question with its primary purpose. Use each purpose once.\nResearch purposes\n\nA. Exploratory\nB. Descriptive\nC. Explanatory\nD. Predictive\nE. Evaluative\n\nResearch questions\n\nHow do officers describe the reasons they find body-worn cameras useful, intrusive, or both?\nWhat proportion of officers in a department view body-worn cameras as legitimate?\nAre officers’ views of cameras related to the views of officers with whom they share work incidents?\nWhich officers are most likely to activate their cameras during an encounter?\nDid introducing body-worn cameras change what happened during police–citizen encounters?\n\n\n\n\n\n\n\nNoteCheck your answers\n\n\n\n\n\n\nA. Exploratory — The question examines an issue to develop understanding and identify ideas for further study.\nB. Descriptive — The question asks how common a particular view is.\nC. Explanatory — The question examines a relationship that may help explain officers’ views.\nD. Predictive — The question asks which officers are likely to show a particular outcome.\nE. Evaluative — The question assesses whether a program or policy changed an intended outcome.",
+    "crumbs": [
+      "<span class='chapter-number'>2</span>  <span class='chapter-title'>Research Purposes, Theory, and Units of Analysis</span>"
+    ]
+  },
+  {
+    "objectID": "chapter-02-purpose-theory-units.html#theory-offers-an-explanation",
+    "href": "chapter-02-purpose-theory-units.html#theory-offers-an-explanation",
+    "title": "2  Research Purposes, Theory, and Units of Analysis",
+    "section": "2.5 Theory Offers an Explanation",
+    "text": "2.5 Theory Offers an Explanation\nA theory is an organized explanation of why or how a pattern occurs. Theories connect ideas and help researchers develop expectations about what they may observe.\nTheory does not mean a guess. A theory gives researchers a way to reason from an explanation to evidence. If a theory proposes that people’s views develop partly through their interactions with others, researchers can ask what pattern they would expect to see among people who interact frequently.\nThe camera study drew on ideas about technology, police culture, framing, and legitimacy. These ideas help explain why a department’s leaders and patrol officers might view the same technology differently.\nA frame is a way of interpreting an issue. An officer might see a camera as a useful tool for documenting an encounter or protecting the officer from a false complaint. Another officer might see it as unnecessary monitoring or as a limit on discretion. The technology is the same, but the meaning officers assign to it can differ.\nThe study also examined pragmatic legitimacy: whether officers saw cameras as reasonable and useful for achieving practical goals. If officers believed cameras could help them do their work, they might be more likely to regard the technology as legitimate and to use it.\nThe researchers proposed that officers’ views could develop through shared work experiences. Officers who participate in the same incidents have opportunities to discuss what happened and whether a camera would have been useful. Those exchanges may help shape how they understand the technology.\nIn simplified terms, the study’s theoretical expectation was:\n\nShared work experiences can connect officers and provide opportunities to exchange views. Those shared views may be related to whether officers consider cameras legitimate and use them.\n\nA theory helps researchers decide which relationships to examine. It also helps them explain why those relationships might occur. The evidence can support, challenge, or lead researchers to revise an explanation; a single study does not prove a theory once and for all.\n\n\n\n\n\n\nImportantTheory connects ideas to evidence\n\n\n\nA theory helps researchers explain why a pattern might occur. It also helps them decide what relationships to examine and what evidence could provide a test of the explanation.",
+    "crumbs": [
+      "<span class='chapter-number'>2</span>  <span class='chapter-title'>Research Purposes, Theory, and Units of Analysis</span>"
+    ]
+  },
+  {
+    "objectID": "chapter-02-purpose-theory-units.html#what-is-the-unit-of-analysis",
+    "href": "chapter-02-purpose-theory-units.html#what-is-the-unit-of-analysis",
+    "title": "2  Research Purposes, Theory, and Units of Analysis",
+    "section": "2.6 What Is the Unit of Analysis?",
+    "text": "2.6 What Is the Unit of Analysis?\nA study needs to make clear what it is studying. The unit of analysis is the person, group, event, organization, document, or other entity about which researchers want to draw conclusions.\nA common source of confusion is the difference between the unit of analysis and the data researchers collect. Researchers may collect several kinds of information, and those observations may not all be the same as the unit they want to understand.\n\n\n\n\n\n\n\nPossible unit of analysis\nExample question\n\n\n\n\nPeople\nDo officers who share work incidents have similar views of cameras?\n\n\nGroups\nDo police squads differ in how they regard cameras?\n\n\nEvents\nAre cameras activated during particular kinds of police–citizen encounters?\n\n\nOrganizations\nDo departments with different camera policies use the technology differently?\n\n\nDocuments or media\nHow do police departments describe cameras in public policy documents?\n\n\n\nIn the network analysis, the researchers were interested in officers: how officers’ views of camera legitimacy changed and whether those views were related to the views of officers with whom they shared incidents. An officer was therefore the main unit of analysis for that question.\nThe researchers also collected information about incidents. Field-contact forms documented what happened during police–citizen encounters, including whether an officer activated a camera. Those incident records helped researchers identify which officers shared incidents and examine camera activation.\nSo the study included information at more than one level:\n\nThe officer was the unit of analysis for questions about camera views and relationships among officers.\nThe incident was the unit for examining whether a camera was activated during a particular encounter.\nThe shared incident created a connection between officers in the network.\n\nThe unit of analysis depends on the question. If the question is whether officers who work together have similar views, the analysis focuses on officers and their relationships. If the question is whether cameras are activated during particular encounters, the analysis focuses on incidents.\n\n\n\n\n\n\nTipAsk what the conclusion is about\n\n\n\nTo identify a study’s unit of analysis, ask: What is the researcher trying to describe or explain? The answer may be a person, group, event, organization, or something else.",
+    "crumbs": [
+      "<span class='chapter-number'>2</span>  <span class='chapter-title'>Research Purposes, Theory, and Units of Analysis</span>"
+    ]
+  },
+  {
+    "objectID": "chapter-02-purpose-theory-units.html#working-through-the-research-process",
+    "href": "chapter-02-purpose-theory-units.html#working-through-the-research-process",
+    "title": "2  Research Purposes, Theory, and Units of Analysis",
+    "section": "2.7 Working Through the Research Process",
+    "text": "2.7 Working Through the Research Process\nThe roadmap in the figure gives us a way to locate each part of the study. We can trace the project from its starting puzzle to the evidence and conclusions.\n\n\n\n\n\n\n\nStage in the roadmap\nHow the camera-network study fits\n\n\n\n\nAn observation or problem\nPolice departments were adopting cameras, but leaders and patrol officers did not necessarily see the technology in the same way.\n\n\nA researchable question\nWhere do officers’ views of a new technology come from? More specifically, are officers’ views related to the views of officers with whom they share work incidents?\n\n\nPurpose and theory\nThe study’s main purpose was explanatory. Ideas about framing, legitimacy, police culture, and social interaction suggested that officers’ views might develop through shared experiences.\n\n\nRelationships, concepts, and units\nThe study examined the relationship between officers’ shared-incident connections and their views of camera legitimacy. Officers were the main unit of analysis for this network question; incidents supplied information about their connections and camera use.\n\n\nResearch design and evidence\nThe study included 100 officers in a large southwestern police department. Fifty officers were assigned to wear cameras; 50 served as a comparison group. Of the 50 in the camera group, 25 volunteered and 25 were randomly assigned. The comparison officers were matched to the camera group on characteristics such as age, race, gender, and patrol assignment.\n\n\nMethods and analysis\nOfficers completed surveys at two points in time. Field-contact forms documented 2,202 incidents over four months. The researchers used shared incidents to examine whether officers’ views were related to the views of other officers in their work network.\n\n\nConclusions and limits\nOfficers’ views of camera legitimacy were related to the views of officers in their shared-incident network, though the relationship was small. Officers’ views changed little simply because they had firsthand camera experience. The study suggests that social connections may matter, but it does not establish that those connections alone caused views to change.\n\n\n\nThis study also shows why a research question must be distinguished from the methods used to answer it. Its main question concerned where officers’ views came from. To investigate that question, the researchers used officer surveys, incident records, and information about shared work experiences. Later chapters will look more closely at surveys, experiments, and network data.\nThe study’s design also needs careful description. The authors characterized it as a quasi-experimental evaluation. Half of the camera group volunteered, while the other half were randomly assigned; comparison officers were matched to the camera group. This combination matters when interpreting what the study can tell us about camera assignment and officers’ views.\nThe study found a small relationship between officers’ views and the views of officers with whom they shared incidents. That finding is consistent with the idea that social interaction may help shape views. But the study was conducted in one department over a limited period. Other departments, policies, or work conditions might produce different patterns. And because officers were connected through shared incidents, the observed relationship does not by itself prove that one officer changed another officer’s mind.\nThe findings also raise a practical question: if officers’ views can spread through work relationships, might the way cameras are introduced affect how quickly they are accepted? The authors discussed the possibility of distributing early camera users across the department so more officers could encounter them in shared work. That is an implication to consider, not a rule that the study can establish for every department.",
+    "crumbs": [
+      "<span class='chapter-number'>2</span>  <span class='chapter-title'>Research Purposes, Theory, and Units of Analysis</span>"
+    ]
+  },
+  {
+    "objectID": "chapter-02-purpose-theory-units.html#check-your-understanding",
+    "href": "chapter-02-purpose-theory-units.html#check-your-understanding",
+    "title": "2  Research Purposes, Theory, and Units of Analysis",
+    "section": "2.8 Check Your Understanding",
+    "text": "2.8 Check Your Understanding\n\nA researcher asks, “How many officers in this department support body-worn cameras?” What is the primary purpose of this question?\nA researcher asks, “Are officers who share more incidents more likely to see cameras as legitimate?” Is this primarily descriptive or explanatory?\nIf the researcher wants to draw conclusions about officers’ views, what is the unit of analysis?\nIf the researcher examines camera activation during individual encounters, what is the unit of analysis?\nWhy does a relationship between officers’ views and their network connections not automatically prove that one officer influenced another?\n\n\n\n\n\n\n\nNoteCheck your answers\n\n\n\n\n\n\nIt is primarily descriptive because it asks how common a view is.\nIt is primarily explanatory because it examines a relationship that may help explain officers’ views.\nThe unit of analysis is the officer.\nThe unit of analysis is the incident or encounter.\nOfficers may be similar for other reasons, or they may select into work relationships with people who already share their views. A relationship in the data is evidence to examine, but it does not by itself establish the cause.",
+    "crumbs": [
+      "<span class='chapter-number'>2</span>  <span class='chapter-title'>Research Purposes, Theory, and Units of Analysis</span>"
+    ]
+  },
+  {
+    "objectID": "chapter-02-purpose-theory-units.html#test-your-knowledge-who-or-what-is-being-studied",
+    "href": "chapter-02-purpose-theory-units.html#test-your-knowledge-who-or-what-is-being-studied",
+    "title": "2  Research Purposes, Theory, and Units of Analysis",
+    "section": "2.9 Test Your Knowledge: Who or What Is Being Studied?",
+    "text": "2.9 Test Your Knowledge: Who or What Is Being Studied?\n\n2.9.1 The Scenario\nA researcher wants to know whether officers who work together are more likely to support a new department policy. The researcher surveys officers and uses schedules to identify which officers worked the same shifts. A second researcher wants to know whether the policy changes what happens during police–citizen encounters.\n\n\n2.9.2 Your Task\n\nWhat is the unit of analysis in the first researcher’s main question?\nWhat information helps identify the relationships among officers?\nWhat is the likely unit of analysis in the second researcher’s question?\nHow do the two questions differ in purpose?\nWhat additional evidence might help explain why officers support or oppose the policy?\n\n\n\n\n\n\n\nNoteReview the answers\n\n\n\n\n\n\nThe first researcher’s unit of analysis is the officer.\nWork schedules identify which officers worked together and therefore may have had opportunities to interact.\nThe second researcher’s unit of analysis is likely the encounter, because the question asks what happens during police–citizen encounters.\nThe first question is primarily explanatory because it examines whether officer relationships are related to policy support. The second is evaluative because it asks whether the policy changes outcomes.\nInterviews, open-ended survey responses, observations, or documents about the policy could help researchers understand the reasons behind officers’ views.",
+    "crumbs": [
+      "<span class='chapter-number'>2</span>  <span class='chapter-title'>Research Purposes, Theory, and Units of Analysis</span>"
+    ]
+  },
+  {
+    "objectID": "chapter-02-purpose-theory-units.html#data-investigation-find-the-unit",
+    "href": "chapter-02-purpose-theory-units.html#data-investigation-find-the-unit",
+    "title": "2  Research Purposes, Theory, and Units of Analysis",
+    "section": "2.10 Data Investigation: Find the Unit",
+    "text": "2.10 Data Investigation: Find the Unit\nChoose a published criminology, criminal justice, or social science study. Look at its research question and the description of its data.\n\nWhat is the study trying to understand?\nWhat is its main unit of analysis?\nWhat information did researchers collect?\nAre the data records the same as the unit of analysis? Explain.\nWhat is the study’s main purpose: exploratory, descriptive, explanatory, predictive, evaluative, or a combination?",
+    "crumbs": [
+      "<span class='chapter-number'>2</span>  <span class='chapter-title'>Research Purposes, Theory, and Units of Analysis</span>"
+    ]
+  },
+  {
+    "objectID": "chapter-02-purpose-theory-units.html#project-connection-clarify-your-question",
+    "href": "chapter-02-purpose-theory-units.html#project-connection-clarify-your-question",
+    "title": "2  Research Purposes, Theory, and Units of Analysis",
+    "section": "2.11 Project Connection: Clarify Your Question",
+    "text": "2.11 Project Connection: Clarify Your Question\nReturn to the question you began developing in Chapter 1. You may choose a criminological topic or another topic you are curious about.\n\nWhat is the main purpose of your question?\nWhat explanation or theory might help you think about it?\nWhat relationship, if any, are you trying to understand?\nWhat is the unit of analysis: people, groups, events, organizations, documents, or something else?\nDoes the question focus on one unit of analysis, or are you asking about more than one?\nWhat kind of evidence might help answer it?\n\nYou do not need to settle every decision now. As you move through this book, you will refine your question and consider how different methods could provide different kinds of evidence.",
+    "crumbs": [
+      "<span class='chapter-number'>2</span>  <span class='chapter-title'>Research Purposes, Theory, and Units of Analysis</span>"
+    ]
+  },
+  {
+    "objectID": "chapter-02-purpose-theory-units.html#looking-ahead",
+    "href": "chapter-02-purpose-theory-units.html#looking-ahead",
+    "title": "2  Research Purposes, Theory, and Units of Analysis",
+    "section": "2.12 Looking Ahead",
+    "text": "2.12 Looking Ahead\nA research question often contains a relationship between ideas. Before researchers can measure or study that relationship, they need to identify its concepts and decide what those concepts mean. The next chapter focuses on relationships and concepts.",
+    "crumbs": [
+      "<span class='chapter-number'>2</span>  <span class='chapter-title'>Research Purposes, Theory, and Units of Analysis</span>"
+    ]
+  },
+  {
+    "objectID": "chapter-02-purpose-theory-units.html#chapter-summary",
+    "href": "chapter-02-purpose-theory-units.html#chapter-summary",
+    "title": "2  Research Purposes, Theory, and Units of Analysis",
+    "section": "2.13 Chapter Summary",
+    "text": "2.13 Chapter Summary\n\nA research purpose describes what a study is trying to learn. Common purposes include exploratory, descriptive, explanatory, predictive, and evaluative.\nA single study may serve more than one purpose, but identifying its main purpose clarifies what kind of answer it seeks.\nTheory is an organized explanation of why or how a pattern occurs. It helps researchers identify relationships and develop expectations.\nThe camera-network study used ideas about technology, framing, legitimacy, police culture, and social interaction to examine where officers’ views might come from.\nThe unit of analysis is the person, group, event, organization, document, or other entity a researcher wants to describe or explain.\nA study may collect data at one level while drawing conclusions at another. The camera-network study used incident records to examine questions about officers and their relationships.\nPart I of this book builds a researchable question. Part II examines how different methods can investigate that same question.\nA relationship between two things does not by itself prove that one caused the other. Researchers must consider design, alternative explanations, and the limits of their evidence.",
+    "crumbs": [
+      "<span class='chapter-number'>2</span>  <span class='chapter-title'>Research Purposes, Theory, and Units of Analysis</span>"
+    ]
+  },
+  {
+    "objectID": "chapter-02-purpose-theory-units.html#key-terms",
+    "href": "chapter-02-purpose-theory-units.html#key-terms",
+    "title": "2  Research Purposes, Theory, and Units of Analysis",
+    "section": "2.14 Key Terms",
+    "text": "2.14 Key Terms\n\nExplanatory research: Research that examines why or how a pattern or relationship occurs.\nExploratory research: Research that examines a topic or problem to develop understanding and identify useful questions.\nDescriptive research: Research that describes the characteristics, frequency, or distribution of a phenomenon.\nEvaluative research: Research that assesses a program, policy, or intervention.\nPredictive research: Research that uses information to anticipate an outcome or pattern.\nPragmatic legitimacy: The perception that an action, policy, or technology is reasonable or acceptable because it serves practical goals.\nResearch purpose: What a study is trying to learn.\nTheory: An organized explanation of why or how a pattern occurs.\nUnit of analysis: The person, group, event, organization, document, or other entity about which a study seeks to draw conclusions.",
+    "crumbs": [
+      "<span class='chapter-number'>2</span>  <span class='chapter-title'>Research Purposes, Theory, and Units of Analysis</span>"
+    ]
+  },
+  {
     "objectID": "chapter-03-relationships.html",
     "href": "chapter-03-relationships.html",
     "title": "3  Relationships and Concepts",
@@ -374,7 +374,7 @@
     "href": "chapter-03-relationships.html#the-roadmap-where-we-are",
     "title": "3  Relationships and Concepts",
     "section": "3.3 The Roadmap: Where We Are",
-    "text": "3.3 The Roadmap: Where We Are\nThe roadmap shows where this chapter fits in the book. Part I builds a researchable question; Part II examines how different methods can investigate it. The highlighted step is our current focus: identifying relationships and concepts.\n\n\n\n\n\n\n\nflowchart TD\n    A[\"An observation or problem\"] --&gt; B[\"A researchable question\"]\n\n    subgraph P1[\"Part I: Build the question\"]\n        direction LR\n        C[\"Purpose and theory\"] --&gt; D[\"Relationships and concepts\"]\n        D --&gt; E[\"Define and measure concepts\"]\n        E --&gt; F[\"Reliability, validity, population, and sample\"]\n    end\n\n    subgraph P2[\"Part II: Investigate the question\"]\n        direction LR\n        G[\"Study the same question using different methods&lt;br/&gt;Surveys, experiments, interviews, observation,&lt;br/&gt;administrative and network data, content analysis, and more\"]\n        G --&gt; H[\"Compare the evidence each method produces\"]\n    end\n\n    B --&gt; P1\n    P1 --&gt; P2\n    P2 --&gt; I[\"Draw conclusions and identify what remains uncertain\"]\n\n    classDef endpoint fill:#ffffff,stroke:#52677a,stroke-width:1.5px,color:#1b2e40;\n    classDef stage fill:#ffffff,stroke:#8292a2,stroke-width:1px,color:#1b2e40;\n\n    class A,B,I endpoint;\n    class C,D,E,F,G,H stage;\n    class C purpose_theory;\n    class D relationships_concepts;\n\n    style P1 fill:#f4f7fa,stroke:#52677a,stroke-width:1.5px,color:#1b2e40;\n    style P2 fill:#f4f7fa,stroke:#52677a,stroke-width:1.5px,color:#1b2e40;\n\n\n\n\n\n\n\n\nThe roadmap’s next step is to define what the concepts mean. Chapter 4 focuses on conceptualization. Chapter 5 then examines how researchers turn concepts into measures. Here, we are learning to recognize the ideas and relationships that those later decisions will address.",
+    "text": "3.3 The Roadmap: Where We Are\nThe roadmap shows where this chapter fits in the book. Part I builds a researchable question; Part II examines how different methods can investigate it. The roadmap places this chapter in Part I, where we focus on identifying relationships and concepts.\n\n\n\n\n\n\n\nflowchart TD\n    A[\"An observation or problem\"] --&gt; B[\"A researchable question\"]\n\n    subgraph P1[\"Part I: Build the question\"]\n        direction LR\n        C[\"Purpose and theory\"] --&gt; D[\"Relationships and concepts\"]\n        D --&gt; E[\"Define concepts\"]\n        E --&gt; F[\"Operationalize and measure concepts\"]\n        F --&gt; G[\"Reliability, validity, population, and sample\"]\n    end\n\n    subgraph P2[\"Part II: Investigate the question\"]\n        direction LR\n        H[\"Study the same question using different methods&lt;br/&gt;Surveys, experiments, interviews, observation,&lt;br/&gt;administrative and network data, content analysis, and more\"]\n        H --&gt; I[\"Compare the evidence each method produces\"]\n    end\n\n    B --&gt; P1\n    P1 --&gt; P2\n    P2 --&gt; J[\"Draw conclusions and identify what remains uncertain\"]\n\n    classDef endpoint fill:#ffffff,stroke:#52677a,stroke-width:1.5px,color:#1b2e40;\n    classDef stage fill:#ffffff,stroke:#8292a2,stroke-width:1px,color:#1b2e40;\n\n    class A,B,J endpoint;\n    class C,D,E,F,G,H,I stage;\n    class C purpose_theory;\n    class D relationships_concepts;\n    class E conceptualization;\n    class F operationalization;\n\n    style P1 fill:#f4f7fa,stroke:#52677a,stroke-width:1.5px,color:#1b2e40;\n    style P2 fill:#f4f7fa,stroke:#52677a,stroke-width:1.5px,color:#1b2e40;\n\n\n\n\n\n\n\nThe roadmap’s next step is to define what the concepts mean. Chapter 4 focuses on conceptualization. Chapter 5 then examines how researchers turn concepts into measures. In this chapter, we are learning to recognize the ideas and relationships that those later decisions will address.",
     "crumbs": [
       "<span class='chapter-number'>3</span>  <span class='chapter-title'>Relationships and Concepts</span>"
     ]
@@ -414,7 +414,7 @@
     "href": "chapter-03-relationships.html#two-studies-two-sets-of-relationships",
     "title": "3  Relationships and Concepts",
     "section": "3.7 Two Studies, Two Sets of Relationships",
-    "text": "3.7 Two Studies, Two Sets of Relationships\nThe studies we have discussed so far offer different examples of how questions connect concepts.\n\n\n\n\n\n\n\n\nStudy\nConcepts connected in the question\nRelationship being examined\n\n\n\n\nKreager et al. (2024)\nSexual identity, friendship ties, social status, attitudes, and health\nWhether sexual identity is related to women’s social positions, attitudes, or health in prison\n\n\nYoung and Ready (2015)\nShared work incidents, officers’ views of camera legitimacy, and camera use\nWhether officers’ views are related to the views of officers with whom they share incidents, and whether legitimacy is related to camera use\n\n\n\nIn the camera-network study, officers who shared incidents were connected through their work. The researchers examined whether those connections were related to how officers viewed cameras. Their results showed a small relationship between an officer’s view of camera legitimacy and the views of others in the officer’s shared-incident network [@youngready2015diffusion]. That is evidence of a relationship. It does not, by itself, prove that one officer changed another’s views.\nThe women’s-prison study also examined several relationships. The authors considered whether sexual minority women were marginalized in friendship and social-status networks, whether attitudes differed across prison units, and whether health was related to sexuality and social relationships. They found little evidence that sexual minority women were isolated in friendship networks or had worse self-reported health than heterosexual peers. Older, longer-term residents were more likely to hold unfavorable views toward prison sex, particularly in the good-behavior unit [@kreager2024sexuality].\nTogether, the studies show that research questions can connect multiple concepts. A study may ask about identity and social ties, social ties and attitudes, or attitudes and behavior. Identifying these relationships helps us understand what the researchers are trying to learn before we examine how they measured the concepts.",
+    "text": "3.7 Two Studies, Two Sets of Relationships\nThe studies we have discussed so far offer different examples of how questions connect concepts.\n\n\n\n\n\n\n\n\nStudy\nConcepts connected in the question\nRelationship being examined\n\n\n\n\nKreager et al. (2024)\nSexual identity, friendship ties, social status, attitudes, and health\nWhether sexual identity is related to women’s social positions, attitudes, or health in prison\n\n\nYoung and Ready (2015)\nShared work incidents, officers’ views of camera legitimacy, and camera use\nWhether officers’ views are related to the views of officers with whom they share incidents, and whether legitimacy is related to camera use\n\n\n\nIn the camera-network study, officers who shared incidents were connected through their work. The researchers examined whether those connections were related to how officers viewed cameras. OUr results showed a small relationship between an officer’s view of camera legitimacy and the views of others in the officer’s shared-incident network [@youngready2015diffusion]. That is evidence of a relationship. It does not, by itself, prove that one officer changed another’s views.\nThe women’s-prison study also examined several relationships. We considered whether sexual minority women were marginalized in friendship and social-status networks, whether attitudes differed across prison units, and whether health was related to sexuality and social relationships. We found little evidence that sexual minority women were isolated in friendship networks or had worse self-reported health than heterosexual peers [@kreager2024sexuality].\nTogether, the studies show that research questions can connect multiple concepts. A study may ask about identity and social ties, social ties and attitudes, or attitudes and behavior. Identifying these relationships helps us understand what the researchers are trying to learn before we examine how they measured the concepts.",
     "crumbs": [
       "<span class='chapter-number'>3</span>  <span class='chapter-title'>Relationships and Concepts</span>"
     ]
@@ -497,6 +497,176 @@
     "text": "3.15 Key Terms\n\nAssociation: A relationship in which two or more concepts vary together.\nCausal relationship: A relationship in which a change or condition in one concept produces a change in another.\nConcept: An idea researchers want to understand.\nGroup difference: A relationship question asking whether groups differ on a concept or outcome.\nMeasure: A way of representing or observing a concept.\nRelationship: A proposed connection among two or more concepts in a research question.",
     "crumbs": [
       "<span class='chapter-number'>3</span>  <span class='chapter-title'>Relationships and Concepts</span>"
+    ]
+  },
+  {
+    "objectID": "chapter-04-conceptualization.html",
+    "href": "chapter-04-conceptualization.html",
+    "title": "4  Conceptualization",
+    "section": "",
+    "text": "4.1 The Question\nPopularity sounds like an everyday idea. We might picture someone who has many friends, gets invited to parties, or is well known at school. But those descriptions may point to different things. A person can be widely known without being liked. Someone can have many friends without being influential. And a student who is popular in one setting may not be popular in another.\nIn criminology, there is a developmental theory called Dual-Taxonomy, which argues that adolescents who persistently engage in violence might become more popular during adolescence [@young2014rolemagnets]. The question depends on what popular means. Is it about being liked, having influence, holding social status, or attracting attention? A study needs to clarify the concept before it can examine how popularity changes.\nWe can see the same challenge in the other studies discussed in this book. The women’s-prison study examines sexuality, social organization, attitudes, and health [@kreager2024sexuality]. The body-camera study examines officers’ views of camera legitimacy and their connections with other officers [@youngready2015diffusion]. In each case, familiar words point toward ideas that researchers need to define more carefully.\nThis chapter focuses on conceptualization: deciding what a concept means in a particular study.",
+    "crumbs": [
+      "<span class='chapter-number'>4</span>  <span class='chapter-title'>Conceptualization</span>"
+    ]
+  },
+  {
+    "objectID": "chapter-04-conceptualization.html#the-question",
+    "href": "chapter-04-conceptualization.html#the-question",
+    "title": "4  Conceptualization",
+    "section": "",
+    "text": "NoteCentral question\n\n\n\nWhat does it mean to be popular?",
+    "crumbs": [
+      "<span class='chapter-number'>4</span>  <span class='chapter-title'>Conceptualization</span>"
+    ]
+  },
+  {
+    "objectID": "chapter-04-conceptualization.html#what-you-will-learn",
+    "href": "chapter-04-conceptualization.html#what-you-will-learn",
+    "title": "4  Conceptualization",
+    "section": "4.2 What You Will Learn",
+    "text": "4.2 What You Will Learn\nAfter completing this chapter, you should be able to:\n\nExplain what conceptualization means.\nDevelop a clear, study-specific definition of a concept.\nIdentify a concept’s boundaries and possible dimensions.\nExplain how conceptual definitions shape research questions.\nDistinguish conceptualization from operationalization and measurement.\nCompare how different studies use concepts such as popularity, social connection, and legitimacy.",
+    "crumbs": [
+      "<span class='chapter-number'>4</span>  <span class='chapter-title'>Conceptualization</span>"
+    ]
+  },
+  {
+    "objectID": "chapter-04-conceptualization.html#the-roadmap-where-we-are",
+    "href": "chapter-04-conceptualization.html#the-roadmap-where-we-are",
+    "title": "4  Conceptualization",
+    "section": "4.3 The Roadmap: Where We Are",
+    "text": "4.3 The Roadmap: Where We Are\nThe roadmap shows where this chapter fits in the book. Part I develops a researchable question; Part II examines how different methods can investigate it. We are still in Part I, clarifying the concepts in a question before deciding how to observe or measure them.\n\n\n\n\n\n\n\nflowchart TD\n    A[\"An observation or problem\"] --&gt; B[\"A researchable question\"]\n\n    subgraph P1[\"Part I: Build the question\"]\n        direction LR\n        C[\"Purpose and theory\"] --&gt; D[\"Relationships and concepts\"]\n        D --&gt; E[\"Define concepts\"]\n        E --&gt; F[\"Operationalize and measure concepts\"]\n        F --&gt; G[\"Reliability, validity, population, and sample\"]\n    end\n\n    subgraph P2[\"Part II: Investigate the question\"]\n        direction LR\n        H[\"Study the same question using different methods&lt;br/&gt;Surveys, experiments, interviews, observation,&lt;br/&gt;administrative and network data, content analysis, and more\"]\n        H --&gt; I[\"Compare the evidence each method produces\"]\n    end\n\n    B --&gt; P1\n    P1 --&gt; P2\n    P2 --&gt; J[\"Draw conclusions and identify what remains uncertain\"]\n\n    classDef endpoint fill:#ffffff,stroke:#52677a,stroke-width:1.5px,color:#1b2e40;\n    classDef stage fill:#ffffff,stroke:#8292a2,stroke-width:1px,color:#1b2e40;\n\n    class A,B,J endpoint;\n    class C,D,E,F,G,H,I stage;\n    class C purpose_theory;\n    class D relationships_concepts;\n    class E conceptualization;\n    class F operationalization;\n\n    style P1 fill:#f4f7fa,stroke:#52677a,stroke-width:1.5px,color:#1b2e40;\n    style P2 fill:#f4f7fa,stroke:#52677a,stroke-width:1.5px,color:#1b2e40;\n\n\n\n\n\n\n\nThe roadmap places this chapter at the step of defining and measuring concepts. Here, we focus on the first part: defining what the concepts mean. Chapter 5 will take the next step and examine how researchers operationalize and measure them.",
+    "crumbs": [
+      "<span class='chapter-number'>4</span>  <span class='chapter-title'>Conceptualization</span>"
+    ]
+  },
+  {
+    "objectID": "chapter-04-conceptualization.html#from-an-everyday-idea-to-a-research-concept",
+    "href": "chapter-04-conceptualization.html#from-an-everyday-idea-to-a-research-concept",
+    "title": "4  Conceptualization",
+    "section": "4.4 From an Everyday Idea to a Research Concept",
+    "text": "4.4 From an Everyday Idea to a Research Concept\nA concept is an idea researchers want to understand. Some concepts are concrete, such as age or the number of times a person was arrested. Others are more abstract, such as trust, popularity, social isolation, or police legitimacy.\nEveryday language is useful for starting a question, but it may not be precise enough for research. Consider popularity. It could refer to:\n\nbeing liked by many people;\nbeing well known;\nhaving influence over others;\nholding a high social position; or\nbeing someone others want to spend time with.\n\nThese meanings may overlap, but they are not identical. If a study uses “popularity” without clarifying which meaning matters, readers may not know what its findings describe.\nConceptualization makes the intended meaning clearer. Researchers ask:\n\nWhat exactly do we mean by this concept?\nWhat belongs within it?\nWhat falls outside it?\nDoes it have more than one important dimension?\nDoes its meaning depend on the setting, population, or time period?\n\nThese decisions help turn a broad idea into a concept that a study can examine.\n\n\n\n\n\n\nImportantDefine the idea before deciding how to observe it\n\n\n\nConceptualization answers: What does this concept mean in this study?\nOperationalization answers: What observations or information will represent the concept?\nThose questions are connected, but they are not the same. Chapter 5 focuses on operationalization and measurement.",
+    "crumbs": [
+      "<span class='chapter-number'>4</span>  <span class='chapter-title'>Conceptualization</span>"
+    ]
+  },
+  {
+    "objectID": "chapter-04-conceptualization.html#popularity-one-word-several-possible-meanings",
+    "href": "chapter-04-conceptualization.html#popularity-one-word-several-possible-meanings",
+    "title": "4  Conceptualization",
+    "section": "4.5 Popularity: One Word, Several Possible Meanings",
+    "text": "4.5 Popularity: One Word, Several Possible Meanings\nThe popularity study offers a useful example because the word can mean different things in ordinary conversation. If a researcher asks whether adolescents who persistently engage in violence become more popular, the concept needs a clear meaning.\nImagine two possible definitions:\n\nPopularity as being liked: A young person is popular when many peers enjoy spending time with them.\nPopularity as social status or influence: A young person is popular when peers recognize their status or pay attention to their opinions and actions.\n\nThese definitions could lead to different research questions. A study about being liked asks whether other adolescents feel warmly toward someone. A study about status or influence asks whether someone holds a prominent position in a peer group. The same person might rank differently under each definition.\nThis does not mean that one definition is always correct. The best definition depends on the idea the theory proposes and the question the researchers want to answer. A theory about adolescents attracting attention or shaping behavior may call for a different understanding of popularity than a study about friendship or emotional support.\nA clear conceptual definition also helps readers understand what the study is not claiming. If popularity means social status, for example, the study may not tell us whether a person feels liked or supported. Stating the intended meaning helps set reasonable limits on the conclusions.",
+    "crumbs": [
+      "<span class='chapter-number'>4</span>  <span class='chapter-title'>Conceptualization</span>"
+    ]
+  },
+  {
+    "objectID": "chapter-04-conceptualization.html#concepts-have-boundaries",
+    "href": "chapter-04-conceptualization.html#concepts-have-boundaries",
+    "title": "4  Conceptualization",
+    "section": "4.6 Concepts Have Boundaries",
+    "text": "4.6 Concepts Have Boundaries\nA concept’s boundaries mark what it includes and excludes. Without boundaries, a concept can become so broad that it is difficult to know what a study is actually about.\nConsider the difference between social connection and friendship. Social connection might include many kinds of relationships: close friends, acquaintances, supportive adults, or people someone spends time with. Friendship is narrower, but it still needs clarification. Does it mean a relationship both people recognize? A trusted relationship? A tie that continues over time?\nThe women’s-prison study examined friendship and social-status networks among women in two prison units. The setting matters when we think about the concepts. A “friendship” in a prison unit may be shaped by shared routines, limited contact, safety, or the structure of the unit. The study’s definition needs to fit the relationships it aims to understand.\nThe same issue arises with legitimacy in the camera study. A person’s view of whether cameras were a legitimate technological innovation might involve whether they see cameras as appropriate, fair, useful, or deserving of support. These ideas can be related, but they may not mean exactly the same thing. Clarifying the concept helps readers understand which aspect of officers’ views the study addresses.\nBoundaries also apply to groups and time periods. In the popularity study, the question concerns popularity trajectories during adolescence among people with different patterns of violent behavior. That is more specific than asking whether a person is “popular” in general. The population and life period are part of the question’s scope.",
+    "crumbs": [
+      "<span class='chapter-number'>4</span>  <span class='chapter-title'>Conceptualization</span>"
+    ]
+  },
+  {
+    "objectID": "chapter-04-conceptualization.html#concepts-can-have-dimensions",
+    "href": "chapter-04-conceptualization.html#concepts-can-have-dimensions",
+    "title": "4  Conceptualization",
+    "section": "4.7 Concepts Can Have Dimensions",
+    "text": "4.7 Concepts Can Have Dimensions\nSome concepts contain distinct dimensions, or related parts that should be considered separately. For example, health might include physical health and mental health. Social organization might include friendship ties, social status, or influence. A researcher may study one dimension or several, depending on the question.\nBefore treating a concept as multidimensional, researchers should ask whether its dimensions are genuinely part of the idea they want to study. Dividing a concept into many parts can make a study harder to understand. Treating a complex concept as if it had only one part can leave out important meaning.\nConsider “social connection.” It might include:\n\nthe presence of relationships;\nthe strength or closeness of those relationships;\nwhether a person feels supported; and\nthe person’s position in a larger social group.\n\nThese dimensions are connected, but a person could have many relationships and still feel unsupported. Someone could have a small number of close relationships but occupy a central position in a group. The definition should reflect the question the researcher wants to answer.\nA useful conceptual definition does not need to include every possible dimension. It needs to identify the parts that matter for the study and explain how they fit together.\n\n\n\n\n\n\nTipA practical test\n\n\n\nAfter writing a definition, ask: Could two readers use this definition and agree about what the concept includes?\nIf they would interpret it very differently, the definition may need more detail.",
+    "crumbs": [
+      "<span class='chapter-number'>4</span>  <span class='chapter-title'>Conceptualization</span>"
+    ]
+  },
+  {
+    "objectID": "chapter-04-conceptualization.html#three-studies-three-conceptual-challenges",
+    "href": "chapter-04-conceptualization.html#three-studies-three-conceptual-challenges",
+    "title": "4  Conceptualization",
+    "section": "4.8 Three Studies, Three Conceptual Challenges",
+    "text": "4.8 Three Studies, Three Conceptual Challenges\nThe studies in this book give us different examples of why conceptualization matters.\n\n\n\n\n\n\n\n\nStudy\nConcept to clarify\nQuestions a researcher should ask\n\n\n\n\nYoung (2014)\nPopularity\nDoes popularity mean being liked, having status, being influential, or something else?\n\n\nKreager et al. (2024)\nSocial connection and marginalization\nDoes connection refer to friendship, social position, perceived support, or multiple parts of social life?\n\n\nYoung and Ready (2015)\nViews of camera legitimacy\nWhat does it mean for officers to view cameras as legitimate? Does the concept concern fairness, appropriateness, support, or another idea?\n\n\n\nThe studies do not need to define their concepts in the same way. They examine different questions and settings. The point is to notice that a concept’s meaning affects what a study can tell us.\nFor example, a study of popularity defined as social status may not answer whether popular adolescents are liked by their peers. A study of friendship ties may not fully describe whether people feel supported. And a study of camera legitimacy may not capture every aspect of an officer’s attitude toward the technology.\nConceptualization helps make those distinctions visible.",
+    "crumbs": [
+      "<span class='chapter-number'>4</span>  <span class='chapter-title'>Conceptualization</span>"
+    ]
+  },
+  {
+    "objectID": "chapter-04-conceptualization.html#compare-definitions-before-choosing-one",
+    "href": "chapter-04-conceptualization.html#compare-definitions-before-choosing-one",
+    "title": "4  Conceptualization",
+    "section": "4.9 Compare Definitions Before Choosing One",
+    "text": "4.9 Compare Definitions Before Choosing One\nSometimes researchers can identify more than one reasonable definition of a concept. Comparing alternatives can reveal what each one emphasizes.\nSuppose a student wants to study neighborhood safety. The concept might mean:\n\nresidents’ feelings of safety;\nthe amount of crime in the area;\nthe presence of conditions residents associate with danger; or\nresidents’ confidence that they can use public spaces without harm.\n\nThese definitions would lead to different research questions. A question about feelings of safety is different from a question about recorded crime. Neither is automatically better; each addresses a different aspect of the broader idea.\nA useful definition should fit the study’s purpose, population, and setting. It should also be specific enough to guide later decisions about evidence. If the definition is too broad, researchers may find it difficult to decide what information they need. If it is too narrow, they may leave out an important part of the idea.\nWhen comparing definitions, researchers can ask:\n\nWhat does this definition include?\nWhat does it leave out?\nDoes it fit the setting and population?\nDoes it match the research question?\nWould a different definition lead to a different conclusion?\n\nThese questions help researchers make deliberate choices rather than relying on an assumed everyday meaning.",
+    "crumbs": [
+      "<span class='chapter-number'>4</span>  <span class='chapter-title'>Conceptualization</span>"
+    ]
+  },
+  {
+    "objectID": "chapter-04-conceptualization.html#check-your-understanding",
+    "href": "chapter-04-conceptualization.html#check-your-understanding",
+    "title": "4  Conceptualization",
+    "section": "4.10 Check Your Understanding",
+    "text": "4.10 Check Your Understanding\nFor each pair of definitions, explain how the meaning of the concept changes.\n\nPopularity A: being liked by many peers.\nPopularity B: having high social status among peers.\nSocial connection A: having many relationships.\nSocial connection B: feeling that other people provide support.\nNeighborhood safety A: living in an area with low recorded crime.\nNeighborhood safety B: feeling safe while walking in the neighborhood.\n\n\n\n\n\n\n\nNoteCheck your answers\n\n\n\n\n\n\nThe first definition focuses on approval or affection. The second focuses on status within a peer group. A person could be high in status without being liked by everyone.\nThe first definition concerns the number of relationships. The second concerns whether a person experiences those relationships as supportive. Having many relationships does not necessarily mean feeling supported.\nThe first definition uses recorded crime as the meaning of safety. The second concerns residents’ perceptions and experiences. The two definitions could produce different conclusions about the same neighborhood.",
+    "crumbs": [
+      "<span class='chapter-number'>4</span>  <span class='chapter-title'>Conceptualization</span>"
+    ]
+  },
+  {
+    "objectID": "chapter-04-conceptualization.html#test-your-knowledge-define-the-concept",
+    "href": "chapter-04-conceptualization.html#test-your-knowledge-define-the-concept",
+    "title": "4  Conceptualization",
+    "section": "4.11 Test Your Knowledge: Define the Concept",
+    "text": "4.11 Test Your Knowledge: Define the Concept\n\n4.11.1 The Scenario\nA student wants to study whether trust in police is related to whether people report crimes. Before deciding what information to collect, the student needs to clarify what “trust in police” means.\n\n\n4.11.2 Your Task\n\nWrite two different possible definitions of “trust in police.”\nWhat would each definition include?\nWhat might each definition leave out?\nHow could the research question change depending on which definition the student chooses?\nWhich definition seems to fit the question best? Explain your choice.\n\n\n\n\n\n\n\nNoteReview the answers\n\n\n\n\n\nThere is no single required definition. One possibility is that trust means believing police will respond fairly and respectfully. Another is that trust means believing police can respond effectively to crime. The first emphasizes fairness; the second emphasizes effectiveness. A study should clarify which meaning matters to its question, or explain why it includes both.",
+    "crumbs": [
+      "<span class='chapter-number'>4</span>  <span class='chapter-title'>Conceptualization</span>"
+    ]
+  },
+  {
+    "objectID": "chapter-04-conceptualization.html#data-investigation-compare-two-definitions",
+    "href": "chapter-04-conceptualization.html#data-investigation-compare-two-definitions",
+    "title": "4  Conceptualization",
+    "section": "4.12 Data Investigation: Compare Two Definitions",
+    "text": "4.12 Data Investigation: Compare Two Definitions\nChoose a concept that appears in a published study or public discussion. Examples include fear of crime, police legitimacy, violence, school safety, or social isolation.\n\nWrite two possible definitions of the concept.\nIdentify what each definition includes and excludes.\nExplain how the research question would change under each definition.\nDecide which definition best fits the question you want to ask.",
+    "crumbs": [
+      "<span class='chapter-number'>4</span>  <span class='chapter-title'>Conceptualization</span>"
+    ]
+  },
+  {
+    "objectID": "chapter-04-conceptualization.html#project-connection-define-a-concept-in-your-question",
+    "href": "chapter-04-conceptualization.html#project-connection-define-a-concept-in-your-question",
+    "title": "4  Conceptualization",
+    "section": "4.13 Project Connection: Define a Concept in Your Question",
+    "text": "4.13 Project Connection: Define a Concept in Your Question\nReturn to the research question you are developing for your portfolio. Choose one central concept.\n\nWrite a one- or two-sentence definition of what the concept means in your study.\nList what the definition includes.\nIdentify something related that the definition does not include.\nIf the concept has multiple dimensions, name the dimensions that matter for your question.\nExplain why this definition fits your population and setting.\n\nTreat this as a working definition. You may revise it as you learn more about the question and the kinds of evidence that could help answer it.",
+    "crumbs": [
+      "<span class='chapter-number'>4</span>  <span class='chapter-title'>Conceptualization</span>"
+    ]
+  },
+  {
+    "objectID": "chapter-04-conceptualization.html#looking-ahead",
+    "href": "chapter-04-conceptualization.html#looking-ahead",
+    "title": "4  Conceptualization",
+    "section": "4.14 Looking Ahead",
+    "text": "4.14 Looking Ahead\nWe have clarified what concepts can mean and why those meanings need boundaries. Next, we will consider how researchers represent concepts with evidence. Chapter 5 focuses on operationalization and measurement: deciding what observations, records, responses, or other information will stand for the concepts in a study.",
+    "crumbs": [
+      "<span class='chapter-number'>4</span>  <span class='chapter-title'>Conceptualization</span>"
+    ]
+  },
+  {
+    "objectID": "chapter-04-conceptualization.html#chapter-summary",
+    "href": "chapter-04-conceptualization.html#chapter-summary",
+    "title": "4  Conceptualization",
+    "section": "4.15 Chapter Summary",
+    "text": "4.15 Chapter Summary\n\nConceptualization is the process of clarifying what a concept means in a particular study.\nEveryday words such as popularity, social connection, and trust can have several meanings.\nA clear definition explains what a concept includes and excludes.\nSome concepts have multiple dimensions; researchers should identify the dimensions that matter to their question.\nDefinitions shape research questions and the conclusions a study can support.\nThe popularity, women’s-prison, and body-camera studies offer different examples of concepts that require careful definition.\nConceptualization comes before operationalization and measurement. Chapter 5 will examine how researchers represent concepts with evidence.",
+    "crumbs": [
+      "<span class='chapter-number'>4</span>  <span class='chapter-title'>Conceptualization</span>"
+    ]
+  },
+  {
+    "objectID": "chapter-04-conceptualization.html#key-terms",
+    "href": "chapter-04-conceptualization.html#key-terms",
+    "title": "4  Conceptualization",
+    "section": "4.16 Key Terms",
+    "text": "4.16 Key Terms\n\nConcept: An idea that researchers want to understand.\nConceptualization: The process of defining what a concept means in a particular study.\nDimension: A distinct part or aspect of a broader concept.\nBoundary: What a definition includes and excludes.\nOperationalization: The process of deciding how to represent a concept with observable information.",
+    "crumbs": [
+      "<span class='chapter-number'>4</span>  <span class='chapter-title'>Conceptualization</span>"
     ]
   }
 ]

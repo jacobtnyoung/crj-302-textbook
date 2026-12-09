@@ -8,7 +8,7 @@
 
 <meta name="author" content="Jacob T.N. Young">
 
-<title>2&nbsp; Research Purposes, Theory, and Units of Analysis – Research Methods</title>
+<title>2&nbsp; Research Purposes, Theory, and Units of Analysis – Research Methods Course Notes</title>
 <style>
 /* Default styles provided by pandoc.
 ** See https://pandoc.org/MANUAL.html#variables-for-html for config info.
@@ -104,7 +104,7 @@ ul.task-list li input[type="checkbox"] {
   <nav id="quarto-sidebar" class="sidebar collapse collapse-horizontal quarto-sidebar-collapse-item sidebar-navigation floating overflow-auto">
     <div class="pt-lg-2 mt-2 text-left sidebar-header">
     <div class="sidebar-title mb-0 py-0">
-      <a href="./">Research Methods</a> 
+      <a href="./">Research Methods Course Notes</a> 
         <div class="sidebar-tools-main">
   <a href="" class="quarto-reader-toggle quarto-navigation-tool px-1" onclick="window.quartoToggleReader(); return false;" title="Toggle reader mode">
   <div class="quarto-reader-toggle-btn">
@@ -143,6 +143,12 @@ ul.task-list li input[type="checkbox"] {
   <div class="sidebar-item-container"> 
   <a href="./chapter-03-relationships.html" class="sidebar-item-text sidebar-link">
  <span class="menu-text"><span class="chapter-number">3</span>&nbsp; <span class="chapter-title">Relationships and Concepts</span></span></a>
+  </div>
+</li>
+        <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./chapter-04-conceptualization.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">4</span>&nbsp; <span class="chapter-title">Conceptualization</span></span></a>
   </div>
 </li>
         <li class="sidebar-item">
@@ -253,13 +259,20 @@ ul.task-list li input[type="checkbox"] {
 .chapter-02 .purpose_theory rect,
 .chapter-02 .purpose_theory polygon,
 .chapter-03 .relationships_concepts rect,
-.chapter-03 .relationships_concepts polygon {
+.chapter-03 .relationships_concepts polygon,
+.chapter-04 .conceptualization rect,
+.chapter-04 .conceptualization polygon,
+.chapter-05 .operationalization rect,
+.chapter-05 .operationalization polygon {
   fill: #f8dfa0 !important;
   stroke: #8a5a00 !important;
   stroke-width: 2px !important;
 }
+
 .chapter-02 .purpose_theory .nodeLabel,
-.chapter-03 .relationships_concepts .nodeLabel {
+.chapter-03 .relationships_concepts .nodeLabel,
+.chapter-04 .conceptualization .nodeLabel,
+.chapter-05 .operationalization .nodeLabel {
   color: #3f2b00 !important;
 }
 </style>
@@ -274,27 +287,30 @@ ul.task-list li input[type="checkbox"] {
     subgraph P1["Part I: Build the question"]
         direction LR
         C["Purpose and theory"] --&gt; D["Relationships and concepts"]
-        D --&gt; E["Define and measure concepts"]
-        E --&gt; F["Reliability, validity, population, and sample"]
+        D --&gt; E["Define concepts"]
+        E --&gt; F["Operationalize and measure concepts"]
+        F --&gt; G["Reliability, validity, population, and sample"]
     end
 
     subgraph P2["Part II: Investigate the question"]
         direction LR
-        G["Study the same question using different methods&lt;br/&gt;Surveys, experiments, interviews, observation,&lt;br/&gt;administrative and network data, content analysis, and more"]
-        G --&gt; H["Compare the evidence each method produces"]
+        H["Study the same question using different methods&lt;br/&gt;Surveys, experiments, interviews, observation,&lt;br/&gt;administrative and network data, content analysis, and more"]
+        H --&gt; I["Compare the evidence each method produces"]
     end
 
     B --&gt; P1
     P1 --&gt; P2
-    P2 --&gt; I["Draw conclusions and identify what remains uncertain"]
+    P2 --&gt; J["Draw conclusions and identify what remains uncertain"]
 
     classDef endpoint fill:#ffffff,stroke:#52677a,stroke-width:1.5px,color:#1b2e40;
     classDef stage fill:#ffffff,stroke:#8292a2,stroke-width:1px,color:#1b2e40;
 
-    class A,B,I endpoint;
-    class C,D,E,F,G,H stage;
+    class A,B,J endpoint;
+    class C,D,E,F,G,H,I stage;
     class C purpose_theory;
     class D relationships_concepts;
+    class E conceptualization;
+    class F operationalization;
 
     style P1 fill:#f4f7fa,stroke:#52677a,stroke-width:1.5px,color:#1b2e40;
     style P2 fill:#f4f7fa,stroke:#52677a,stroke-width:1.5px,color:#1b2e40;
@@ -1090,7 +1106,7 @@ ul.task-list li input[type="checkbox"] {
 <footer class="footer">
   <div class="nav-footer">
     <div class="nav-footer-left">
-<p>Research Methods was written by Jacob T.N. Young.</p>
+<p>Research Methods Course Notes was written by Jacob T.N. Young.</p>
 </div>   
     <div class="nav-footer-center">
       &nbsp;
