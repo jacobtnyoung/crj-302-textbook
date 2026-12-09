@@ -3,17 +3,20 @@ project:
   output-dir: docs
 
 book:
-  title: "Research Methods"
+  title: "Research Methods Course Notes"
   reader-mode: true
 
   page-footer:
     left: |
-      Research Methods was written by Jacob T.N. Young.
+      Research Methods Course Notes was written by Jacob T.N. Young.
 
   chapters:
     - index.qmd
     - chapter-01-inquiry.qmd
     - chapter-02-purpose-theory-units.qmd
+    - chapter-03-relationships.qmd
+    - chapter-04-conceptualization.qmd
+    - references.qmd
 
 format:
   html:

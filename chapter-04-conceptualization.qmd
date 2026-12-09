@@ -1,0 +1,264 @@
+# Conceptualization
+
+## The Question
+
+::: {.callout-note title="Central question"}
+**What does it mean to be popular?**
+:::
+
+Popularity sounds like an everyday idea. 
+We might picture someone who has many friends, gets invited to parties, or is well known at school. 
+But those descriptions may point to different things. 
+A person can be widely known without being liked. 
+Someone can have many friends without being influential. 
+And a student who is popular in one setting may not be popular in another.
+
+In criminology, there is a developmental theory called *Dual-Taxonomy*, which argues that adolescents who persistently engage in violence might become more popular during adolescence [@young2014rolemagnets]. 
+The question depends on what *popular* means. 
+Is it about being liked, having influence, holding social status, or attracting attention? 
+A study needs to clarify the concept before it can examine how popularity changes.
+
+We can see the same challenge in the other studies discussed in this book. 
+The women’s-prison study examines sexuality, social organization, attitudes, and health [@kreager2024sexuality]. 
+The body-camera study examines officers’ views of camera legitimacy and their connections with other officers [@youngready2015diffusion]. 
+In each case, familiar words point toward ideas that researchers need to define more carefully.
+
+This chapter focuses on **conceptualization**: deciding what a concept means in a particular study.
+
+## What You Will Learn
+
+After completing this chapter, you should be able to:
+
+1. Explain what conceptualization means.
+2. Develop a clear, study-specific definition of a concept.
+3. Identify a concept’s boundaries and possible dimensions.
+4. Explain how conceptual definitions shape research questions.
+5. Distinguish conceptualization from operationalization and measurement.
+6. Compare how different studies use concepts such as popularity, social connection, and legitimacy.
+
+## The Roadmap: Where We Are
+
+The roadmap shows where this chapter fits in the book. Part I develops a researchable question; Part II examines how different methods can investigate it. We are still in Part I, clarifying the concepts in a question before deciding how to observe or measure them.
+
+::: {.chapter-04}
+
+{{< include /_roadmap.qmd >}}
+
+:::
+
+The roadmap places this chapter at the step of defining and measuring concepts. Here, we focus on the first part: **defining what the concepts mean**. Chapter 5 will take the next step and examine how researchers operationalize and measure them.
+
+## From an Everyday Idea to a Research Concept
+
+A **concept** is an idea researchers want to understand. Some concepts are concrete, such as age or the number of times a person was arrested. Others are more abstract, such as trust, popularity, social isolation, or police legitimacy.
+
+Everyday language is useful for starting a question, but it may not be precise enough for research. Consider *popularity*. It could refer to:
+
+- being liked by many people;
+- being well known;
+- having influence over others;
+- holding a high social position; or
+- being someone others want to spend time with.
+
+These meanings may overlap, but they are not identical. If a study uses “popularity” without clarifying which meaning matters, readers may not know what its findings describe.
+
+Conceptualization makes the intended meaning clearer. Researchers ask:
+
+- What exactly do we mean by this concept?
+- What belongs within it?
+- What falls outside it?
+- Does it have more than one important dimension?
+- Does its meaning depend on the setting, population, or time period?
+
+These decisions help turn a broad idea into a concept that a study can examine.
+
+::: {.callout-important title="Define the idea before deciding how to observe it"}
+Conceptualization answers: **What does this concept mean in this study?**
+
+Operationalization answers: **What observations or information will represent the concept?**
+
+Those questions are connected, but they are not the same. 
+Chapter 5 focuses on operationalization and measurement.
+:::
+
+## Popularity: One Word, Several Possible Meanings
+
+The popularity study offers a useful example because the word can mean different things in ordinary conversation. 
+If a researcher asks whether adolescents who persistently engage in violence become more popular, the concept needs a clear meaning.
+
+Imagine two possible definitions:
+
+1. **Popularity as being liked:** A young person is popular when many peers enjoy spending time with them.
+2. **Popularity as social status or influence:** A young person is popular when peers recognize their status or pay attention to their opinions and actions.
+
+These definitions could lead to different research questions. A study about being liked asks whether other adolescents feel warmly toward someone. A study about status or influence asks whether someone holds a prominent position in a peer group. The same person might rank differently under each definition.
+
+This does not mean that one definition is always correct. The best definition depends on the idea the theory proposes and the question the researchers want to answer. A theory about adolescents attracting attention or shaping behavior may call for a different understanding of popularity than a study about friendship or emotional support.
+
+A clear conceptual definition also helps readers understand what the study is *not* claiming. If popularity means social status, for example, the study may not tell us whether a person feels liked or supported. Stating the intended meaning helps set reasonable limits on the conclusions.
+
+## Concepts Have Boundaries
+
+A concept’s **boundaries** mark what it includes and excludes. 
+Without boundaries, a concept can become so broad that it is difficult to know what a study is actually about.
+
+Consider the difference between **social connection** and **friendship**. Social connection might include many kinds of relationships: close friends, acquaintances, supportive adults, or people someone spends time with. Friendship is narrower, but it still needs clarification. Does it mean a relationship both people recognize? A trusted relationship? A tie that continues over time?
+
+The women’s-prison study examined friendship and social-status networks among women in two prison units. The setting matters when we think about the concepts. A “friendship” in a prison unit may be shaped by shared routines, limited contact, safety, or the structure of the unit. The study’s definition needs to fit the relationships it aims to understand.
+
+The same issue arises with **legitimacy** in the camera study. 
+A person’s view of whether cameras were a legitimate technological innovation might involve whether they see cameras as appropriate, fair, useful, or deserving of support. 
+These ideas can be related, but they may not mean exactly the same thing. 
+Clarifying the concept helps readers understand which aspect of officers’ views the study addresses.
+
+Boundaries also apply to groups and time periods. 
+In the popularity study, the question concerns popularity trajectories during adolescence among people with different patterns of violent behavior. That is more specific than asking whether a person is “popular” in general. 
+The population and life period are part of the question’s scope.
+
+## Concepts Can Have Dimensions
+
+Some concepts contain distinct **dimensions**, or related parts that should be considered separately. 
+For example, health might include physical health and mental health. 
+Social organization might include friendship ties, social status, or influence. 
+A researcher may study one dimension or several, depending on the question.
+
+Before treating a concept as multidimensional, researchers should ask whether its dimensions are genuinely part of the idea they want to study. Dividing a concept into many parts can make a study harder to understand. Treating a complex concept as if it had only one part can leave out important meaning.
+
+Consider “social connection.” It might include:
+
+- the presence of relationships;
+- the strength or closeness of those relationships;
+- whether a person feels supported; and
+- the person’s position in a larger social group.
+
+These dimensions are connected, but a person could have many relationships and still feel unsupported. Someone could have a small number of close relationships but occupy a central position in a group. The definition should reflect the question the researcher wants to answer.
+
+A useful conceptual definition does not need to include every possible dimension. It needs to identify the parts that matter for the study and explain how they fit together.
+
+::: {.callout-tip title="A practical test"}
+After writing a definition, ask: **Could two readers use this definition and agree about what the concept includes?**
+
+If they would interpret it very differently, the definition may need more detail.
+:::
+
+## Three Studies, Three Conceptual Challenges
+
+The studies in this book give us different examples of why conceptualization matters.
+
+| Study | Concept to clarify | Questions a researcher should ask |
+|:--|:--|:--|
+| **Young (2014)** | Popularity | Does popularity mean being liked, having status, being influential, or something else? |
+| **Kreager et al. (2024)** | Social connection and marginalization | Does connection refer to friendship, social position, perceived support, or multiple parts of social life? |
+| **Young and Ready (2015)** | Views of camera legitimacy | What does it mean for officers to view cameras as legitimate? Does the concept concern fairness, appropriateness, support, or another idea? |
+
+The studies do not need to define their concepts in the same way. They examine different questions and settings. The point is to notice that a concept’s meaning affects what a study can tell us.
+
+For example, a study of popularity defined as social status may not answer whether popular adolescents are liked by their peers. A study of friendship ties may not fully describe whether people feel supported. And a study of camera legitimacy may not capture every aspect of an officer’s attitude toward the technology.
+
+Conceptualization helps make those distinctions visible.
+
+## Compare Definitions Before Choosing One
+
+Sometimes researchers can identify more than one reasonable definition of a concept. 
+Comparing alternatives can reveal what each one emphasizes.
+
+Suppose a student wants to study **neighborhood safety**. The concept might mean:
+
+- residents’ feelings of safety;
+- the amount of crime in the area;
+- the presence of conditions residents associate with danger; or
+- residents’ confidence that they can use public spaces without harm.
+
+These definitions would lead to different research questions. A question about feelings of safety is different from a question about recorded crime. Neither is automatically better; each addresses a different aspect of the broader idea.
+
+A useful definition should fit the study’s purpose, population, and setting. It should also be specific enough to guide later decisions about evidence. If the definition is too broad, researchers may find it difficult to decide what information they need. If it is too narrow, they may leave out an important part of the idea.
+
+When comparing definitions, researchers can ask:
+
+1. What does this definition include?
+2. What does it leave out?
+3. Does it fit the setting and population?
+4. Does it match the research question?
+5. Would a different definition lead to a different conclusion?
+
+These questions help researchers make deliberate choices rather than relying on an assumed everyday meaning.
+
+## Check Your Understanding
+
+For each pair of definitions, explain how the meaning of the concept changes.
+
+1. **Popularity A:** being liked by many peers.  
+   **Popularity B:** having high social status among peers.
+
+2. **Social connection A:** having many relationships.  
+   **Social connection B:** feeling that other people provide support.
+
+3. **Neighborhood safety A:** living in an area with low recorded crime.  
+   **Neighborhood safety B:** feeling safe while walking in the neighborhood.
+
+::: {.callout-note collapse="true" title="Check your answers"}
+1. The first definition focuses on approval or affection. The second focuses on status within a peer group. A person could be high in status without being liked by everyone.
+2. The first definition concerns the number of relationships. The second concerns whether a person experiences those relationships as supportive. Having many relationships does not necessarily mean feeling supported.
+3. The first definition uses recorded crime as the meaning of safety. The second concerns residents’ perceptions and experiences. The two definitions could produce different conclusions about the same neighborhood.
+:::
+
+## Test Your Knowledge: Define the Concept
+
+### The Scenario
+
+A student wants to study whether **trust in police** is related to whether people report crimes. Before deciding what information to collect, the student needs to clarify what “trust in police” means.
+
+### Your Task
+
+1. Write two different possible definitions of “trust in police.”
+2. What would each definition include?
+3. What might each definition leave out?
+4. How could the research question change depending on which definition the student chooses?
+5. Which definition seems to fit the question best? Explain your choice.
+
+::: {.callout-note collapse="true" title="Review the answers"}
+There is no single required definition. One possibility is that trust means believing police will respond fairly and respectfully. Another is that trust means believing police can respond effectively to crime. The first emphasizes fairness; the second emphasizes effectiveness. A study should clarify which meaning matters to its question, or explain why it includes both.
+:::
+
+## Data Investigation: Compare Two Definitions
+
+Choose a concept that appears in a published study or public discussion. Examples include fear of crime, police legitimacy, violence, school safety, or social isolation.
+
+1. Write two possible definitions of the concept.
+2. Identify what each definition includes and excludes.
+3. Explain how the research question would change under each definition.
+4. Decide which definition best fits the question you want to ask.
+
+## Project Connection: Define a Concept in Your Question
+
+Return to the research question you are developing for your portfolio. Choose one central concept.
+
+1. Write a one- or two-sentence definition of what the concept means in your study.
+2. List what the definition includes.
+3. Identify something related that the definition does not include.
+4. If the concept has multiple dimensions, name the dimensions that matter for your question.
+5. Explain why this definition fits your population and setting.
+
+Treat this as a working definition. You may revise it as you learn more about the question and the kinds of evidence that could help answer it.
+
+## Looking Ahead
+
+We have clarified what concepts can mean and why those meanings need boundaries. Next, we will consider how researchers represent concepts with evidence. Chapter 5 focuses on **operationalization and measurement**: deciding what observations, records, responses, or other information will stand for the concepts in a study.
+
+## Chapter Summary
+
+- **Conceptualization** is the process of clarifying what a concept means in a particular study.
+- Everyday words such as *popularity*, *social connection*, and *trust* can have several meanings.
+- A clear definition explains what a concept includes and excludes.
+- Some concepts have multiple dimensions; researchers should identify the dimensions that matter to their question.
+- Definitions shape research questions and the conclusions a study can support.
+- The popularity, women’s-prison, and body-camera studies offer different examples of concepts that require careful definition.
+- Conceptualization comes before operationalization and measurement. Chapter 5 will examine how researchers represent concepts with evidence.
+
+## Key Terms
+
+- **Concept:** An idea that researchers want to understand.
+- **Conceptualization:** The process of defining what a concept means in a particular study.
+- **Dimension:** A distinct part or aspect of a broader concept.
+- **Boundary:** What a definition includes and excludes.
+- **Operationalization:** The process of deciding how to represent a concept with observable information.

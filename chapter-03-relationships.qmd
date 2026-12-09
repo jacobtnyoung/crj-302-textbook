@@ -1,0 +1,277 @@
+# Relationships and Concepts
+
+## The Question
+
+::: {.callout-note title="Central question"}
+**Are sexual minority women isolated from friendships in prison?**
+:::
+
+A research question does more than name a topic. 
+It connects ideas. 
+This question asks whether women’s sexual identities are related to their friendships in prison.
+
+In *Sexuality, Social Organization, and Health in a Women’s Prison*, Derek Kreager, Yiwen Zhang, Julia Dillavou, and I examined sexuality, social relationships, attitudes, and health among 118 women in two prison units [@kreager2024sexuality]. 
+We found little evidence that sexual minority women were isolated in friendship or social-status networks. 
+We also found that older, longer-term residents were more likely to hold unfavorable views toward prison sex.
+
+The same idea appears in the body-worn camera study from the previous chapter. 
+In “Diffusion of Ideas and Technology,” Justin Ready and I asked whether officers’ views of cameras were related to the views of officers with whom they shared work incidents [@youngready2015diffusion].
+
+These studies examine different topics, but both connect concepts through relationships. 
+One asks whether officers’ social connections are related to their views of technology. 
+The other asks whether sexual identity is related to social relationships, attitudes, and health in prison. 
+This chapter focuses on how to identify those concepts and the relationships a research question proposes.
+
+## What You Will Learn
+
+After completing this chapter, you should be able to:
+
+1. Identify concepts in a research question.
+2. Describe the relationship a question proposes among its concepts.
+3. Distinguish a concept from a measure of that concept.
+4. Recognize questions about associations, group differences, and possible causal relationships.
+5. Explain why an observed relationship does not automatically establish causation.
+6. Identify concepts and relationships in published research.
+
+## The Roadmap: Where We Are
+
+The roadmap shows where this chapter fits in the book. 
+Part I builds a researchable question; Part II examines how different methods can investigate it. 
+The roadmap places this chapter in Part I, where we focus on identifying relationships and concepts.
+
+::: {.chapter-03}
+
+{{< include /_roadmap.qmd >}}
+
+:::
+
+The roadmap’s next step is to define what the concepts mean. 
+Chapter 4 focuses on **conceptualization**. 
+Chapter 5 then examines how researchers turn concepts into measures. 
+In this chapter, we are learning to recognize the ideas and relationships that those later decisions will address.
+
+## Research Questions Connect Concepts
+
+A **concept** is an idea that researchers want to understand. 
+Examples include social status, health, fear, trust, police legitimacy, and social isolation. 
+Concepts can be broad or abstract, which is why researchers need to clarify what they mean by them.
+
+A **relationship** describes how two or more concepts may be connected. 
+A question might ask whether one concept differs across groups, whether two concepts vary together, or whether one concept contributes to a change in another.
+
+Consider the central question:
+
+> **Are sexual minority women isolated from friendships in prison?**
+
+The question contains several concepts:
+
+| Part of the question | Concept or role |
+|:--|:--|
+| “Sexual minority women” | A group defined by sexual identity |
+| “Isolated” | A possible form of social marginalization |
+| “Friendships” | Social relationships among women in the prison |
+
+The question proposes a relationship between sexual identity and social relationships: are sexual minority women less connected to other women?
+
+This is still a conceptual question. 
+It does not yet tell us exactly how to identify a friendship, classify sexual identity, or measure isolation. 
+Those decisions require further work. 
+The first step is to see what ideas the question contains and how they are connected.
+
+::: {.callout-important title="A question links ideas"}
+When you read a research question, ask:
+
+- What concepts does it contain?
+- What relationship does it propose among those concepts?
+- What people, groups, events, or other units does it concern?
+:::
+
+## Concepts Are Not the Same as Measures
+
+A concept is the idea a researcher wants to understand. 
+A **measure** is a specific way to represent or observe that idea.
+
+For example, social isolation is a concept. 
+A researcher might represent it by asking people how many friends they have, by examining friendship nominations, or by asking whether they feel lonely. 
+Each approach gives information about social connection, but none is identical to the concept itself.
+
+The distinction matters because different measures can represent the same concept in different ways. Researchers need to decide whether a particular measure captures the meaning they intend. Chapters 4 and 5 take up those decisions in more detail.
+
+For now, separate these questions:
+
+| Question | Research decision |
+|:--|:--|
+| What idea do we want to understand? | Identify the concept |
+| What does that idea mean in this study? | Conceptualize it |
+| What observations will represent it? | Operationalize and measure it |
+
+In the women’s-prison study, concepts included sexual identity, friendship, social status, health, and attitudes toward sexual behavior in prison. The researchers then used survey responses and social-network nominations to examine those concepts. The measures are important, but they come after identifying the ideas and relationships in the research question.
+
+## Different Questions, Different Relationships
+
+Research questions can ask about several kinds of relationships. These are not rigid categories, but they can help us see what a question is asking.
+
+### Association
+
+An association question asks whether two concepts vary together.
+
+- Are officers’ views of camera legitimacy related to the views of officers with whom they share work incidents?
+- Is time spent in a prison unit related to women’s attitudes toward sexual behavior in prison?
+
+The word **related** signals that the question concerns a pattern or association. It does not, by itself, say that one concept causes the other.
+
+### Group Differences
+
+A group-difference question asks whether people, events, or other units differ according to a characteristic.
+
+- Do sexual minority women and heterosexual women differ in their positions in friendship networks?
+- Do women in different prison units differ in their attitudes toward sexual behavior?
+
+A group difference may be important, but it does not automatically explain why the groups differ.
+
+### Causal Relationships
+
+A causal question asks whether a change or condition in one concept produces a change in another.
+
+- Does working with officers who support body-worn cameras cause officers to view cameras more favorably?
+- Does social exclusion harm a person’s health?
+
+Causal language—such as *causes*, *influences*, or *leads to*—makes a stronger claim than language about association. Researchers need evidence and a research design suited to that claim. We will return to causal claims in later chapters.
+
+::: {.callout-tip title="Notice the wording"}
+“Are these concepts related?” asks about an association.
+
+“Does one concept cause a change in the other?” asks a causal question.
+
+The wording helps clarify the claim a researcher wants to examine. 
+The evidence and design determine how much support the study can provide for that claim.
+:::
+
+## Two Studies, Two Sets of Relationships
+
+The studies we have discussed so far offer different examples of how questions connect concepts.
+
+| Study | Concepts connected in the question | Relationship being examined |
+|:--|:--|:--|
+| **Kreager et al. (2024)** | Sexual identity, friendship ties, social status, attitudes, and health | Whether sexual identity is related to women’s social positions, attitudes, or health in prison |
+| **Young and Ready (2015)** | Shared work incidents, officers’ views of camera legitimacy, and camera use | Whether officers’ views are related to the views of officers with whom they share incidents, and whether legitimacy is related to camera use |
+
+In the camera-network study, officers who shared incidents were connected through their work. 
+The researchers examined whether those connections were related to how officers viewed cameras. 
+OUr results showed a small relationship between an officer’s view of camera legitimacy and the views of others in the officer’s shared-incident network [@youngready2015diffusion]. 
+That is evidence of a relationship. 
+It does not, by itself, prove that one officer changed another’s views.
+
+The women’s-prison study also examined several relationships. 
+We considered whether sexual minority women were marginalized in friendship and social-status networks, whether attitudes differed across prison units, and whether health was related to sexuality and social relationships. 
+We found little evidence that sexual minority women were isolated in friendship networks or had worse self-reported health than heterosexual peers [@kreager2024sexuality].
+
+Together, the studies show that research questions can connect multiple concepts. 
+A study may ask about identity and social ties, social ties and attitudes, or attitudes and behavior. 
+Identifying these relationships helps us understand what the researchers are trying to learn before we examine how they measured the concepts.
+
+## A Study Can Ask Several Related Questions
+
+The title of the women’s-prison article includes three broad ideas: sexuality, social organization, and health. 
+Each could lead to more focused questions:
+
+- Are sexual minority women less likely to be nominated as friends?
+- Are they less likely to be nominated as powerful or influential?
+- Do women’s attitudes toward prison sexual behavior differ across units?
+- Are attitudes related to age or time spent in the prison unit?
+- Are sexual identity and self-reported health related?
+
+These are related questions, but they do not ask the same thing. Each connects a different set of concepts. Researchers need to keep those differences visible rather than treating the article as if it asked one simple question.
+
+A useful habit is to write a research question and then underline its concepts. Next, draw or describe the proposed relationship among them. For example:
+
+> **Are sexual minority women isolated from friendships in prison?**  
+> Concepts: sexual identity and friendship connections.  
+> Proposed relationship: sexual identity may be related to social connection.
+
+This is not yet a complete study plan. It is a way to make the question’s structure visible.
+
+## Check Your Understanding
+
+For each question, identify the main concepts and describe the proposed relationship.
+
+1. Are officers who share more work incidents more likely to hold similar views about body-worn cameras?
+2. Do women in different prison units differ in their attitudes toward prison sexual behavior?
+3. Is social isolation related to self-reported health?
+4. Does being excluded from friendships cause poorer health?
+
+::: {.callout-note collapse="true" title="Check your answers"}
+1. **Concepts:** shared work incidents and views about cameras. **Relationship:** association between officers’ work connections and their views.
+2. **Concepts:** prison unit and attitudes toward prison sexual behavior. **Relationship:** group difference in attitudes across units.
+3. **Concepts:** social isolation and self-reported health. **Relationship:** association between isolation and health.
+4. **Concepts:** exclusion from friendships and health. **Relationship:** a proposed causal relationship. The wording claims that exclusion causes poorer health, which requires evidence that can support a causal conclusion.
+:::
+
+## Test Your Knowledge: Find the Relationship
+
+### The Scenario
+
+A researcher is interested in whether students who feel connected to classmates are more likely to attend class regularly. 
+The researcher also wonders whether this relationship differs between first-year and senior students.
+
+### Your Task
+
+1. What are the main concepts in the first question?
+2. What relationship does it propose?
+3. What additional concept appears in the second question?
+4. Does the question say that feeling connected causes attendance, or that the concepts are related?
+5. What would need to be clarified before the researcher could measure “feeling connected”?
+
+::: {.callout-note collapse="true" title="Review the answers"}
+1. The concepts are connection to classmates and class attendance.
+2. The question asks whether the concepts are associated: students who feel more connected may attend more regularly.
+3. Student year or class standing is added as a concept that may shape or alter the relationship.
+4. As worded, it asks whether the concepts are related. It does not establish that feeling connected causes attendance.
+5. The researcher would need to define what “feeling connected” means in this study. That is conceptualization, the focus of Chapter 4.
+:::
+
+## Data Investigation: Identify the Concepts
+
+Choose a research question from a published study, news article, or policy discussion. It can concern criminology or another topic.
+
+1. Write the question in your own words.
+2. Identify the concepts it contains.
+3. Describe the relationship it proposes.
+4. Does it ask about an association, a group difference, or a causal relationship?
+5. Does the wording make a stronger claim than the question’s evidence could likely support?
+
+## Project Connection: Make Your Question’s Structure Visible
+
+Return to your developing research question. You may choose a criminological topic or another topic you are curious about.
+
+1. Underline the concepts in your question.
+2. Write one sentence describing how those concepts might be related.
+3. Is your question about an association, a difference between groups, or a possible cause-and-effect relationship?
+4. Does the question contain more than two concepts? If so, can you make it more focused?
+5. Are you using causal language such as *causes*, *influences*, or *leads to*? If so, what kind of evidence would you need to support that claim?
+
+You do not need to define or measure every concept yet. The next chapters will help you make those decisions.
+
+## Looking Ahead
+
+We have identified concepts and the relationships research questions propose. The next step is to clarify what each concept means in a particular study. Chapter 4 focuses on **conceptualization**: developing clear meanings for the ideas we want to investigate.
+
+## Chapter Summary
+
+- A research question connects concepts by proposing a relationship among them.
+- A **concept** is an idea researchers want to understand; a **measure** is a way to represent or observe that idea.
+- Questions can ask whether concepts are associated, whether groups differ, or whether one concept causes a change in another.
+- The wording of a question signals the kind of relationship being proposed, but wording alone does not establish causation.
+- The women’s-prison study examined relationships among sexuality, social networks, attitudes, and health.
+- The camera-network study examined whether officers’ views were related to the views of officers with whom they shared work incidents.
+- A single article may ask several connected questions, each linking a different set of concepts.
+- Chapter 4 will clarify what concepts mean; Chapter 5 will address how researchers measure them.
+
+## Key Terms
+
+- **Association:** A relationship in which two or more concepts vary together.
+- **Causal relationship:** A relationship in which a change or condition in one concept produces a change in another.
+- **Concept:** An idea researchers want to understand.
+- **Group difference:** A relationship question asking whether groups differ on a concept or outcome.
+- **Measure:** A way of representing or observing a concept.
+- **Relationship:** A proposed connection among two or more concepts in a research question.
