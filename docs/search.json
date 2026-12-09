@@ -28,5 +28,315 @@
     "crumbs": [
       "Preface"
     ]
+  },
+  {
+    "objectID": "chapter-02-purpose-theory-units.html",
+    "href": "chapter-02-purpose-theory-units.html",
+    "title": "2  Research Purposes, Theory, and Units of Analysis",
+    "section": "",
+    "text": "2.1 The Question\nWhen police departments began introducing body-worn cameras, the technology was often described as a way to make police–citizen encounters more transparent. Department leaders saw cameras as a way to document encounters, respond to complaints, and collect evidence. But cameras would not accomplish those goals if officers did not see them as useful—or did not use them.\nThe two studies we have discussed examine body-worn cameras from different angles. In The Impact of On-Officer Video Cameras on Police–Citizen Contacts, Justin Ready and I asked whether assigning cameras to officers changed outcomes during police–citizen encounters, such as stop-and-frisks, citations, and arrests [@readyyoung2015impact]. This was primarily an evaluative question: did the camera program affect the outcomes it was intended to influence?\nIn “Diffusion of Ideas and Technology,” we asked a different question: where do officers’ views of a new technology come from? We examined whether officers’ shared work experiences and social connections were related to how they viewed cameras [@youngready2015diffusion]. This was primarily an explanatory question because it focused on how officers’ views might develop. Together, the studies show how researchers can investigate the same technology while pursuing different research purposes.\nThis chapter introduces three decisions that help shape a research study:\nWe will use the camera study to see how these decisions fit into the larger research process.",
+    "crumbs": [
+      "<span class='chapter-number'>2</span>  <span class='chapter-title'>Research Purposes, Theory, and Units of Analysis</span>"
+    ]
+  },
+  {
+    "objectID": "chapter-02-purpose-theory-units.html#the-question",
+    "href": "chapter-02-purpose-theory-units.html#the-question",
+    "title": "2  Research Purposes, Theory, and Units of Analysis",
+    "section": "",
+    "text": "NoteCentral question\n\n\n\nWhy do some officers see body-worn cameras as useful while others do not?\n\n\n\n\n\n\n\nPurpose: What is the study trying to accomplish?\nTheory: What explanation guides the study?\nUnit of analysis: What people, events, or other entities does the study examine?",
+    "crumbs": [
+      "<span class='chapter-number'>2</span>  <span class='chapter-title'>Research Purposes, Theory, and Units of Analysis</span>"
+    ]
+  },
+  {
+    "objectID": "chapter-02-purpose-theory-units.html#what-you-will-learn",
+    "href": "chapter-02-purpose-theory-units.html#what-you-will-learn",
+    "title": "2  Research Purposes, Theory, and Units of Analysis",
+    "section": "2.2 What You Will Learn",
+    "text": "2.2 What You Will Learn\nAfter completing this chapter, you should be able to:\n\nDistinguish among exploratory, descriptive, explanatory, predictive, and evaluative research purposes.\nExplain how theory helps researchers describe and explain patterns.\nDescribe how a theoretical explanation can lead to research questions and expectations.\nDefine a unit of analysis and distinguish it from a source of data or observation.\nIdentify the purpose, theoretical ideas, and units of analysis in a published study.\nExplain how the first and second parts of this book connect.",
+    "crumbs": [
+      "<span class='chapter-number'>2</span>  <span class='chapter-title'>Research Purposes, Theory, and Units of Analysis</span>"
+    ]
+  },
+  {
+    "objectID": "chapter-02-purpose-theory-units.html#from-an-interest-to-a-study",
+    "href": "chapter-02-purpose-theory-units.html#from-an-interest-to-a-study",
+    "title": "2  Research Purposes, Theory, and Units of Analysis",
+    "section": "2.3 From an Interest to a Study",
+    "text": "2.3 From an Interest to a Study\nA research project often begins with an interest, a puzzle, or something that seems worth understanding. That starting point is important, but it is not yet a research plan. Researchers need to clarify what they want to learn, what ideas can help explain it, and what evidence could help them answer their question.\nThe process is not a straight line. The question may change as researchers learn more. A theory may lead to new questions. A proposed measure may not capture the concept well. The evidence may suggest that an assumption should be reconsidered.\nThe figure below gives a roadmap for this book. Part I develops a researchable question and plans what evidence would be useful. Part II examines how different methods can investigate that same question. The process ends with conclusions, but those conclusions may also lead researchers to ask new questions.\n\n\n\n\n\n\n\nflowchart TD\n    A[\"An observation or problem\"] --&gt; B[\"A researchable question\"]\n\n    subgraph P1[\"Part I: Build the question\"]\n        direction LR\n        C[\"Purpose and theory\"] --&gt; D[\"Relationships and concepts\"]\n        D --&gt; E[\"Define and measure concepts\"]\n        E --&gt; F[\"Reliability, validity, population, and sample\"]\n    end\n\n    subgraph P2[\"Part II: Investigate the question\"]\n        direction LR\n        G[\"Study the same question using different methods&lt;br/&gt;Surveys, experiments, interviews, observation,&lt;br/&gt;administrative and network data, content analysis, and more\"]\n        G --&gt; H[\"Compare the evidence each method produces\"]\n    end\n\n    B --&gt; P1\n    P1 --&gt; P2\n    P2 --&gt; I[\"Draw conclusions and identify what remains uncertain\"]\n\n    classDef endpoint fill:#ffffff,stroke:#52677a,stroke-width:1.5px,color:#1b2e40;\n    classDef stage fill:#ffffff,stroke:#8292a2,stroke-width:1px,color:#1b2e40;\n\n    class A,B,I endpoint;\n    class C,D,E,F,G,H stage;\n    class C purpose_theory;\n    class D relationships_concepts;\n\n    style P1 fill:#f4f7fa,stroke:#52677a,stroke-width:1.5px,color:#1b2e40;\n    style P2 fill:#f4f7fa,stroke:#52677a,stroke-width:1.5px,color:#1b2e40;\n\n\n\n\n\n\n\nThe boxes show the two large movements of the book. Part I asks what a question means, what ideas or relationships it involves, and what evidence could address it. Part II asks how researchers can use different methods to study that question—and what each method can and cannot show. The highlighted step shows where we are now.",
+    "crumbs": [
+      "<span class='chapter-number'>2</span>  <span class='chapter-title'>Research Purposes, Theory, and Units of Analysis</span>"
+    ]
+  },
+  {
+    "objectID": "chapter-02-purpose-theory-units.html#research-has-different-purposes",
+    "href": "chapter-02-purpose-theory-units.html#research-has-different-purposes",
+    "title": "2  Research Purposes, Theory, and Units of Analysis",
+    "section": "2.4 Research Has Different Purposes",
+    "text": "2.4 Research Has Different Purposes\nResearchers can study the same topic for different reasons. The purpose of a study describes what the researcher hopes to learn. Five common purposes are exploratory, descriptive, explanatory, predictive, and evaluative.\n\n\n\n\n\n\n\n\nResearch purpose\nWhat the researcher wants to learn\nExample about body-worn cameras\n\n\n\n\nExploratory\nWhat is happening, or what questions should be asked?\nHow do officers describe their experiences with cameras?\n\n\nDescriptive\nWhat are the characteristics or patterns of a situation?\nHow many officers activate their cameras during recorded encounters?\n\n\nExplanatory\nWhy or how does a pattern occur?\nAre officers’ views related to the views of officers with whom they work?\n\n\nPredictive\nWhat is likely to happen under particular conditions?\nWhich officers are most likely to activate cameras during encounters?\n\n\nEvaluative\nIs a program or policy accomplishing its intended goals?\nDoes a camera program change police–citizen encounters or improve documentation?\n\n\n\nThese categories can overlap. A study may describe a pattern as it tries to explain it. An evaluation may examine both outcomes and the reasons a program succeeds or struggles. The categories help us identify a study’s main aim; they do not force every project into only one box.\nThe two studies discussed above illustrate different purposes. The body-camera outcomes study was primarily evaluative: it examined whether assigning cameras to officers was related to several outcomes during police–citizen contacts. The camera-network study was primarily explanatory: it examined whether officers’ shared work experiences and social connections were related to how they viewed cameras.\nThis distinction matters because research purpose is not the same as research method. “Explanatory” tells us what the researchers want to learn. It does not tell us whether they will use a survey, an experiment, interviews, or another method.\n\n\n\n\n\n\nTipQuick Learning Check\n\n\n\nMatch each research question with its primary purpose. Use each purpose once.\nResearch purposes\n\nA. Exploratory\nB. Descriptive\nC. Explanatory\nD. Predictive\nE. Evaluative\n\nResearch questions\n\nHow do officers describe the reasons they find body-worn cameras useful, intrusive, or both?\nWhat proportion of officers in a department view body-worn cameras as legitimate?\nAre officers’ views of cameras related to the views of officers with whom they share work incidents?\nWhich officers are most likely to activate their cameras during an encounter?\nDid introducing body-worn cameras change what happened during police–citizen encounters?\n\n\n\n\n\n\n\nNoteCheck your answers\n\n\n\n\n\n\nA. Exploratory — The question examines an issue to develop understanding and identify ideas for further study.\nB. Descriptive — The question asks how common a particular view is.\nC. Explanatory — The question examines a relationship that may help explain officers’ views.\nD. Predictive — The question asks which officers are likely to show a particular outcome.\nE. Evaluative — The question assesses whether a program or policy changed an intended outcome.",
+    "crumbs": [
+      "<span class='chapter-number'>2</span>  <span class='chapter-title'>Research Purposes, Theory, and Units of Analysis</span>"
+    ]
+  },
+  {
+    "objectID": "chapter-02-purpose-theory-units.html#theory-offers-an-explanation",
+    "href": "chapter-02-purpose-theory-units.html#theory-offers-an-explanation",
+    "title": "2  Research Purposes, Theory, and Units of Analysis",
+    "section": "2.5 Theory Offers an Explanation",
+    "text": "2.5 Theory Offers an Explanation\nA theory is an organized explanation of why or how a pattern occurs. Theories connect ideas and help researchers develop expectations about what they may observe.\nTheory does not mean a guess. A theory gives researchers a way to reason from an explanation to evidence. If a theory proposes that people’s views develop partly through their interactions with others, researchers can ask what pattern they would expect to see among people who interact frequently.\nThe camera study drew on ideas about technology, police culture, framing, and legitimacy. These ideas help explain why a department’s leaders and patrol officers might view the same technology differently.\nA frame is a way of interpreting an issue. An officer might see a camera as a useful tool for documenting an encounter or protecting the officer from a false complaint. Another officer might see it as unnecessary monitoring or as a limit on discretion. The technology is the same, but the meaning officers assign to it can differ.\nThe study also examined pragmatic legitimacy: whether officers saw cameras as reasonable and useful for achieving practical goals. If officers believed cameras could help them do their work, they might be more likely to regard the technology as legitimate and to use it.\nThe researchers proposed that officers’ views could develop through shared work experiences. Officers who participate in the same incidents have opportunities to discuss what happened and whether a camera would have been useful. Those exchanges may help shape how they understand the technology.\nIn simplified terms, the study’s theoretical expectation was:\n\nShared work experiences can connect officers and provide opportunities to exchange views. Those shared views may be related to whether officers consider cameras legitimate and use them.\n\nA theory helps researchers decide which relationships to examine. It also helps them explain why those relationships might occur. The evidence can support, challenge, or lead researchers to revise an explanation; a single study does not prove a theory once and for all.\n\n\n\n\n\n\nImportantTheory connects ideas to evidence\n\n\n\nA theory helps researchers explain why a pattern might occur. It also helps them decide what relationships to examine and what evidence could provide a test of the explanation.",
+    "crumbs": [
+      "<span class='chapter-number'>2</span>  <span class='chapter-title'>Research Purposes, Theory, and Units of Analysis</span>"
+    ]
+  },
+  {
+    "objectID": "chapter-02-purpose-theory-units.html#what-is-the-unit-of-analysis",
+    "href": "chapter-02-purpose-theory-units.html#what-is-the-unit-of-analysis",
+    "title": "2  Research Purposes, Theory, and Units of Analysis",
+    "section": "2.6 What Is the Unit of Analysis?",
+    "text": "2.6 What Is the Unit of Analysis?\nA study needs to make clear what it is studying. The unit of analysis is the person, group, event, organization, document, or other entity about which researchers want to draw conclusions.\nA common source of confusion is the difference between the unit of analysis and the data researchers collect. Researchers may collect several kinds of information, and those observations may not all be the same as the unit they want to understand.\n\n\n\n\n\n\n\nPossible unit of analysis\nExample question\n\n\n\n\nPeople\nDo officers who share work incidents have similar views of cameras?\n\n\nGroups\nDo police squads differ in how they regard cameras?\n\n\nEvents\nAre cameras activated during particular kinds of police–citizen encounters?\n\n\nOrganizations\nDo departments with different camera policies use the technology differently?\n\n\nDocuments or media\nHow do police departments describe cameras in public policy documents?\n\n\n\nIn the network analysis, the researchers were interested in officers: how officers’ views of camera legitimacy changed and whether those views were related to the views of officers with whom they shared incidents. An officer was therefore the main unit of analysis for that question.\nThe researchers also collected information about incidents. Field-contact forms documented what happened during police–citizen encounters, including whether an officer activated a camera. Those incident records helped researchers identify which officers shared incidents and examine camera activation.\nSo the study included information at more than one level:\n\nThe officer was the unit of analysis for questions about camera views and relationships among officers.\nThe incident was the unit for examining whether a camera was activated during a particular encounter.\nThe shared incident created a connection between officers in the network.\n\nThe unit of analysis depends on the question. If the question is whether officers who work together have similar views, the analysis focuses on officers and their relationships. If the question is whether cameras are activated during particular encounters, the analysis focuses on incidents.\n\n\n\n\n\n\nTipAsk what the conclusion is about\n\n\n\nTo identify a study’s unit of analysis, ask: What is the researcher trying to describe or explain? The answer may be a person, group, event, organization, or something else.",
+    "crumbs": [
+      "<span class='chapter-number'>2</span>  <span class='chapter-title'>Research Purposes, Theory, and Units of Analysis</span>"
+    ]
+  },
+  {
+    "objectID": "chapter-02-purpose-theory-units.html#working-through-the-research-process",
+    "href": "chapter-02-purpose-theory-units.html#working-through-the-research-process",
+    "title": "2  Research Purposes, Theory, and Units of Analysis",
+    "section": "2.7 Working Through the Research Process",
+    "text": "2.7 Working Through the Research Process\nThe roadmap in the figure gives us a way to locate each part of the study. We can trace the project from its starting puzzle to the evidence and conclusions.\n\n\n\n\n\n\n\nStage in the roadmap\nHow the camera-network study fits\n\n\n\n\nAn observation or problem\nPolice departments were adopting cameras, but leaders and patrol officers did not necessarily see the technology in the same way.\n\n\nA researchable question\nWhere do officers’ views of a new technology come from? More specifically, are officers’ views related to the views of officers with whom they share work incidents?\n\n\nPurpose and theory\nThe study’s main purpose was explanatory. Ideas about framing, legitimacy, police culture, and social interaction suggested that officers’ views might develop through shared experiences.\n\n\nRelationships, concepts, and units\nThe study examined the relationship between officers’ shared-incident connections and their views of camera legitimacy. Officers were the main unit of analysis for this network question; incidents supplied information about their connections and camera use.\n\n\nResearch design and evidence\nThe study included 100 officers in a large southwestern police department. Fifty officers were assigned to wear cameras; 50 served as a comparison group. Of the 50 in the camera group, 25 volunteered and 25 were randomly assigned. The comparison officers were matched to the camera group on characteristics such as age, race, gender, and patrol assignment.\n\n\nMethods and analysis\nOfficers completed surveys at two points in time. Field-contact forms documented 2,202 incidents over four months. The researchers used shared incidents to examine whether officers’ views were related to the views of other officers in their work network.\n\n\nConclusions and limits\nOfficers’ views of camera legitimacy were related to the views of officers in their shared-incident network, though the relationship was small. Officers’ views changed little simply because they had firsthand camera experience. The study suggests that social connections may matter, but it does not establish that those connections alone caused views to change.\n\n\n\nThis study also shows why a research question must be distinguished from the methods used to answer it. Its main question concerned where officers’ views came from. To investigate that question, the researchers used officer surveys, incident records, and information about shared work experiences. Later chapters will look more closely at surveys, experiments, and network data.\nThe study’s design also needs careful description. The authors characterized it as a quasi-experimental evaluation. Half of the camera group volunteered, while the other half were randomly assigned; comparison officers were matched to the camera group. This combination matters when interpreting what the study can tell us about camera assignment and officers’ views.\nThe study found a small relationship between officers’ views and the views of officers with whom they shared incidents. That finding is consistent with the idea that social interaction may help shape views. But the study was conducted in one department over a limited period. Other departments, policies, or work conditions might produce different patterns. And because officers were connected through shared incidents, the observed relationship does not by itself prove that one officer changed another officer’s mind.\nThe findings also raise a practical question: if officers’ views can spread through work relationships, might the way cameras are introduced affect how quickly they are accepted? The authors discussed the possibility of distributing early camera users across the department so more officers could encounter them in shared work. That is an implication to consider, not a rule that the study can establish for every department.",
+    "crumbs": [
+      "<span class='chapter-number'>2</span>  <span class='chapter-title'>Research Purposes, Theory, and Units of Analysis</span>"
+    ]
+  },
+  {
+    "objectID": "chapter-02-purpose-theory-units.html#check-your-understanding",
+    "href": "chapter-02-purpose-theory-units.html#check-your-understanding",
+    "title": "2  Research Purposes, Theory, and Units of Analysis",
+    "section": "2.8 Check Your Understanding",
+    "text": "2.8 Check Your Understanding\n\nA researcher asks, “How many officers in this department support body-worn cameras?” What is the primary purpose of this question?\nA researcher asks, “Are officers who share more incidents more likely to see cameras as legitimate?” Is this primarily descriptive or explanatory?\nIf the researcher wants to draw conclusions about officers’ views, what is the unit of analysis?\nIf the researcher examines camera activation during individual encounters, what is the unit of analysis?\nWhy does a relationship between officers’ views and their network connections not automatically prove that one officer influenced another?\n\n\n\n\n\n\n\nNoteCheck your answers\n\n\n\n\n\n\nIt is primarily descriptive because it asks how common a view is.\nIt is primarily explanatory because it examines a relationship that may help explain officers’ views.\nThe unit of analysis is the officer.\nThe unit of analysis is the incident or encounter.\nOfficers may be similar for other reasons, or they may select into work relationships with people who already share their views. A relationship in the data is evidence to examine, but it does not by itself establish the cause.",
+    "crumbs": [
+      "<span class='chapter-number'>2</span>  <span class='chapter-title'>Research Purposes, Theory, and Units of Analysis</span>"
+    ]
+  },
+  {
+    "objectID": "chapter-02-purpose-theory-units.html#test-your-knowledge-who-or-what-is-being-studied",
+    "href": "chapter-02-purpose-theory-units.html#test-your-knowledge-who-or-what-is-being-studied",
+    "title": "2  Research Purposes, Theory, and Units of Analysis",
+    "section": "2.9 Test Your Knowledge: Who or What Is Being Studied?",
+    "text": "2.9 Test Your Knowledge: Who or What Is Being Studied?\n\n2.9.1 The Scenario\nA researcher wants to know whether officers who work together are more likely to support a new department policy. The researcher surveys officers and uses schedules to identify which officers worked the same shifts. A second researcher wants to know whether the policy changes what happens during police–citizen encounters.\n\n\n2.9.2 Your Task\n\nWhat is the unit of analysis in the first researcher’s main question?\nWhat information helps identify the relationships among officers?\nWhat is the likely unit of analysis in the second researcher’s question?\nHow do the two questions differ in purpose?\nWhat additional evidence might help explain why officers support or oppose the policy?\n\n\n\n\n\n\n\nNoteReview the answers\n\n\n\n\n\n\nThe first researcher’s unit of analysis is the officer.\nWork schedules identify which officers worked together and therefore may have had opportunities to interact.\nThe second researcher’s unit of analysis is likely the encounter, because the question asks what happens during police–citizen encounters.\nThe first question is primarily explanatory because it examines whether officer relationships are related to policy support. The second is evaluative because it asks whether the policy changes outcomes.\nInterviews, open-ended survey responses, observations, or documents about the policy could help researchers understand the reasons behind officers’ views.",
+    "crumbs": [
+      "<span class='chapter-number'>2</span>  <span class='chapter-title'>Research Purposes, Theory, and Units of Analysis</span>"
+    ]
+  },
+  {
+    "objectID": "chapter-02-purpose-theory-units.html#data-investigation-find-the-unit",
+    "href": "chapter-02-purpose-theory-units.html#data-investigation-find-the-unit",
+    "title": "2  Research Purposes, Theory, and Units of Analysis",
+    "section": "2.10 Data Investigation: Find the Unit",
+    "text": "2.10 Data Investigation: Find the Unit\nChoose a published criminology, criminal justice, or social science study. Look at its research question and the description of its data.\n\nWhat is the study trying to understand?\nWhat is its main unit of analysis?\nWhat information did researchers collect?\nAre the data records the same as the unit of analysis? Explain.\nWhat is the study’s main purpose: exploratory, descriptive, explanatory, predictive, evaluative, or a combination?",
+    "crumbs": [
+      "<span class='chapter-number'>2</span>  <span class='chapter-title'>Research Purposes, Theory, and Units of Analysis</span>"
+    ]
+  },
+  {
+    "objectID": "chapter-02-purpose-theory-units.html#project-connection-clarify-your-question",
+    "href": "chapter-02-purpose-theory-units.html#project-connection-clarify-your-question",
+    "title": "2  Research Purposes, Theory, and Units of Analysis",
+    "section": "2.11 Project Connection: Clarify Your Question",
+    "text": "2.11 Project Connection: Clarify Your Question\nReturn to the question you began developing in Chapter 1. You may choose a criminological topic or another topic you are curious about.\n\nWhat is the main purpose of your question?\nWhat explanation or theory might help you think about it?\nWhat relationship, if any, are you trying to understand?\nWhat is the unit of analysis: people, groups, events, organizations, documents, or something else?\nDoes the question focus on one unit of analysis, or are you asking about more than one?\nWhat kind of evidence might help answer it?\n\nYou do not need to settle every decision now. As you move through this book, you will refine your question and consider how different methods could provide different kinds of evidence.",
+    "crumbs": [
+      "<span class='chapter-number'>2</span>  <span class='chapter-title'>Research Purposes, Theory, and Units of Analysis</span>"
+    ]
+  },
+  {
+    "objectID": "chapter-02-purpose-theory-units.html#looking-ahead",
+    "href": "chapter-02-purpose-theory-units.html#looking-ahead",
+    "title": "2  Research Purposes, Theory, and Units of Analysis",
+    "section": "2.12 Looking Ahead",
+    "text": "2.12 Looking Ahead\nA research question often contains a relationship between ideas. Before researchers can measure or study that relationship, they need to identify its concepts and decide what those concepts mean. The next chapter focuses on relationships and concepts.",
+    "crumbs": [
+      "<span class='chapter-number'>2</span>  <span class='chapter-title'>Research Purposes, Theory, and Units of Analysis</span>"
+    ]
+  },
+  {
+    "objectID": "chapter-02-purpose-theory-units.html#chapter-summary",
+    "href": "chapter-02-purpose-theory-units.html#chapter-summary",
+    "title": "2  Research Purposes, Theory, and Units of Analysis",
+    "section": "2.13 Chapter Summary",
+    "text": "2.13 Chapter Summary\n\nA research purpose describes what a study is trying to learn. Common purposes include exploratory, descriptive, explanatory, predictive, and evaluative.\nA single study may serve more than one purpose, but identifying its main purpose clarifies what kind of answer it seeks.\nTheory is an organized explanation of why or how a pattern occurs. It helps researchers identify relationships and develop expectations.\nThe camera-network study used ideas about technology, framing, legitimacy, police culture, and social interaction to examine where officers’ views might come from.\nThe unit of analysis is the person, group, event, organization, document, or other entity a researcher wants to describe or explain.\nA study may collect data at one level while drawing conclusions at another. The camera-network study used incident records to examine questions about officers and their relationships.\nPart I of this book builds a researchable question. Part II examines how different methods can investigate that same question.\nA relationship between two things does not by itself prove that one caused the other. Researchers must consider design, alternative explanations, and the limits of their evidence.",
+    "crumbs": [
+      "<span class='chapter-number'>2</span>  <span class='chapter-title'>Research Purposes, Theory, and Units of Analysis</span>"
+    ]
+  },
+  {
+    "objectID": "chapter-02-purpose-theory-units.html#key-terms",
+    "href": "chapter-02-purpose-theory-units.html#key-terms",
+    "title": "2  Research Purposes, Theory, and Units of Analysis",
+    "section": "2.14 Key Terms",
+    "text": "2.14 Key Terms\n\nExplanatory research: Research that examines why or how a pattern or relationship occurs.\nExploratory research: Research that examines a topic or problem to develop understanding and identify useful questions.\nDescriptive research: Research that describes the characteristics, frequency, or distribution of a phenomenon.\nEvaluative research: Research that assesses a program, policy, or intervention.\nPredictive research: Research that uses information to anticipate an outcome or pattern.\nPragmatic legitimacy: The perception that an action, policy, or technology is reasonable or acceptable because it serves practical goals.\nResearch purpose: What a study is trying to learn.\nTheory: An organized explanation of why or how a pattern occurs.\nUnit of analysis: The person, group, event, organization, document, or other entity about which a study seeks to draw conclusions.",
+    "crumbs": [
+      "<span class='chapter-number'>2</span>  <span class='chapter-title'>Research Purposes, Theory, and Units of Analysis</span>"
+    ]
+  },
+  {
+    "objectID": "chapter-01-inquiry.html",
+    "href": "chapter-01-inquiry.html",
+    "title": "1  Research Questions and Scientific Inquiry",
+    "section": "",
+    "text": "1.1 The Question\nWhen body-worn cameras entered public debate, they were often presented as a way to improve police–citizen interactions. Supporters hoped cameras could document encounters, strengthen accountability, reduce complaints, and change behavior. In 2016, 93% of the public and 66% of police officers surveyed said they favored camera use, and nearly half of U.S. law enforcement agencies had acquired cameras by that year (Pew Research Center; Bureau of Justice Statistics).\nBut a promising idea is not the same as a demonstrated result. To know whether cameras mattered, researchers needed to study what happened during encounters with and without cameras. It is easy to look back over the last decade and see the impact of cameras on policing. But, in 2015 we really didn’t know whether cameras were effective.\nIn The Impact of On-Officer Video Cameras on Police–Citizen Contacts, my colleague Justin Ready and I examined that question through a controlled field experiment in the Mesa Police Department [@readyyoung2015impact]. The study compared 50 officers assigned cameras with 50 matched officers without cameras and analyzed nearly four thousand reports of police–citizen contacts. In a nutshell, we found that police officers assigned cameras were less likely to conduct stop-and-frisks, more likely to issue citations and initiate encounters, and no more or less likely to make arrests.\nSo, did cameras “work”? The answer depends on what we mean by work. Did they reduce one kind of police action? Increase another? Change how often officers initiated contact? A research question helps make those claims specific enough to examine.\nThe public discussion around cameras also raised broader questions about what video can show and what policies are needed for cameras to promote transparency. We addressed these issues in three public-facing articles: “Three Myths about Police Body Cams,” “A Tale of Two Cities,” and “The Unfulfilled Potential of Police Body Cameras in the Era of Black Lives Matter” [@readyyoung2014myths; @readyyoung2014twocities; @readyyoung2020unfulfilled]. These pieces help illustrate the debate surrounding cameras. The controlled experiment addressed a more specific question: whether camera assignment was related to outcomes during police–citizen contacts.\nThis example introduces the central idea of the chapter: science is a way of knowing. It offers a method for examining questions about the world using systematic observation and evidence.",
+    "crumbs": [
+      "<span class='chapter-number'>1</span>  <span class='chapter-title'>Research Questions and Scientific Inquiry</span>"
+    ]
+  },
+  {
+    "objectID": "chapter-01-inquiry.html#the-question",
+    "href": "chapter-01-inquiry.html#the-question",
+    "title": "1  Research Questions and Scientific Inquiry",
+    "section": "",
+    "text": "NoteCentral question\n\n\n\nDo body-worn cameras change what happens during police–citizen encounters?",
+    "crumbs": [
+      "<span class='chapter-number'>1</span>  <span class='chapter-title'>Research Questions and Scientific Inquiry</span>"
+    ]
+  },
+  {
+    "objectID": "chapter-01-inquiry.html#what-you-will-learn",
+    "href": "chapter-01-inquiry.html#what-you-will-learn",
+    "title": "1  Research Questions and Scientific Inquiry",
+    "section": "1.2 What You Will Learn",
+    "text": "1.2 What You Will Learn\nAfter completing this chapter, you should be able to:\n\nExplain how science is a way of knowing.\nDefine empiricism and empirical evidence.\nCompare scientific inquiry with other ways people develop knowledge.\nDistinguish empirical questions from questions that require value judgments.\nExplain what makes a research question focused and answerable with evidence.\nDescribe how a research question guides the evidence a study needs.\nExplain why conclusions should match the evidence and remain open to revision.",
+    "crumbs": [
+      "<span class='chapter-number'>1</span>  <span class='chapter-title'>Research Questions and Scientific Inquiry</span>"
+    ]
+  },
+  {
+    "objectID": "chapter-01-inquiry.html#science-as-a-way-of-knowing",
+    "href": "chapter-01-inquiry.html#science-as-a-way-of-knowing",
+    "title": "1  Research Questions and Scientific Inquiry",
+    "section": "1.3 Science as a Way of Knowing",
+    "text": "1.3 Science as a Way of Knowing\nPeople learn about the world in many ways. We draw on personal experience, intuition, what trusted people tell us, what we have been taught, and what has been passed down through tradition. We also use reasoning to connect ideas and work through problems. These ways of knowing help us make sense of everyday life. They can give us useful information and help us notice questions worth exploring.\nBut they do not always lead to the same conclusions. Two people may have different experiences. Intuition can feel convincing even when it is mistaken. Experts can disagree, and accepted ideas can change. When we want to investigate a question systematically, we need ways to examine our beliefs and consider whether evidence supports them.\nScience is one way of knowing. It is a method for developing knowledge through careful, organized observation. The idea that knowledge comes from experience and observation is called empiricism. The word empiricism comes from the Greek empeiria, meaning “experience.” It describes the idea that knowledge about the world can be developed through experience and observation. Empirical evidence is information gathered through observation or experience: what people say or do, what researchers record, what documents contain, or what data show.\nIn the body-camera study, the claim was not simply that cameras seemed like a good idea. We examined reports of police–citizen contacts and compared outcomes for officers assigned cameras with outcomes for officers who were not. The evidence could then be used to evaluate specific claims about officers’ behavior.\nScience begins with questions about the world and uses evidence to develop, examine, and revise explanations. The process does not guarantee that every study will reach the truth. Observations can be incomplete, measures can be imperfect, and researchers can make mistakes. Scientific knowledge remains open to review because a claim should be evaluated in light of the evidence behind it. Science is a process.\n\n\n\n\n\n\nImportantScience connects claims to evidence\n\n\n\nA claim becomes scientific when it can be examined through systematic observation. Researchers need to explain what they observed, how they gathered the evidence, and how they reached their conclusions.",
+    "crumbs": [
+      "<span class='chapter-number'>1</span>  <span class='chapter-title'>Research Questions and Scientific Inquiry</span>"
+    ]
+  },
+  {
+    "objectID": "chapter-01-inquiry.html#different-ways-of-knowing",
+    "href": "chapter-01-inquiry.html#different-ways-of-knowing",
+    "title": "1  Research Questions and Scientific Inquiry",
+    "section": "1.4 Different Ways of Knowing",
+    "text": "1.4 Different Ways of Knowing\nConsider the claim that body-worn cameras change officers’ behavior. Someone might believe it because they saw a video of an encounter, heard an officer discuss wearing a camera, read an expert’s opinion, or learned about a department that adopted cameras. Each source could prompt a useful question. Scientific inquiry asks what evidence would help evaluate the claim and how that evidence was gathered.\n\n\n\n\n\n\n\n\n\nWay of knowing\nExample\nWhat it can offer\nA question to consider\n\n\n\n\nPersonal experience\n“The officers I know act differently when their cameras are on.”\nA close view of a person’s experience\nHow typical is this experience?\n\n\nIntuition\n“People probably behave better when they know they are being recorded.”\nA hunch or starting point for inquiry\nWhat evidence would show whether this happens?\n\n\nAuthority\n“A police chief says cameras improve accountability.”\nKnowledge from someone with relevant experience or expertise\nWhat evidence supports the claim?\n\n\nTradition\n“This is how police departments have always handled new technology.”\nIdeas and practices passed across time\nDoes the tradition describe current conditions?\n\n\nScientific inquiry\n“Researchers compare observed outcomes for officers with and without cameras.”\nEvidence gathered and interpreted through explicit methods\nHow were the observations made, and what conclusions can they support?\n\n\n\nIt is important to emphasize that different ways of knowing are not inferior to science. Personal experience can help researchers identify important topics. Experts can point to relevant research. Tradition can suggest questions about how practices developed. Intuition can offer a hunch worth testing. Reasoning helps researchers connect evidence to explanations. But different ways of knowing something provide different routes to knowledge.\nWhat distinguishes science is that its claims are tied to evidence that can be examined and challenged. A scientific explanation must answer to what researchers can observe, not only to what seems reasonable or has been believed before.\nScience does not eliminate judgment. Researchers make choices about which questions to ask, which evidence to collect, and how to interpret what they find. Those choices should be made carefully and explained clearly so others can evaluate them.",
+    "crumbs": [
+      "<span class='chapter-number'>1</span>  <span class='chapter-title'>Research Questions and Scientific Inquiry</span>"
+    ]
+  },
+  {
+    "objectID": "chapter-01-inquiry.html#what-makes-scientific-inquiry-systematic",
+    "href": "chapter-01-inquiry.html#what-makes-scientific-inquiry-systematic",
+    "title": "1  Research Questions and Scientific Inquiry",
+    "section": "1.5 What Makes Scientific Inquiry Systematic?",
+    "text": "1.5 What Makes Scientific Inquiry Systematic?\nScientific inquiry is not simply collecting information. Researchers make deliberate choices about what to study, what evidence to gather, and how to interpret it. They explain those choices so readers can assess whether the evidence supports the conclusions.\nA simplified research process looks like this:\n\n\n\n\n\n\n\n\nStep\nWhat researchers do\nBody-camera example\n\n\n\n\nNotice something worth understanding\nIdentify an issue or pattern that raises a question.\nBody-worn cameras were being presented as a way to improve police–citizen encounters.\n\n\nAsk a question\nTurn the issue into something specific to investigate.\nDo cameras change what happens during these encounters?\n\n\nDecide what evidence would help\nIdentify the observations needed to answer the question.\nResearchers choose which outcomes to examine, such as arrests, citations, stop-and-frisks, or officer-initiated encounters.\n\n\nGather and examine the evidence\nUse a method suited to the question and look for patterns in the observations.\nResearchers compare relevant outcomes for officers assigned cameras and officers without cameras.\n\n\nDraw a conclusion and consider its limits\nExplain what the evidence suggests, what it cannot establish, and what remains uncertain.\nResearchers describe which outcomes differed and consider how the study’s design and setting limit the conclusions.\n\n\n\nThe steps do not always occur in a straight line. Examining evidence may reveal that a question is too broad or that an important outcome was not measured. Researchers may revise the question or gather additional information. Scientific inquiry is systematic, but it is also a process of learning and correction.\nScientific knowledge is also cumulative. A study may support, refine, or challenge earlier work. Over time, researchers can compare findings across settings and populations. One study rarely provides a final answer to a complex question. You may sometimes here researchers and academics talk about “the literature” or “the body of knowledge”. This cumulative knowledge base is a key strength of a scientific approach to knowing.",
+    "crumbs": [
+      "<span class='chapter-number'>1</span>  <span class='chapter-title'>Research Questions and Scientific Inquiry</span>"
+    ]
+  },
+  {
+    "objectID": "chapter-01-inquiry.html#empirical-questions-and-value-questions",
+    "href": "chapter-01-inquiry.html#empirical-questions-and-value-questions",
+    "title": "1  Research Questions and Scientific Inquiry",
+    "section": "1.6 Empirical Questions and Value Questions",
+    "text": "1.6 Empirical Questions and Value Questions\nScientific inquiry is especially useful for questions that can be investigated through observation. These are empirical questions. For example:\n\nDid officers assigned body-worn cameras make fewer arrests?\nDid officers with cameras issue more citations?\nDid cameras change the number of officer-initiated encounters?\nDid camera assignment affect different outcomes in different ways?\n\nOther questions ask what should happen or what is fair. These involve values and judgment. For example:\n\nShould officers be required to wear body-worn cameras?\nHow much privacy should officers and members of the public have during recorded encounters?\nShould agencies prioritize accountability, officer safety, or discretion when setting camera policies?\n\nResearch can inform these discussions, but these are not research questions. Evidence may help us understand how cameras affect officers, residents, and agency practices. But evidence alone cannot decide which values society should prioritize. Empirical findings and ethical or political judgment can work together, but they answer different kinds of questions.\n\n\n\n\n\n\n\nQuestion\nWhat kind of question is it?\n\n\n\n\nDid camera assignment change the number of arrests?\nEmpirical\n\n\nShould officers be required to wear cameras?\nNormative; it asks what should be required\n\n\nDid camera assignment change more than one kind of police action?\nEmpirical\n\n\nHow much privacy should people have during recorded encounters?\nA question involving values and judgment\n\n\n\n\n\n\n\n\n\nTipAsk what kind of answer the question needs\n\n\n\nIf a question asks what happens, how often something occurs, or whether two things are related, it may be empirically investigated. If it asks what is right, fair, or best, it also requires a judgment about values.",
+    "crumbs": [
+      "<span class='chapter-number'>1</span>  <span class='chapter-title'>Research Questions and Scientific Inquiry</span>"
+    ]
+  },
+  {
+    "objectID": "chapter-01-inquiry.html#from-a-topic-to-a-research-question",
+    "href": "chapter-01-inquiry.html#from-a-topic-to-a-research-question",
+    "title": "1  Research Questions and Scientific Inquiry",
+    "section": "1.7 From a Topic to a Research Question",
+    "text": "1.7 From a Topic to a Research Question\nA topic names a broad area of interest. Body-worn cameras, police accountability, and police–citizen interactions are topics. A research question identifies what a researcher wants to learn about a topic.\n\n\n\n\n\n\n\nTopic\nPossible research question\n\n\n\n\nBody-worn cameras\nDo body-worn cameras change what happens during police–citizen encounters?\n\n\nPolice behavior\nDoes camera assignment change how often officers make arrests or issue citations?\n\n\nAccountability\nDo cameras change the number of complaints about police conduct?\n\n\n\nA research question gives inquiry direction. It helps researchers decide what evidence they need and what kind of answer they can reasonably provide. “Do cameras work?” is an important starting point, but it is too broad by itself. A study needs to specify what outcome would count as cameras “working.”\nA useful research question is:\n\nClear: Readers can understand what the researcher wants to learn.\nFocused: The question has a manageable scope.\nEmpirical: It can be addressed with evidence.\nMeaningful: The answer could help us understand an issue that matters.\nFeasible: The researcher can reasonably gather the needed evidence.\n\nThese qualities are starting points, not a rigid checklist. A question may need several revisions before it is clear and workable. Throughout this book, you will return to your own question and refine it as you learn more about research design and methods.",
+    "crumbs": [
+      "<span class='chapter-number'>1</span>  <span class='chapter-title'>Research Questions and Scientific Inquiry</span>"
+    ]
+  },
+  {
+    "objectID": "chapter-01-inquiry.html#worked-example-do-cameras-change-policecitizen-contacts",
+    "href": "chapter-01-inquiry.html#worked-example-do-cameras-change-policecitizen-contacts",
+    "title": "1  Research Questions and Scientific Inquiry",
+    "section": "1.8 Worked Example: Do Cameras Change Police–Citizen Contacts?",
+    "text": "1.8 Worked Example: Do Cameras Change Police–Citizen Contacts?\nOur study examined whether officers assigned cameras behaved differently during police–citizen contacts [@readyyoung2015impact]. Let’s use it to see how a research question guides inquiry.\n\n1.8.1 1. Identify the Topic\nThe broad topic is body-worn cameras in policing. Supporters expected cameras to improve accountability and interactions between officers and the public.\n\n\n1.8.2 2. Focus the Question\nInstead of asking whether cameras “work” in general, the study asked whether camera assignment was associated with specific outcomes during police–citizen contacts.\n\n\n1.8.3 3. Identify the Outcomes\nThe researchers examined several behaviors, including arrests, citations, stop-and-frisks, and whether officers initiated encounters. These outcomes let the researchers ask more than one version of “Did cameras matter?”\n\n\n1.8.4 4. Consider the Comparison\nThe study included 100 Mesa police officers: 50 were assigned cameras and compared with 50 matched officers who were not assigned cameras. The camera group included officers who volunteered and officers who were assigned cameras. This matters when interpreting the findings: the comparison was structured, but camera assignment was not simply random for every officer.\n\n\n1.8.5 5. Interpret the Findings\nThe study found that officers assigned cameras were less likely to conduct stop-and-frisks and more likely to issue citations and initiate encounters. After other factors were considered, camera assignment did not predict arrests.\nThe results do not reduce to a single yes-or-no answer. The cameras were associated with changes in some outcomes but not others. That is why researchers need to define what they mean by “work” before drawing conclusions.\n\n\n1.8.6 6. Consider the Limits\nThe study examined officers in one department and one period of time. Its results cannot automatically be applied to every department, camera policy, or police–citizen encounter. The findings also depend on which outcomes were measured and how the comparison was made.\n\n\n\n\n\n\nWarningOne policy can have several outcomes\n\n\n\nA policy may change some outcomes and leave others unchanged. Researchers should identify the outcomes they study and avoid treating one result as a complete answer to a broad question.",
+    "crumbs": [
+      "<span class='chapter-number'>1</span>  <span class='chapter-title'>Research Questions and Scientific Inquiry</span>"
+    ]
+  },
+  {
+    "objectID": "chapter-01-inquiry.html#check-your-understanding",
+    "href": "chapter-01-inquiry.html#check-your-understanding",
+    "title": "1  Research Questions and Scientific Inquiry",
+    "section": "1.9 Check Your Understanding",
+    "text": "1.9 Check Your Understanding\nA city reports that complaints against officers declined after it introduced body-worn cameras.\n\nWhat is the broad topic?\nWrite a focused empirical question that could investigate the claim.\nWhat evidence would help determine whether complaints declined?\nWhat else might have changed during the same period?\nWould a decline in complaints alone prove that cameras improved police–citizen interactions? Explain.\n\n\n\n\n\n\n\nNoteCheck your answers\n\n\n\n\n\n\nThe broad topic is body-worn cameras, police complaints, or police accountability.\nOne possible question is: “Did the number of complaints against officers decline after the department introduced body-worn cameras?”\nResearchers would need complaint data from before and after implementation and a clear way to compare the periods.\nComplaint procedures, staffing, reporting behavior, enforcement practices, or other policies may have changed.\nNo. A decline in complaints could have several explanations. Researchers would need to consider other changes and clarify what they mean by “improved interactions.”",
+    "crumbs": [
+      "<span class='chapter-number'>1</span>  <span class='chapter-title'>Research Questions and Scientific Inquiry</span>"
+    ]
+  },
+  {
+    "objectID": "chapter-01-inquiry.html#test-your-knowledge-what-does-work-mean",
+    "href": "chapter-01-inquiry.html#test-your-knowledge-what-does-work-mean",
+    "title": "1  Research Questions and Scientific Inquiry",
+    "section": "1.10 Test Your Knowledge: What Does “Work” Mean?",
+    "text": "1.10 Test Your Knowledge: What Does “Work” Mean?\n\n1.10.1 The Scenario\nA city council is considering body-worn cameras. One council member says cameras work because they reduce complaints. Another says cameras do not work because they do not reduce arrests.\n\n\n1.10.2 Your Task\n\nWhat outcome is each council member using to define whether cameras “work”?\nCould both statements be accurate at the same time? Explain.\nWhat additional outcomes might be relevant to the council’s decision?\nWhat evidence would help evaluate the policy?\nWhich parts of the decision depend on evidence, and which require judgments about values?\n\n\n\n\n\n\n\nNoteReview the answers\n\n\n\n\n\n\nThe first member is focused on complaints; the second is focused on arrests.\nYes. A policy could be associated with fewer complaints while having no effect on arrests.\nOther outcomes might include use of force, citations, officer-initiated encounters, evidence quality, or perceptions of fairness.\nResearchers could compare clearly defined outcomes across appropriate time periods or groups and consider other factors that may affect them.\nWhether outcomes changed is an empirical question. Deciding which outcomes matter most and whether the policy is worth its costs involves values and judgment.",
+    "crumbs": [
+      "<span class='chapter-number'>1</span>  <span class='chapter-title'>Research Questions and Scientific Inquiry</span>"
+    ]
+  },
+  {
+    "objectID": "chapter-01-inquiry.html#data-investigation-turning-a-claim-into-a-question",
+    "href": "chapter-01-inquiry.html#data-investigation-turning-a-claim-into-a-question",
+    "title": "1  Research Questions and Scientific Inquiry",
+    "section": "1.11 Data Investigation: Turning a Claim into a Question",
+    "text": "1.11 Data Investigation: Turning a Claim into a Question\nFind a claim about whether a criminal justice policy or technology “works.” The claim could come from a news story, public statement, or conversation.\n\nWrite the claim in your own words.\nIdentify what “works” means in the claim.\nTurn the claim into a focused empirical question.\nIdentify the outcome or outcomes that would need to be measured.\nDescribe what comparison could help answer the question.\nIdentify one conclusion the evidence could support and one it could not support by itself.",
+    "crumbs": [
+      "<span class='chapter-number'>1</span>  <span class='chapter-title'>Research Questions and Scientific Inquiry</span>"
+    ]
+  },
+  {
+    "objectID": "chapter-01-inquiry.html#project-connection-begin-with-curiosity",
+    "href": "chapter-01-inquiry.html#project-connection-begin-with-curiosity",
+    "title": "1  Research Questions and Scientific Inquiry",
+    "section": "1.12 Project Connection: Begin with Curiosity",
+    "text": "1.12 Project Connection: Begin with Curiosity\nStart a list of criminological topics you are genuinely curious about. Choose one and write a question that could be investigated with evidence.\nThen consider:\n\nWhat do you want to understand?\nIs your question about what happens, how people experience something, whether two things are related, or what should happen?\nWhat would count as an answer?\nWhat evidence would help answer it?\nWhy does the question matter?\nIs the question focused and feasible enough to investigate?\n\nYou do not need a final question yet. You will refine it as you learn how research questions connect to theory, concepts, measurement, and methods.",
+    "crumbs": [
+      "<span class='chapter-number'>1</span>  <span class='chapter-title'>Research Questions and Scientific Inquiry</span>"
+    ]
+  },
+  {
+    "objectID": "chapter-01-inquiry.html#looking-ahead",
+    "href": "chapter-01-inquiry.html#looking-ahead",
+    "title": "1  Research Questions and Scientific Inquiry",
+    "section": "1.13 Looking Ahead",
+    "text": "1.13 Looking Ahead\nA research question identifies what a study seeks to understand. Researchers also need to decide why they are studying it and what, exactly, they will examine. The next chapter explores research purposes, theory, and units of analysis.",
+    "crumbs": [
+      "<span class='chapter-number'>1</span>  <span class='chapter-title'>Research Questions and Scientific Inquiry</span>"
+    ]
+  },
+  {
+    "objectID": "chapter-01-inquiry.html#chapter-summary",
+    "href": "chapter-01-inquiry.html#chapter-summary",
+    "title": "1  Research Questions and Scientific Inquiry",
+    "section": "1.14 Chapter Summary",
+    "text": "1.14 Chapter Summary\n\nScience is a way of knowing that develops and evaluates knowledge through systematic observation.\nEmpiricism is the idea that knowledge comes from experience and observation.\nEmpirical evidence includes information gathered by observing behavior, listening to people, examining documents, or analyzing data.\nPersonal experience, intuition, authority, tradition, and reasoning can help generate ideas, but scientific claims must be accountable to evidence that others can examine.\nEmpirical questions can be investigated through observation; questions about what is right or best also require value judgments.\nA research question turns a broad topic into a focused inquiry and guides what evidence a study needs.\n“Do cameras work?” needs to be made more specific by identifying which outcomes matter.\nA policy may affect some outcomes and not others.\nScientific conclusions should match the evidence gathered and remain open to review and revision.",
+    "crumbs": [
+      "<span class='chapter-number'>1</span>  <span class='chapter-title'>Research Questions and Scientific Inquiry</span>"
+    ]
+  },
+  {
+    "objectID": "chapter-01-inquiry.html#key-terms",
+    "href": "chapter-01-inquiry.html#key-terms",
+    "title": "1  Research Questions and Scientific Inquiry",
+    "section": "1.15 Key Terms",
+    "text": "1.15 Key Terms\n\nEmpirical evidence: Information gathered through observation or experience.\nEmpirical question: A question that can be investigated using evidence from observation or experience.\nEmpiricism: The idea that knowledge comes from experience and observation.\nScientific inquiry: A systematic process for developing, examining, and revising explanations using evidence.\nResearch question: A focused question that identifies what a study seeks to understand.\nTopic: A broad area of interest that can be developed into one or more research questions.\nNormative question: A question about what should be done, what is right, or what is fair; answering it requires judgments about values.",
+    "crumbs": [
+      "<span class='chapter-number'>1</span>  <span class='chapter-title'>Research Questions and Scientific Inquiry</span>"
+    ]
   }
 ]

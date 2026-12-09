@@ -1,0 +1,323 @@
+# Research Questions and Scientific Inquiry
+
+## The Question
+
+::: {.callout-note title="Central question"}
+**Do body-worn cameras change what happens during police–citizen encounters?**
+:::
+
+When body-worn cameras entered public debate, they were often presented as a way to improve police–citizen interactions. 
+Supporters hoped cameras could document encounters, strengthen accountability, reduce complaints, and change behavior. 
+In 2016, 93% of the public and 66% of police officers surveyed said they favored camera use, and nearly half of U.S. law enforcement agencies had acquired cameras by that year ([Pew Research Center](https://www.pewresearch.org/social-trends/2017/01/11/police-views-public-views/); [Bureau of Justice Statistics](https://bjs.ojp.gov/press-release/body-worn-cameras-law-enforcement-agencies-2016)).
+
+But a promising idea is not the same as a demonstrated result. 
+To know whether cameras mattered, researchers needed to study what happened during encounters with and without cameras.
+It is easy to look back over the last decade and see the impact of cameras on policing. 
+But, in 2015 we really didn't know whether cameras were effective.
+
+In *The Impact of On-Officer Video Cameras on Police–Citizen Contacts*, my colleague Justin Ready and I examined that question through a controlled field experiment in the Mesa Police Department [@readyyoung2015impact]. 
+The study compared 50 officers assigned cameras with 50 matched officers without cameras and analyzed nearly four thousand reports of police–citizen contacts. 
+In a nutshell, we found that police officers assigned cameras were less likely to conduct stop-and-frisks, more likely to issue citations and initiate encounters, and no more or less likely to make arrests.
+
+So, did cameras “work”? 
+The answer depends on what we mean by *work*. 
+Did they reduce one kind of police action? 
+Increase another? 
+Change how often officers initiated contact? 
+A research question helps make those claims specific enough to examine.
+
+The public discussion around cameras also raised broader questions about what video can show and what policies are needed for cameras to promote transparency. 
+We addressed these issues in three public-facing articles: “Three Myths about Police Body Cams,” “A Tale of Two Cities,” and “The Unfulfilled Potential of Police Body Cameras in the Era of Black Lives Matter” [@readyyoung2014myths; @readyyoung2014twocities; @readyyoung2020unfulfilled]. 
+These pieces help illustrate the debate surrounding cameras. 
+The controlled experiment addressed a more specific question: whether camera assignment was related to outcomes during police–citizen contacts.
+
+This example introduces the central idea of the chapter: science is a way of knowing. 
+It offers a method for examining questions about the world using systematic observation and evidence.
+
+## What You Will Learn
+
+After completing this chapter, you should be able to:
+
+1. Explain how science is a way of knowing.
+2. Define empiricism and empirical evidence.
+3. Compare scientific inquiry with other ways people develop knowledge.
+4. Distinguish empirical questions from questions that require value judgments.
+5. Explain what makes a research question focused and answerable with evidence.
+6. Describe how a research question guides the evidence a study needs.
+7. Explain why conclusions should match the evidence and remain open to revision.
+
+## Science as a Way of Knowing
+
+People learn about the world in many ways. 
+We draw on personal experience, intuition, what trusted people tell us, what we have been taught, and what has been passed down through tradition. 
+We also use reasoning to connect ideas and work through problems. 
+These ways of knowing help us make sense of everyday life. 
+They can give us useful information and help us notice questions worth exploring.
+
+But they do not always lead to the same conclusions. 
+Two people may have different experiences. 
+Intuition can feel convincing even when it is mistaken. 
+Experts can disagree, and accepted ideas can change. 
+When we want to investigate a question systematically, we need ways to examine our beliefs and consider whether evidence supports them.
+
+**Science is one way of knowing.** It is a method for developing knowledge through careful, organized observation. 
+The idea that knowledge comes from experience and observation is called **empiricism**. 
+The word empiricism comes from the Greek *empeiria*, meaning “experience.” 
+It describes the idea that knowledge about the world can be developed through experience and observation. 
+**Empirical evidence** is information gathered through observation or experience: what people say or do, what researchers record, what documents contain, or what data show.
+
+In the body-camera study, the claim was not simply that cameras seemed like a good idea. 
+We examined reports of police–citizen contacts and compared outcomes for officers assigned cameras with outcomes for officers who were not. 
+The evidence could then be used to evaluate specific claims about officers’ behavior.
+
+Science begins with questions about the world and uses evidence to develop, examine, and revise explanations. 
+The process does not guarantee that every study will reach the truth. 
+Observations can be incomplete, measures can be imperfect, and researchers can make mistakes. 
+Scientific knowledge remains open to review because a claim should be evaluated in light of the evidence behind it.
+Science is a *process.*
+
+::: {.callout-important title="Science connects claims to evidence"}
+A claim becomes scientific when it can be examined through systematic observation. 
+Researchers need to explain what they observed, how they gathered the evidence, and how they reached their conclusions.
+:::
+
+## Different Ways of Knowing
+
+Consider the claim that body-worn cameras change officers’ behavior. 
+Someone might believe it because they saw a video of an encounter, heard an officer discuss wearing a camera, read an expert’s opinion, or learned about a department that adopted cameras. 
+Each source could prompt a useful question. 
+Scientific inquiry asks what evidence would help evaluate the claim and how that evidence was gathered.
+
+| Way of knowing | Example | What it can offer | A question to consider |
+|:--|:--|:--|:--|
+| Personal experience | “The officers I know act differently when their cameras are on.” | A close view of a person’s experience | How typical is this experience? |
+| Intuition | “People probably behave better when they know they are being recorded.” | A hunch or starting point for inquiry | What evidence would show whether this happens? |
+| Authority | “A police chief says cameras improve accountability.” | Knowledge from someone with relevant experience or expertise | What evidence supports the claim? |
+| Tradition | “This is how police departments have always handled new technology.” | Ideas and practices passed across time | Does the tradition describe current conditions? |
+| Scientific inquiry | “Researchers compare observed outcomes for officers with and without cameras.” | Evidence gathered and interpreted through explicit methods | How were the observations made, and what conclusions can they support? |
+
+It is important to emphasize that different *ways of knowing* are not inferior to science. 
+Personal experience can help researchers identify important topics. 
+Experts can point to relevant research. 
+Tradition can suggest questions about how practices developed. 
+Intuition can offer a hunch worth testing. 
+Reasoning helps researchers connect evidence to explanations. 
+But different ways of knowing something provide different routes to knowledge. 
+
+What distinguishes science is that its claims are tied to evidence that can be examined and challenged. 
+A scientific explanation must answer to what researchers can observe, not only to what seems reasonable or has been believed before.
+
+Science does not eliminate judgment. 
+Researchers make choices about which questions to ask, which evidence to collect, and how to interpret what they find. 
+Those choices should be made carefully and explained clearly so others can evaluate them.
+
+## What Makes Scientific Inquiry Systematic?
+
+Scientific inquiry is not simply collecting information. 
+Researchers make deliberate choices about what to study, what evidence to gather, and how to interpret it. 
+They explain those choices so readers can assess whether the evidence supports the conclusions.
+
+A simplified research process looks like this:
+
+| Step | What researchers do | Body-camera example |
+|:--|:--|:--|
+| **Notice something worth understanding** | Identify an issue or pattern that raises a question. | Body-worn cameras were being presented as a way to improve police–citizen encounters. |
+| **Ask a question** | Turn the issue into something specific to investigate. | Do cameras change what happens during these encounters? |
+| **Decide what evidence would help** | Identify the observations needed to answer the question. | Researchers choose which outcomes to examine, such as arrests, citations, stop-and-frisks, or officer-initiated encounters. |
+| **Gather and examine the evidence** | Use a method suited to the question and look for patterns in the observations. | Researchers compare relevant outcomes for officers assigned cameras and officers without cameras. |
+| **Draw a conclusion and consider its limits** | Explain what the evidence suggests, what it cannot establish, and what remains uncertain. | Researchers describe which outcomes differed and consider how the study’s design and setting limit the conclusions. |
+The steps do not always occur in a straight line. Examining evidence may reveal that a question is too broad or that an important outcome was not measured. Researchers may revise the question or gather additional information. Scientific inquiry is systematic, but it is also a process of learning and correction.
+
+Scientific knowledge is also **cumulative**. 
+A study may support, refine, or challenge earlier work. 
+Over time, researchers can compare findings across settings and populations. 
+One study rarely provides a final answer to a complex question.
+You may sometimes here researchers and academics talk about "the literature" or "the body of knowledge".
+This cumulative knowledge base is a key strength of a scientific approach to knowing.
+
+## Empirical Questions and Value Questions
+
+Scientific inquiry is especially useful for questions that can be investigated through observation. 
+These are **empirical questions**. For example:
+
+- Did officers assigned body-worn cameras make fewer arrests?
+- Did officers with cameras issue more citations?
+- Did cameras change the number of officer-initiated encounters?
+- Did camera assignment affect different outcomes in different ways?
+
+Other questions ask what should happen or what is fair. 
+These involve values and judgment. 
+For example:
+
+- Should officers be required to wear body-worn cameras?
+- How much privacy should officers and members of the public have during recorded encounters?
+- Should agencies prioritize accountability, officer safety, or discretion when setting camera policies?
+
+Research can inform these discussions, but these are not **research** questions. 
+Evidence may help us understand how cameras affect officers, residents, and agency practices. 
+But evidence alone cannot decide which values society should prioritize. 
+Empirical findings and ethical or political judgment can work together, but they answer different kinds of questions.
+
+| Question | What kind of question is it? |
+|:--|:--|
+| Did camera assignment change the number of arrests? | Empirical |
+| Should officers be required to wear cameras? | Normative; it asks what should be required |
+| Did camera assignment change more than one kind of police action? | Empirical |
+| How much privacy should people have during recorded encounters? | A question involving values and judgment |
+
+::: {.callout-tip title="Ask what kind of answer the question needs"}
+If a question asks what happens, how often something occurs, or whether two things are related, it may be empirically investigated. 
+If it asks what is right, fair, or best, it also requires a judgment about values.
+:::
+
+## From a Topic to a Research Question
+
+A **topic** names a broad area of interest. 
+Body-worn cameras, police accountability, and police–citizen interactions are topics. 
+A **research question** identifies what a researcher wants to learn about a topic.
+
+| Topic | Possible research question |
+|:--|:--|
+| Body-worn cameras | Do body-worn cameras change what happens during police–citizen encounters? |
+| Police behavior | Does camera assignment change how often officers make arrests or issue citations? |
+| Accountability | Do cameras change the number of complaints about police conduct? |
+
+A research question gives inquiry direction. It helps researchers decide what evidence they need and what kind of answer they can reasonably provide. “Do cameras work?” is an important starting point, but it is too broad by itself. A study needs to specify what outcome would count as cameras “working.”
+
+A useful research question is:
+
+- **Clear:** Readers can understand what the researcher wants to learn.
+- **Focused:** The question has a manageable scope.
+- **Empirical:** It can be addressed with evidence.
+- **Meaningful:** The answer could help us understand an issue that matters.
+- **Feasible:** The researcher can reasonably gather the needed evidence.
+
+These qualities are starting points, not a rigid checklist. A question may need several revisions before it is clear and workable. Throughout this book, you will return to your own question and refine it as you learn more about research design and methods.
+
+## Worked Example: Do Cameras Change Police–Citizen Contacts?
+
+Our study examined whether officers assigned cameras behaved differently during police–citizen contacts [@readyyoung2015impact]. Let’s use it to see how a research question guides inquiry.
+
+### 1. Identify the Topic
+
+The broad topic is body-worn cameras in policing. 
+Supporters expected cameras to improve accountability and interactions between officers and the public.
+
+### 2. Focus the Question
+
+Instead of asking whether cameras “work” in general, the study asked whether camera assignment was associated with specific outcomes during police–citizen contacts.
+
+### 3. Identify the Outcomes
+
+The researchers examined several behaviors, including arrests, citations, stop-and-frisks, and whether officers initiated encounters. These outcomes let the researchers ask more than one version of “Did cameras matter?”
+
+### 4. Consider the Comparison
+
+The study included 100 Mesa police officers: 50 were assigned cameras and compared with 50 matched officers who were not assigned cameras. The camera group included officers who volunteered and officers who were assigned cameras. This matters when interpreting the findings: the comparison was structured, but camera assignment was not simply random for every officer.
+
+### 5. Interpret the Findings
+
+The study found that officers assigned cameras were less likely to conduct stop-and-frisks and more likely to issue citations and initiate encounters. After other factors were considered, camera assignment did not predict arrests.
+
+The results do not reduce to a single yes-or-no answer. The cameras were associated with changes in some outcomes but not others. That is why researchers need to define what they mean by “work” before drawing conclusions.
+
+### 6. Consider the Limits
+
+The study examined officers in one department and one period of time. Its results cannot automatically be applied to every department, camera policy, or police–citizen encounter. The findings also depend on which outcomes were measured and how the comparison was made.
+
+::: {.callout-warning title="One policy can have several outcomes"}
+A policy may change some outcomes and leave others unchanged. 
+Researchers should identify the outcomes they study and avoid treating one result as a complete answer to a broad question.
+:::
+
+## Check Your Understanding
+
+A city reports that complaints against officers declined after it introduced body-worn cameras.
+
+1. What is the broad topic?
+2. Write a focused empirical question that could investigate the claim.
+3. What evidence would help determine whether complaints declined?
+4. What else might have changed during the same period?
+5. Would a decline in complaints alone prove that cameras improved police–citizen interactions? Explain.
+
+::: {.callout-note collapse="true" title="Check your answers"}
+1. The broad topic is body-worn cameras, police complaints, or police accountability.
+2. One possible question is: “Did the number of complaints against officers decline after the department introduced body-worn cameras?”
+3. Researchers would need complaint data from before and after implementation and a clear way to compare the periods.
+4. Complaint procedures, staffing, reporting behavior, enforcement practices, or other policies may have changed.
+5. No. A decline in complaints could have several explanations. Researchers would need to consider other changes and clarify what they mean by “improved interactions.”
+:::
+
+## Test Your Knowledge: What Does “Work” Mean?
+
+### The Scenario
+
+A city council is considering body-worn cameras. One council member says cameras work because they reduce complaints. Another says cameras do not work because they do not reduce arrests.
+
+### Your Task
+
+1. What outcome is each council member using to define whether cameras “work”?
+2. Could both statements be accurate at the same time? Explain.
+3. What additional outcomes might be relevant to the council’s decision?
+4. What evidence would help evaluate the policy?
+5. Which parts of the decision depend on evidence, and which require judgments about values?
+
+::: {.callout-note collapse="true" title="Review the answers"}
+1. The first member is focused on complaints; the second is focused on arrests.
+2. Yes. A policy could be associated with fewer complaints while having no effect on arrests.
+3. Other outcomes might include use of force, citations, officer-initiated encounters, evidence quality, or perceptions of fairness.
+4. Researchers could compare clearly defined outcomes across appropriate time periods or groups and consider other factors that may affect them.
+5. Whether outcomes changed is an empirical question. Deciding which outcomes matter most and whether the policy is worth its costs involves values and judgment.
+:::
+
+## Data Investigation: Turning a Claim into a Question
+
+Find a claim about whether a criminal justice policy or technology “works.” The claim could come from a news story, public statement, or conversation.
+
+1. Write the claim in your own words.
+2. Identify what “works” means in the claim.
+3. Turn the claim into a focused empirical question.
+4. Identify the outcome or outcomes that would need to be measured.
+5. Describe what comparison could help answer the question.
+6. Identify one conclusion the evidence could support and one it could not support by itself.
+
+## Project Connection: Begin with Curiosity
+
+Start a list of criminological topics you are genuinely curious about. Choose one and write a question that could be investigated with evidence.
+
+Then consider:
+
+1. What do you want to understand?
+2. Is your question about what happens, how people experience something, whether two things are related, or what should happen?
+3. What would count as an answer?
+4. What evidence would help answer it?
+5. Why does the question matter?
+6. Is the question focused and feasible enough to investigate?
+
+You do not need a final question yet. You will refine it as you learn how research questions connect to theory, concepts, measurement, and methods.
+
+## Looking Ahead
+
+A research question identifies what a study seeks to understand. Researchers also need to decide why they are studying it and what, exactly, they will examine. The next chapter explores research purposes, theory, and units of analysis.
+
+## Chapter Summary
+
+- Science is a way of knowing that develops and evaluates knowledge through systematic observation.
+- **Empiricism** is the idea that knowledge comes from experience and observation.
+- Empirical evidence includes information gathered by observing behavior, listening to people, examining documents, or analyzing data.
+- Personal experience, intuition, authority, tradition, and reasoning can help generate ideas, but scientific claims must be accountable to evidence that others can examine.
+- Empirical questions can be investigated through observation; questions about what is right or best also require value judgments.
+- A research question turns a broad topic into a focused inquiry and guides what evidence a study needs.
+- “Do cameras work?” needs to be made more specific by identifying which outcomes matter.
+- A policy may affect some outcomes and not others.
+- Scientific conclusions should match the evidence gathered and remain open to review and revision.
+
+## Key Terms
+
+- **Empirical evidence:** Information gathered through observation or experience.
+- **Empirical question:** A question that can be investigated using evidence from observation or experience.
+- **Empiricism:** The idea that knowledge comes from experience and observation.
+- **Scientific inquiry:** A systematic process for developing, examining, and revising explanations using evidence.
+- **Research question:** A focused question that identifies what a study seeks to understand.
+- **Topic:** A broad area of interest that can be developed into one or more research questions.
+- **Normative question:** A question about what should be done, what is right, or what is fair; answering it requires judgments about values.

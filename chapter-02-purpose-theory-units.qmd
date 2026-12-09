@@ -1,0 +1,257 @@
+# Research Purposes, Theory, and Units of Analysis
+
+## The Question
+
+::: {.callout-note title="Central question"}
+**Why do some officers see body-worn cameras as useful while others do not?**
+:::
+
+When police departments began introducing body-worn cameras, the technology was often described as a way to make police–citizen encounters more transparent. Department leaders saw cameras as a way to document encounters, respond to complaints, and collect evidence. But cameras would not accomplish those goals if officers did not see them as useful—or did not use them.
+
+The two studies we have discussed examine body-worn cameras from different angles. In *The Impact of On-Officer Video Cameras on Police–Citizen Contacts*, Justin Ready and I asked whether assigning cameras to officers changed outcomes during police–citizen encounters, such as stop-and-frisks, citations, and arrests [@readyyoung2015impact]. This was primarily an **evaluative** question: did the camera program affect the outcomes it was intended to influence?
+
+In “Diffusion of Ideas and Technology,” we asked a different question: where do officers’ views of a new technology come from? We examined whether officers’ shared work experiences and social connections were related to how they viewed cameras [@youngready2015diffusion]. This was primarily an **explanatory** question because it focused on how officers’ views might develop. Together, the studies show how researchers can investigate the same technology while pursuing different research purposes.
+
+This chapter introduces three decisions that help shape a research study:
+
+- **Purpose:** What is the study trying to accomplish?
+- **Theory:** What explanation guides the study?
+- **Unit of analysis:** What people, events, or other entities does the study examine?
+
+We will use the camera study to see how these decisions fit into the larger research process.
+
+## What You Will Learn
+
+After completing this chapter, you should be able to:
+
+1. Distinguish among exploratory, descriptive, explanatory, predictive, and evaluative research purposes.
+2. Explain how theory helps researchers describe and explain patterns.
+3. Describe how a theoretical explanation can lead to research questions and expectations.
+4. Define a unit of analysis and distinguish it from a source of data or observation.
+5. Identify the purpose, theoretical ideas, and units of analysis in a published study.
+6. Explain how the first and second parts of this book connect.
+
+## From an Interest to a Study
+
+A research project often begins with an interest, a puzzle, or something that seems worth understanding. That starting point is important, but it is not yet a research plan. Researchers need to clarify what they want to learn, what ideas can help explain it, and what evidence could help them answer their question.
+
+The process is not a straight line. The question may change as researchers learn more. A theory may lead to new questions. A proposed measure may not capture the concept well. The evidence may suggest that an assumption should be reconsidered.
+
+The figure below gives a roadmap for this book. **Part I develops a researchable question and plans what evidence would be useful. Part II examines how different methods can investigate that same question.** The process ends with conclusions, but those conclusions may also lead researchers to ask new questions.
+
+::: {.chapter-02}
+{{< include /_roadmap.qmd >}}
+:::
+
+The boxes show the two large movements of the book. **Part I** asks what a question means, what ideas or relationships it involves, and what evidence could address it. **Part II** asks how researchers can use different methods to study that question—and what each method can and cannot show. The highlighted step shows where we are now.
+
+## Research Has Different Purposes
+
+Researchers can study the same topic for different reasons. The **purpose of a study** describes what the researcher hopes to learn. Five common purposes are exploratory, descriptive, explanatory, predictive, and evaluative.
+
+| Research purpose | What the researcher wants to learn | Example about body-worn cameras |
+|:--|:--|:--|
+| **Exploratory** | What is happening, or what questions should be asked? | How do officers describe their experiences with cameras? |
+| **Descriptive** | What are the characteristics or patterns of a situation? | How many officers activate their cameras during recorded encounters? |
+| **Explanatory** | Why or how does a pattern occur? | Are officers’ views related to the views of officers with whom they work? |
+| **Predictive** | What is likely to happen under particular conditions? | Which officers are most likely to activate cameras during encounters? |
+| **Evaluative** | Is a program or policy accomplishing its intended goals? | Does a camera program change police–citizen encounters or improve documentation? |
+
+These categories can overlap. A study may describe a pattern as it tries to explain it. An evaluation may examine both outcomes and the reasons a program succeeds or struggles. The categories help us identify a study’s main aim; they do not force every project into only one box.
+
+The two studies discussed above illustrate different purposes. The body-camera outcomes study was primarily evaluative: it examined whether assigning cameras to officers was related to several outcomes during police–citizen contacts. The camera-network study was primarily explanatory: it examined whether officers’ shared work experiences and social connections were related to how they viewed cameras.
+
+This distinction matters because research purpose is not the same as research method. “Explanatory” tells us what the researchers want to learn. It does not tell us whether they will use a survey, an experiment, interviews, or another method.
+
+::: {.callout-tip title="Quick Learning Check"}
+Match each research question with its **primary purpose**. Use each purpose once.
+
+**Research purposes**
+
+- **A. Exploratory**
+- **B. Descriptive**
+- **C. Explanatory**
+- **D. Predictive**
+- **E. Evaluative**
+
+**Research questions**
+
+1. How do officers describe the reasons they find body-worn cameras useful, intrusive, or both?
+2. What proportion of officers in a department view body-worn cameras as legitimate?
+3. Are officers’ views of cameras related to the views of officers with whom they share work incidents?
+4. Which officers are most likely to activate their cameras during an encounter?
+5. Did introducing body-worn cameras change what happened during police–citizen encounters?
+
+::: {.callout-note collapse="true" title="Check your answers"}
+1. **A. Exploratory** — The question examines an issue to develop understanding and identify ideas for further study.
+2. **B. Descriptive** — The question asks how common a particular view is.
+3. **C. Explanatory** — The question examines a relationship that may help explain officers’ views.
+4. **D. Predictive** — The question asks which officers are likely to show a particular outcome.
+5. **E. Evaluative** — The question assesses whether a program or policy changed an intended outcome.
+:::
+:::
+
+## Theory Offers an Explanation
+
+A **theory** is an organized explanation of why or how a pattern occurs. Theories connect ideas and help researchers develop expectations about what they may observe.
+
+Theory does not mean a guess. A theory gives researchers a way to reason from an explanation to evidence. If a theory proposes that people’s views develop partly through their interactions with others, researchers can ask what pattern they would expect to see among people who interact frequently.
+
+The camera study drew on ideas about technology, police culture, framing, and legitimacy. These ideas help explain why a department’s leaders and patrol officers might view the same technology differently.
+
+A **frame** is a way of interpreting an issue. An officer might see a camera as a useful tool for documenting an encounter or protecting the officer from a false complaint. Another officer might see it as unnecessary monitoring or as a limit on discretion. The technology is the same, but the meaning officers assign to it can differ.
+
+The study also examined **pragmatic legitimacy**: whether officers saw cameras as reasonable and useful for achieving practical goals. If officers believed cameras could help them do their work, they might be more likely to regard the technology as legitimate and to use it.
+
+The researchers proposed that officers’ views could develop through shared work experiences. Officers who participate in the same incidents have opportunities to discuss what happened and whether a camera would have been useful. Those exchanges may help shape how they understand the technology.
+
+In simplified terms, the study’s theoretical expectation was:
+
+> **Shared work experiences can connect officers and provide opportunities to exchange views. Those shared views may be related to whether officers consider cameras legitimate and use them.**
+
+A theory helps researchers decide which relationships to examine. It also helps them explain why those relationships might occur. The evidence can support, challenge, or lead researchers to revise an explanation; a single study does not prove a theory once and for all.
+
+::: {.callout-important title="Theory connects ideas to evidence"}
+A theory helps researchers explain why a pattern might occur. It also helps them decide what relationships to examine and what evidence could provide a test of the explanation.
+:::
+
+## What Is the Unit of Analysis?
+
+A study needs to make clear **what it is studying**. The **unit of analysis** is the person, group, event, organization, document, or other entity about which researchers want to draw conclusions.
+
+A common source of confusion is the difference between the unit of analysis and the data researchers collect. Researchers may collect several kinds of information, and those observations may not all be the same as the unit they want to understand.
+
+| Possible unit of analysis | Example question |
+|:--|:--|
+| **People** | Do officers who share work incidents have similar views of cameras? |
+| **Groups** | Do police squads differ in how they regard cameras? |
+| **Events** | Are cameras activated during particular kinds of police–citizen encounters? |
+| **Organizations** | Do departments with different camera policies use the technology differently? |
+| **Documents or media** | How do police departments describe cameras in public policy documents? |
+
+In the network analysis, the researchers were interested in **officers**: how officers’ views of camera legitimacy changed and whether those views were related to the views of officers with whom they shared incidents. An officer was therefore the main unit of analysis for that question.
+
+The researchers also collected information about **incidents**. Field-contact forms documented what happened during police–citizen encounters, including whether an officer activated a camera. Those incident records helped researchers identify which officers shared incidents and examine camera activation.
+
+So the study included information at more than one level:
+
+- The **officer** was the unit of analysis for questions about camera views and relationships among officers.
+- The **incident** was the unit for examining whether a camera was activated during a particular encounter.
+- The **shared incident** created a connection between officers in the network.
+
+The unit of analysis depends on the question. If the question is whether officers who work together have similar views, the analysis focuses on officers and their relationships. If the question is whether cameras are activated during particular encounters, the analysis focuses on incidents.
+
+::: {.callout-tip title="Ask what the conclusion is about"}
+To identify a study’s unit of analysis, ask: **What is the researcher trying to describe or explain?** The answer may be a person, group, event, organization, or something else.
+:::
+
+## Working Through the Research Process
+
+The roadmap in the figure gives us a way to locate each part of the study. We can trace the project from its starting puzzle to the evidence and conclusions.
+
+| Stage in the roadmap | How the camera-network study fits |
+|:--|:--|
+| **An observation or problem** | Police departments were adopting cameras, but leaders and patrol officers did not necessarily see the technology in the same way. |
+| **A researchable question** | Where do officers’ views of a new technology come from? More specifically, are officers’ views related to the views of officers with whom they share work incidents? |
+| **Purpose and theory** | The study’s main purpose was explanatory. Ideas about framing, legitimacy, police culture, and social interaction suggested that officers’ views might develop through shared experiences. |
+| **Relationships, concepts, and units** | The study examined the relationship between officers’ shared-incident connections and their views of camera legitimacy. Officers were the main unit of analysis for this network question; incidents supplied information about their connections and camera use. |
+| **Research design and evidence** | The study included 100 officers in a large southwestern police department. Fifty officers were assigned to wear cameras; 50 served as a comparison group. Of the 50 in the camera group, 25 volunteered and 25 were randomly assigned. The comparison officers were matched to the camera group on characteristics such as age, race, gender, and patrol assignment. |
+| **Methods and analysis** | Officers completed surveys at two points in time. Field-contact forms documented 2,202 incidents over four months. The researchers used shared incidents to examine whether officers’ views were related to the views of other officers in their work network. |
+| **Conclusions and limits** | Officers’ views of camera legitimacy were related to the views of officers in their shared-incident network, though the relationship was small. Officers’ views changed little simply because they had firsthand camera experience. The study suggests that social connections may matter, but it does not establish that those connections alone caused views to change. |
+
+This study also shows why a research question must be distinguished from the methods used to answer it. Its main question concerned **where officers’ views came from**. To investigate that question, the researchers used officer surveys, incident records, and information about shared work experiences. Later chapters will look more closely at surveys, experiments, and network data.
+
+The study’s design also needs careful description. The authors characterized it as a quasi-experimental evaluation. Half of the camera group volunteered, while the other half were randomly assigned; comparison officers were matched to the camera group. This combination matters when interpreting what the study can tell us about camera assignment and officers’ views.
+
+The study found a small relationship between officers’ views and the views of officers with whom they shared incidents. That finding is consistent with the idea that social interaction may help shape views. But the study was conducted in one department over a limited period. Other departments, policies, or work conditions might produce different patterns. And because officers were connected through shared incidents, the observed relationship does not by itself prove that one officer changed another officer’s mind.
+
+The findings also raise a practical question: if officers’ views can spread through work relationships, might the way cameras are introduced affect how quickly they are accepted? The authors discussed the possibility of distributing early camera users across the department so more officers could encounter them in shared work. That is an implication to consider, not a rule that the study can establish for every department.
+
+## Check Your Understanding
+
+1. A researcher asks, “How many officers in this department support body-worn cameras?” What is the primary purpose of this question?
+2. A researcher asks, “Are officers who share more incidents more likely to see cameras as legitimate?” Is this primarily descriptive or explanatory?
+3. If the researcher wants to draw conclusions about officers’ views, what is the unit of analysis?
+4. If the researcher examines camera activation during individual encounters, what is the unit of analysis?
+5. Why does a relationship between officers’ views and their network connections not automatically prove that one officer influenced another?
+
+::: {.callout-note collapse="true" title="Check your answers"}
+1. It is primarily descriptive because it asks how common a view is.
+2. It is primarily explanatory because it examines a relationship that may help explain officers’ views.
+3. The unit of analysis is the officer.
+4. The unit of analysis is the incident or encounter.
+5. Officers may be similar for other reasons, or they may select into work relationships with people who already share their views. A relationship in the data is evidence to examine, but it does not by itself establish the cause.
+:::
+
+## Test Your Knowledge: Who or What Is Being Studied?
+
+### The Scenario
+
+A researcher wants to know whether officers who work together are more likely to support a new department policy. The researcher surveys officers and uses schedules to identify which officers worked the same shifts. A second researcher wants to know whether the policy changes what happens during police–citizen encounters.
+
+### Your Task
+
+1. What is the unit of analysis in the first researcher’s main question?
+2. What information helps identify the relationships among officers?
+3. What is the likely unit of analysis in the second researcher’s question?
+4. How do the two questions differ in purpose?
+5. What additional evidence might help explain why officers support or oppose the policy?
+
+::: {.callout-note collapse="true" title="Review the answers"}
+1. The first researcher’s unit of analysis is the officer.
+2. Work schedules identify which officers worked together and therefore may have had opportunities to interact.
+3. The second researcher’s unit of analysis is likely the encounter, because the question asks what happens during police–citizen encounters.
+4. The first question is primarily explanatory because it examines whether officer relationships are related to policy support. The second is evaluative because it asks whether the policy changes outcomes.
+5. Interviews, open-ended survey responses, observations, or documents about the policy could help researchers understand the reasons behind officers’ views.
+:::
+
+## Data Investigation: Find the Unit
+
+Choose a published criminology, criminal justice, or social science study. Look at its research question and the description of its data.
+
+1. What is the study trying to understand?
+2. What is its main unit of analysis?
+3. What information did researchers collect?
+4. Are the data records the same as the unit of analysis? Explain.
+5. What is the study’s main purpose: exploratory, descriptive, explanatory, predictive, evaluative, or a combination?
+
+## Project Connection: Clarify Your Question
+
+Return to the question you began developing in Chapter 1. You may choose a criminological topic or another topic you are curious about.
+
+1. What is the main purpose of your question?
+2. What explanation or theory might help you think about it?
+3. What relationship, if any, are you trying to understand?
+4. What is the unit of analysis: people, groups, events, organizations, documents, or something else?
+5. Does the question focus on one unit of analysis, or are you asking about more than one?
+6. What kind of evidence might help answer it?
+
+You do not need to settle every decision now. As you move through this book, you will refine your question and consider how different methods could provide different kinds of evidence.
+
+## Looking Ahead
+
+A research question often contains a relationship between ideas. Before researchers can measure or study that relationship, they need to identify its concepts and decide what those concepts mean. The next chapter focuses on relationships and concepts.
+
+## Chapter Summary
+
+- A research purpose describes what a study is trying to learn. Common purposes include exploratory, descriptive, explanatory, predictive, and evaluative.
+- A single study may serve more than one purpose, but identifying its main purpose clarifies what kind of answer it seeks.
+- Theory is an organized explanation of why or how a pattern occurs. It helps researchers identify relationships and develop expectations.
+- The camera-network study used ideas about technology, framing, legitimacy, police culture, and social interaction to examine where officers’ views might come from.
+- The unit of analysis is the person, group, event, organization, document, or other entity a researcher wants to describe or explain.
+- A study may collect data at one level while drawing conclusions at another. The camera-network study used incident records to examine questions about officers and their relationships.
+- Part I of this book builds a researchable question. Part II examines how different methods can investigate that same question.
+- A relationship between two things does not by itself prove that one caused the other. Researchers must consider design, alternative explanations, and the limits of their evidence.
+
+## Key Terms
+
+- **Explanatory research:** Research that examines why or how a pattern or relationship occurs.
+- **Exploratory research:** Research that examines a topic or problem to develop understanding and identify useful questions.
+- **Descriptive research:** Research that describes the characteristics, frequency, or distribution of a phenomenon.
+- **Evaluative research:** Research that assesses a program, policy, or intervention.
+- **Predictive research:** Research that uses information to anticipate an outcome or pattern.
+- **Pragmatic legitimacy:** The perception that an action, policy, or technology is reasonable or acceptable because it serves practical goals.
+- **Research purpose:** What a study is trying to learn.
+- **Theory:** An organized explanation of why or how a pattern occurs.
+- **Unit of analysis:** The person, group, event, organization, document, or other entity about which a study seeks to draw conclusions.
+

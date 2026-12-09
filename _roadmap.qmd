@@ -1,0 +1,49 @@
+<style>
+/* Shared styles for highlighting the current location in the roadmap */
+.chapter-02 .purpose_theory rect,
+.chapter-02 .purpose_theory polygon,
+.chapter-03 .relationships_concepts rect,
+.chapter-03 .relationships_concepts polygon {
+  fill: #f8dfa0 !important;
+  stroke: #8a5a00 !important;
+  stroke-width: 2px !important;
+}
+.chapter-02 .purpose_theory .nodeLabel,
+.chapter-03 .relationships_concepts .nodeLabel {
+  color: #3f2b00 !important;
+}
+</style>
+
+```{mermaid}
+flowchart TD
+    A["An observation or problem"] --> B["A researchable question"]
+
+    subgraph P1["Part I: Build the question"]
+        direction LR
+        C["Purpose and theory"] --> D["Relationships and concepts"]
+        D --> E["Define and measure concepts"]
+        E --> F["Reliability, validity, population, and sample"]
+    end
+
+    subgraph P2["Part II: Investigate the question"]
+        direction LR
+        G["Study the same question using different methods<br/>Surveys, experiments, interviews, observation,<br/>administrative and network data, content analysis, and more"]
+        G --> H["Compare the evidence each method produces"]
+    end
+
+    B --> P1
+    P1 --> P2
+    P2 --> I["Draw conclusions and identify what remains uncertain"]
+
+    classDef endpoint fill:#ffffff,stroke:#52677a,stroke-width:1.5px,color:#1b2e40;
+    classDef stage fill:#ffffff,stroke:#8292a2,stroke-width:1px,color:#1b2e40;
+
+    class A,B,I endpoint;
+    class C,D,E,F,G,H stage;
+    class C purpose_theory;
+    class D relationships_concepts;
+
+    style P1 fill:#f4f7fa,stroke:#52677a,stroke-width:1.5px,color:#1b2e40;
+    style P2 fill:#f4f7fa,stroke:#52677a,stroke-width:1.5px,color:#1b2e40;
+```
+

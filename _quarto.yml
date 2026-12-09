@@ -12,6 +12,8 @@ book:
 
   chapters:
     - index.qmd
+    - chapter-01-inquiry.qmd
+    - chapter-02-purpose-theory-units.qmd
 
 format:
   html:
