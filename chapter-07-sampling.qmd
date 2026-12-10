@@ -1,0 +1,126 @@
+# Sampling and Research Populations
+
+::: {.chapter-07}
+{{< include /_roadmap.qmd >}}
+:::
+
+A study can ask a compelling question and measure its concepts carefully, but it still has to answer a practical question: Who will provide the evidence? 
+After we develop a researchable question, we have to go get data to answer that question.
+
+Suppose you want to understand popularity among adolescents. 
+Would you ask students at one school? 
+A group of schools? 
+Young people across the country? 
+Random teens walking down the street?
+And if you could not reach everyone you wanted to study, how would you choose whom to include?
+
+These are questions about **sampling**. 
+They connect a research question to the people, events, or records that researchers can actually study.
+
+## From a Population to an Analytic Sample
+
+My study of popularity trajectories offers a useful example. 
+The study used data from the [National Longitudinal Study of Adolescent to Adult Health (Add Health)](https://addhealth.cpc.unc.edu/), which began with a nationally representative sample of students in grades 7–12 in 1994–95. 
+The analysis examined nearly two thousand respondents, ages 11–32 [@young2014role].
+
+Those numbers describe different stages of a research process. 
+The original Add Health study included a much larger group. 
+My analysis focused on a particular subset of respondents who fit that study’s focus and had relevant data. 
+To understand a study’s sample, ask not only how many cases it included, but how those cases came to be included.
+
+| Sampling term | What it means | Question to ask |
+|---|---|---|
+| **Target population** | The larger group the researchers want to understand | Who is the study meant to tell us about? |
+| **Accessible population** | The part of the target population researchers can realistically reach | Whom could the researchers actually contact or observe? |
+| **Sampling frame** | The list, roster, or source used to identify possible cases | What did researchers select cases from? |
+| **Sample** | The people or cases selected for the study | Who was chosen or invited to participate? |
+| **Analytic sample** | The cases included in a particular analysis | Who had the data needed for the analysis? |
+
+These stages do not always line up perfectly. 
+A researcher may want to study all adolescents in the United States, but recruit participants through a set of schools. 
+Some eligible students may not participate. 
+Later, an analysis may include only respondents with complete information on the variables being studied.
+
+This is why a study’s sample size, by itself, does not tell us whom the findings represent. 
+We need to know how the cases were reached and selected, who participated, and which cases were ultimately analyzed.
+
+## How Researchers Select Cases
+
+Researchers use different approaches to select people or cases. 
+The choice depends on the question, the population, and the time and resources available.
+
+| Approach | How it works | A possible strength | A possible limitation |
+|---|---|---|---|
+| **Census** | Researchers attempt to include every member of a defined population | Can describe a clearly bounded group in detail | Reaching everyone may be difficult; some people may not respond |
+| **Convenience sampling** | Researchers select cases that are readily available | Can be practical when access or resources are limited | The cases may differ from people who were not reached |
+| **Systematic sampling** | Researchers select cases at regular intervals from an organized list, usually starting at a randomly chosen point | Provides a consistent way to select cases from a frame | Depends on a suitable, complete list; patterns in the list can affect who is selected |
+
+A *census* does not guarantee that every member will participate. 
+For example, a researcher may invite everyone in a prison, school, or police department to take part, but some may decline or be unavailable. 
+The intended census and the completed data collection can therefore differ.
+
+*Convenience* samples can be useful, especially when researchers are exploring a question or working with a population that is difficult to reach. 
+But the researcher should be cautious about extending findings beyond the people who were accessible.
+
+*Systematic* sampling requires an organized list or other sampling frame. 
+Imagine a list of 1,000 people and a goal of selecting 100. 
+A researcher might choose a random starting point and then select every tenth person. 
+If the list is incomplete, or if its ordering reflects a pattern related to the study, the resulting sample may not represent the intended population well.
+
+## The Realities of Collecting Data
+
+Sampling decisions take shape under real conditions: researchers need access to people and settings, and the information they need may come from more than one kind of data collection. 
+The studies below give us examples to examine. 
+As you read each paper’s methods section, look for how the researchers moved from the population they wanted to understand to the people and cases they could analyze.
+
+### Studying a Defined Prison Population
+
+Young, Meyers, and Morse’s study “What Is ‘Prison Culture?’” analyzes data from 266 incarcerated men [@youngmeyersmorse2023prison]. 
+This gives us a chance to ask how researchers define a population within a particular setting and what access to that setting makes possible.
+
+As you read, look for how the paper describes the participants and setting. 
+What group does the study tell us about? 
+What would we need to know before extending the findings to other prisons or incarcerated populations?
+
+### Collecting Different Kinds of Data in a Women’s Prison
+
+Young’s study “What Does Culture ‘Look Like’?” includes two studies in a women’s prison [@young2026culturetrust]. 
+The first uses qualitative inquiry with 29 participants to examine what trust means in that setting. 
+The second uses data from 198 participants to develop and examine measures of a cultural model of trust.
+
+The two studies let us consider how researchers’ questions shape whom they need to reach and what information they need to collect. 
+Look at the methods for each study: How did the researchers recruit participants? What did each study ask participants to do? 
+What practical challenges might come with gathering qualitative and quantitative data in a prison?
+
+### Studying Peer Behavior in School-Based Research
+
+The peer-measurement papers by Young and colleagues offer another sampling challenge [@youngbarnesmeldrumweerman2011misperceptions; @youngrebellonbarnesweerman2015peer]. 
+Research on peers depends on deciding who counts as a peer and which people can provide information about one another.
+
+As you read these papers, look for how they define eligibility and identify the relevant peer group.
+Who is asked to report? 
+Which people can be named or described? Which respondents or cases have the information needed for each analysis? 
+The answers help show how the boundaries of a study shape the peer behavior researchers can observe.
+
+Across these examples, the practical conditions of research shape who can participate, what data can be collected, and which cases can be analyzed. 
+Sampling is not just a decision made before data collection begins. 
+Researchers must keep track of how the study’s population and access to information shape the evidence throughout the process.
+
+## Chapter Summary
+
+- Sampling connects a research question to the people, events, or records that provide evidence.
+- A target population, accessible population, sampling frame, sample, and analytic sample can refer to different groups.
+- A census, convenience sample, and systematic sample are different ways of selecting or approaching cases.
+- Access, participation, and the availability of usable information shape who appears in the final data.
+- Readers can evaluate a study’s scope by tracing how researchers moved from the intended population to the analyzed cases.
+
+## Key Terms
+
+- **Target population:** The larger group researchers want to understand.
+- **Accessible population:** The part of the target population researchers can realistically reach.
+- **Sampling frame:** The list, roster, or source used to identify possible cases.
+- **Sample:** The people or cases selected for a study.
+- **Analytic sample:** The cases included in a particular analysis.
+- **Census:** An attempt to include every member of a defined population.
+- **Convenience sampling:** Selecting cases that are readily available.
+- **Systematic sampling:** Selecting cases at regular intervals from an organized list, typically using a random starting point.

@@ -1,0 +1,169 @@
+# Experiments and Causal Claims
+
+## The Question
+
+::: {.callout-note title="Central question"}
+**When can researchers say that one thing caused another?**
+:::
+
+Suppose a police department introduces de-escalation training and later reports fewer uses of force. Did the training cause the decrease?
+
+It might have. But perhaps the department changed its policies at the same time. Perhaps the officers who took the training already had fewer force incidents. Or maybe the types of encounters changed. A difference in outcomes does not, on its own, tell us what caused it.
+
+Experiments are designed to help researchers answer causal questions. They do this by deliberately changing a condition and comparing the outcomes of groups formed through random assignment.
+
+## What You Will Learn
+
+After completing this chapter, you should be able to:
+
+1. Distinguish a question about a relationship from a causal question.
+2. Identify the treatment, comparison condition, and outcome in an experiment.
+3. Explain how random assignment helps researchers investigate causal claims.
+4. Distinguish random assignment from random sampling.
+5. Describe practical, ethical, and generalizability limits of experiments.
+6. Sketch an experiment that could address a causal research question.
+
+## The Roadmap: Where We Are
+
+The previous chapters considered how to build a researchable question, measure its concepts, select cases, and ask people questions. This chapter begins the examination of research methods by focusing on how researchers can create a controlled comparison.
+
+::: {.chapter-09}
+
+{{< include /_roadmap.qmd >}}
+
+:::
+
+## From a Relationship to a Cause
+
+A research question can ask whether two things are related: **Are officers who receive more training involved in fewer use-of-force incidents?** A causal question goes further: **Does the training reduce use-of-force incidents?**
+
+The difference matters because related things do not necessarily cause one another. Officers who seek additional training might differ from those who do not. They might have different supervisors, assignments, or experience. Any of these differences could help explain the outcomes.
+
+To support a causal claim, researchers need to consider what would have happened to the same people under a different condition. We cannot observe the same officer at the same moment both receiving and not receiving the training. Instead, researchers compare groups and design the study to make those groups as comparable as possible.
+
+## The Basic Parts of an Experiment
+
+Imagine a department wants to test whether a new de-escalation course changes officers’ behavior. Researchers could organize the experiment around four decisions:
+
+| Experimental element | Example |
+|---|---|
+| **Treatment** | The new de-escalation course |
+| **Comparison condition** | The department’s existing training |
+| **Outcome** | Use-of-force incidents during a defined follow-up period |
+| **Assignment** | Officers are randomly assigned to one of the two training conditions |
+
+The **treatment** is the condition researchers introduce or vary. The **outcome** is what they measure to see whether the condition made a difference. Researchers may describe the treatment as the independent variable and the outcome as the dependent variable.
+
+An experiment needs a comparison. If the department trains every officer and then observes fewer incidents, researchers still need to ask what would have happened without the new course. A comparison group helps provide evidence about that alternative.
+
+Experiments can take place in a laboratory, a classroom, a community, or an organization. What makes a study experimental is not that it occurs in a laboratory. It is that researchers manipulate a condition and assign cases to conditions.
+
+## Why Random Assignment Matters
+
+In a randomized experiment, researchers use chance to assign participants to conditions. For example, they might use a random process to assign some officers to the new course and others to the existing training condition.
+
+Random assignment helps address a central problem in causal research: **the groups may differ before the treatment begins**. If officers choose their own training, those who enroll may already differ from those who do not. Random assignment reduces the chance that such preexisting differences systematically favor one group.
+
+With enough participants, random assignment tends to distribute both known and unknown characteristics across groups. The groups may still differ by chance, especially in a small study, but random assignment gives researchers a stronger basis for comparing outcomes.
+
+Random assignment does **not** mean researchers randomly selected officers from every police department. It concerns how participants are assigned to study conditions. This is different from **random sampling**, which concerns how cases are selected from a population. Random assignment helps researchers evaluate causal effects within a study; sampling affects how well findings may apply beyond the study.
+
+::: {.callout-tip title="Two different kinds of randomness"}
+**Random sampling:** Who is selected to participate?
+
+**Random assignment:** Which condition does each participant receive?
+:::
+
+## What the Comparison Can Show
+
+After the study, researchers compare the outcomes for the treatment and comparison groups. If the groups were formed through random assignment and the study was carried out as planned, a difference in their outcomes provides evidence about the effect of the treatment.
+
+The comparison still depends on careful measurement. “Use-of-force incidents” must be defined consistently. Researchers must decide how long to follow participants and how to record incidents. The previous chapters on measurement and surveys apply here: experimental assignment does not fix a poorly defined outcome or an unclear question.
+
+The study’s implementation also matters. Some officers might not complete the new course. Others might be assigned to the comparison condition but receive similar training elsewhere. Some participants may leave the study or be missing from the follow-up data. Researchers need to describe these events because they can affect how closely the experiment matches its original design.
+
+## Experiments Have Limits
+
+Random assignment can strengthen a causal comparison, but it does not make every experiment practical or appropriate.
+
+### Feasibility
+
+Researchers may not be able to control who receives a policy, service, or opportunity. A department may require training for everyone, making it difficult to create a comparison group. A treatment may also be delivered inconsistently across participants or locations.
+
+### Ethics
+
+Researchers cannot ethically assign people to harmful or unjust conditions just to observe the outcome. They must consider potential risks, fairness, and participants’ rights when designing an experiment.
+
+### Generalizability
+
+An experiment studies particular participants, settings, treatments, and outcomes. A result in one department may not automatically apply to another department. A carefully controlled study may also differ from everyday practice. Researchers need to describe the study conditions so readers can judge where the findings might apply.
+
+These limits do not make experiments unhelpful. They show why researchers need to match a method to a question and explain what the design can—and cannot—establish.
+
+## Check Your Understanding
+
+For each example, identify the treatment, comparison condition, and outcome.
+
+1. Researchers randomly assign some probation offices to use a new reminder system and others to continue their current practices. They compare missed appointments over six months.
+2. Researchers assign some students to receive a new violence-prevention curriculum and compare their reported attitudes with students receiving the existing curriculum.
+3. Researchers compare officers who voluntarily completed a training course with officers who did not. There was no random assignment.
+
+::: {.callout-note collapse="true" title="Check your answers"}
+1. **Treatment:** New reminder system. **Comparison:** Current practice. **Outcome:** Missed appointments. The random assignment supports an experimental design.
+2. **Treatment:** New curriculum. **Comparison:** Existing curriculum. **Outcome:** Reported attitudes. Random assignment would make this an experiment.
+3. The training is the treatment and the nonparticipants are the comparison group, but because officers chose whether to participate, the groups may differ in other ways. Without random assignment, researchers must address those differences before making a strong causal claim.
+:::
+
+## Test Your Knowledge: Design a Simple Experiment
+
+### The Scenario
+
+A community organization wants to know whether sending text reminders increases attendance at its youth programs.
+
+### Your Task
+
+1. What is the treatment?
+2. What would serve as the comparison condition?
+3. What outcome should researchers measure?
+4. How could participants be randomly assigned?
+5. What might make the results difficult to interpret or apply elsewhere?
+
+::: {.callout-note collapse="true" title="Review the answers"}
+The treatment could be receiving text reminders, and the comparison could be receiving no reminders or the organization’s usual communication. Researchers could measure attendance during a set period. They might randomly assign eligible participants to the two conditions. Interpretation could be complicated if some participants do not receive or read the messages, if attendance records are incomplete, or if the participants and organization differ from those in other settings.
+:::
+
+## Project Connection: Is an Experiment a Fit?
+
+Return to your Methods Portfolio question.
+
+1. Is your question asking whether one condition causes an outcome?
+2. What condition would need to change?
+3. What outcome would you measure?
+4. What would the comparison condition be?
+5. Could you randomly assign people or cases ethically and practically?
+6. What differences between groups or study settings might still affect your conclusions?
+
+Some questions cannot be answered with an experiment. In those cases, researchers may study conditions that already exist and use other strategies to make a careful comparison.
+
+## Looking Ahead
+
+Experiments give researchers control over a condition and use random assignment to form comparison groups. The next chapter considers quasi-experiments and evaluation research—approaches researchers can use when random assignment is unavailable or impractical. It will include the body-camera paper selected for that chapter.
+
+## Chapter Summary
+
+- Experiments are designed to investigate causal questions by manipulating a condition and comparing outcomes.
+- The treatment is the condition researchers introduce; the outcome is what they measure.
+- Random assignment helps create comparable groups and reduces the risk that preexisting differences explain the outcome.
+- Random assignment is different from random sampling.
+- Implementation problems, ethics, feasibility, and generalizability all affect what an experiment can show.
+- An experiment’s conclusions depend on clear measures, a meaningful comparison, and a careful description of the study.
+
+## Key Terms
+
+- **Comparison condition:** The condition against which the treatment is evaluated.
+- **Dependent variable:** The outcome researchers measure.
+- **Independent variable:** The condition or factor researchers vary.
+- **Random assignment:** Using chance to assign participants or cases to study conditions.
+- **Random sampling:** Selecting participants or cases from a population using a random process.
+- **Treatment:** The condition or intervention researchers introduce.
+- **Treatment group:** Participants or cases assigned to receive the treatment.

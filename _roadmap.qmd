@@ -1,57 +1,112 @@
 <style>
-/* Shared styles for highlighting the current location in the roadmap */
-.chapter-02 .purpose_theory rect,
-.chapter-02 .purpose_theory polygon,
-.chapter-03 .relationships_concepts rect,
-.chapter-03 .relationships_concepts polygon,
-.chapter-04 .conceptualization rect,
-.chapter-04 .conceptualization polygon,
-.chapter-05 .operationalization rect,
-.chapter-05 .operationalization polygon {
+/* Increase roadmap text size in rendered HTML */
+.mermaid .nodeLabel,
+.mermaid .nodeLabel p,
+.mermaid .cluster-label,
+.mermaid .cluster-label span {
+  font-size: 20px !important;
+  line-height: 1.2 !important;
+}
+
+/* Highlight the current chapter */
+.chapter-01 .step01 rect, .chapter-01 .step01 polygon,
+.chapter-02 .step02 rect, .chapter-02 .step02 polygon,
+.chapter-03 .step03 rect, .chapter-03 .step03 polygon,
+.chapter-04 .step04 rect, .chapter-04 .step04 polygon,
+.chapter-05 .step05 rect, .chapter-05 .step05 polygon,
+.chapter-06 .step06 rect, .chapter-06 .step06 polygon,
+.chapter-07 .step07 rect, .chapter-07 .step07 polygon,
+.chapter-08 .step08 rect, .chapter-08 .step08 polygon,
+.chapter-09 .step09 rect, .chapter-09 .step09 polygon,
+.chapter-10 .step10 rect, .chapter-10 .step10 polygon,
+.chapter-11 .step11 rect, .chapter-11 .step11 polygon,
+.chapter-12 .step12 rect, .chapter-12 .step12 polygon,
+.chapter-13 .step13 rect, .chapter-13 .step13 polygon,
+.chapter-14 .step14 rect, .chapter-14 .step14 polygon {
   fill: #f8dfa0 !important;
   stroke: #8a5a00 !important;
   stroke-width: 2px !important;
 }
 
-.chapter-02 .purpose_theory .nodeLabel,
-.chapter-03 .relationships_concepts .nodeLabel,
-.chapter-04 .conceptualization .nodeLabel,
-.chapter-05 .operationalization .nodeLabel {
+.chapter-01 .step01 .nodeLabel,
+.chapter-02 .step02 .nodeLabel,
+.chapter-03 .step03 .nodeLabel,
+.chapter-04 .step04 .nodeLabel,
+.chapter-05 .step05 .nodeLabel,
+.chapter-06 .step06 .nodeLabel,
+.chapter-07 .step07 .nodeLabel,
+.chapter-08 .step08 .nodeLabel,
+.chapter-09 .step09 .nodeLabel,
+.chapter-10 .step10 .nodeLabel,
+.chapter-11 .step11 .nodeLabel,
+.chapter-12 .step12 .nodeLabel,
+.chapter-13 .step13 .nodeLabel,
+.chapter-14 .step14 .nodeLabel {
   color: #3f2b00 !important;
 }
 </style>
 
 ```{mermaid}
+%%{init: {"themeVariables": {"fontSize": "20px"}}}%%
 flowchart TD
-    A["An observation or problem"] --> B["A researchable question"]
+    A["An observation or problem"] --> B["1. Research questions and<br/>scientific inquiry"]
 
     subgraph P1["Part I: Build the question"]
         direction LR
-        C["Purpose and theory"] --> D["Relationships and concepts"]
-        D --> E["Define concepts"]
-        E --> F["Operationalize and measure concepts"]
-        F --> G["Reliability, validity, population, and sample"]
+        C["2. Purpose, theory, and<br/>units of analysis"] --> D["3. Relationships<br/>and concepts"]
+        D --> E["4. Conceptualization"]
+        E --> F["5. Operationalization<br/>and measurement"]
+        F --> G["6. Reliability, validity,<br/>and measurement choices"]
+        G --> H["7. Sampling and<br/>research populations"]
     end
 
-    subgraph P2["Part II: Investigate the question"]
+    subgraph P2["Part II: Examine the question"]
         direction LR
-        H["Study the same question using different methods<br/>Surveys, experiments, interviews, observation,<br/>administrative and network data, content analysis, and more"]
-        H --> I["Compare the evidence each method produces"]
+        J["8. Survey research<br/>and questionnaires"] ~~~
+        K["9. Experiments<br/>and causal claims"] ~~~
+        L["10. Quasi-experiments<br/>and evaluation"] ~~~
+        M["11. Interviews and<br/>focus groups"] ~~~
+        N["12. Field observation"] ~~~
+        O["13. Content analysis<br/>and coding"] ~~~
+        P["14. Mixed methods"]
     end
 
     B --> P1
     P1 --> P2
-    P2 --> J["Draw conclusions and identify what remains uncertain"]
+    P2 --> T["Draw conclusions and identify<br/>what remains uncertain"]
 
     classDef endpoint fill:#ffffff,stroke:#52677a,stroke-width:1.5px,color:#1b2e40;
     classDef stage fill:#ffffff,stroke:#8292a2,stroke-width:1px,color:#1b2e40;
+    classDef step01 fill:#ffffff,stroke:#8292a2,stroke-width:1px,color:#1b2e40;
+    classDef step02 fill:#ffffff,stroke:#8292a2,stroke-width:1px,color:#1b2e40;
+    classDef step03 fill:#ffffff,stroke:#8292a2,stroke-width:1px,color:#1b2e40;
+    classDef step04 fill:#ffffff,stroke:#8292a2,stroke-width:1px,color:#1b2e40;
+    classDef step05 fill:#ffffff,stroke:#8292a2,stroke-width:1px,color:#1b2e40;
+    classDef step06 fill:#ffffff,stroke:#8292a2,stroke-width:1px,color:#1b2e40;
+    classDef step07 fill:#ffffff,stroke:#8292a2,stroke-width:1px,color:#1b2e40;
+    classDef step08 fill:#ffffff,stroke:#8292a2,stroke-width:1px,color:#1b2e40;
+    classDef step09 fill:#ffffff,stroke:#8292a2,stroke-width:1px,color:#1b2e40;
+    classDef step10 fill:#ffffff,stroke:#8292a2,stroke-width:1px,color:#1b2e40;
+    classDef step11 fill:#ffffff,stroke:#8292a2,stroke-width:1px,color:#1b2e40;
+    classDef step12 fill:#ffffff,stroke:#8292a2,stroke-width:1px,color:#1b2e40;
+    classDef step13 fill:#ffffff,stroke:#8292a2,stroke-width:1px,color:#1b2e40;
+    classDef step14 fill:#ffffff,stroke:#8292a2,stroke-width:1px,color:#1b2e40;
 
-    class A,B,J endpoint;
-    class C,D,E,F,G,H,I stage;
-    class C purpose_theory;
-    class D relationships_concepts;
-    class E conceptualization;
-    class F operationalization;
+    class A,T endpoint;
+    class B step01;
+    class C step02;
+    class D step03;
+    class E step04;
+    class F step05;
+    class G step06;
+    class H step07;
+    class J step08;
+    class K step09;
+    class L step10;
+    class M step11;
+    class N step12;
+    class O step13;
+    class P step14;
 
     style P1 fill:#f4f7fa,stroke:#52677a,stroke-width:1.5px,color:#1b2e40;
     style P2 fill:#f4f7fa,stroke:#52677a,stroke-width:1.5px,color:#1b2e40;

@@ -1,0 +1,925 @@
+<!DOCTYPE html>
+<html xmlns="http://www.w3.org/1999/xhtml" lang="en" xml:lang="en"><head>
+
+<meta charset="utf-8">
+<meta name="generator" content="quarto-1.10.18">
+
+<meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=yes">
+
+<meta name="author" content="Jacob T.N. Young">
+
+<title>7&nbsp; Sampling and Research Populations – Research Methods Course Notes</title>
+<style>
+/* Default styles provided by pandoc.
+** See https://pandoc.org/MANUAL.html#variables-for-html for config info.
+*/
+span.smallcaps{font-variant: small-caps;}
+div.columns{display: flex; gap: 1.5em;}
+div.column{flex: auto;}
+@media screen {
+div.columns{gap: min(4vw, 1.5em);}
+div.column{overflow-x: auto;}
+}
+div.hanging-indent{margin-left: 1.5em; text-indent: -1.5em;}
+ul.task-list{list-style: none;}
+ul.task-list li input[type="checkbox"] {
+  width: 0.8em;
+  margin: 0 0.8em 0.2em -1em; /* quarto-specific, see https://github.com/quarto-dev/quarto-cli/issues/4556 */ 
+  vertical-align: middle;
+}
+</style>
+
+
+<script src="site_libs/quarto-nav/quarto-nav.js"></script>
+<script src="site_libs/quarto-nav/headroom.min.js"></script>
+<script src="site_libs/clipboard/clipboard.min.js"></script>
+<script src="site_libs/quarto-search/autocomplete.umd.js"></script>
+<script src="site_libs/quarto-search/fuse.min.js"></script>
+<script src="site_libs/quarto-search/quarto-search.js"></script>
+<meta name="quarto:offset" content="./">
+<link href="./references.html" rel="next">
+<link href="./chapter-06-reliability-validity.html" rel="prev">
+<script src="site_libs/quarto-html/quarto.js" type="module"></script>
+<script src="site_libs/quarto-html/tabsets/tabsets.js" type="module"></script>
+<script src="site_libs/quarto-html/popper.min.js"></script>
+<script src="site_libs/quarto-html/tippy.umd.min.js"></script>
+<script src="site_libs/quarto-html/anchor.min.js"></script>
+<link href="site_libs/quarto-html/tippy.css" rel="stylesheet">
+<link href="site_libs/quarto-html/quarto-syntax-highlighting-64a204ab8560d761af7679ceaba22944.css" rel="stylesheet" id="quarto-text-highlighting-styles">
+<script src="site_libs/bootstrap/bootstrap.min.js"></script>
+<link href="site_libs/bootstrap/bootstrap-icons.css" rel="stylesheet">
+<link href="site_libs/bootstrap/bootstrap-2202478e21b5d5705478b75c28beab00.min.css" rel="stylesheet" append-hash="true" id="quarto-bootstrap" data-mode="light">
+<script id="quarto-search-options" type="application/json">{
+  "location": "sidebar",
+  "copy-button": false,
+  "collapse-after": 3,
+  "panel-placement": "start",
+  "type": "textbox",
+  "limit": 50,
+  "keyboard-shortcut": [
+    "f",
+    "/",
+    "s"
+  ],
+  "show-item-context": false,
+  "language": {
+    "search-no-results-text": "No results",
+    "search-matching-documents-text": "matching documents",
+    "search-copy-link-title": "Copy link to search",
+    "search-hide-matches-text": "Hide additional matches",
+    "search-more-match-text": "more match in this document",
+    "search-more-matches-text": "more matches in this document",
+    "search-clear-button-title": "Clear",
+    "search-text-placeholder": "",
+    "search-detached-cancel-button-title": "Cancel",
+    "search-submit-button-title": "Submit",
+    "search-label": "Search"
+  }
+}</script>
+<script src="site_libs/quarto-diagram/mermaid.min.js"></script>
+<script src="site_libs/quarto-diagram/mermaid-init.js"></script>
+<link href="site_libs/quarto-diagram/mermaid.css" rel="stylesheet">
+
+
+</head>
+
+<body class="nav-sidebar floating quarto-light">
+
+<div id="quarto-search-results"></div>
+  <header id="quarto-header" class="headroom fixed-top">
+  <nav class="quarto-secondary-nav">
+    <div class="container-fluid d-flex">
+      <button type="button" class="quarto-btn-toggle btn" data-bs-toggle="collapse" role="button" data-bs-target=".quarto-sidebar-collapse-item" aria-controls="quarto-sidebar" aria-expanded="false" aria-label="Toggle sidebar navigation" onclick="if (window.quartoToggleHeadroom) { window.quartoToggleHeadroom(); }">
+        <i class="bi bi-layout-text-sidebar-reverse"></i>
+      </button>
+        <nav class="quarto-page-breadcrumbs" aria-label="breadcrumb"><ol class="breadcrumb"><li class="breadcrumb-item"><a href="./chapter-07-sampling.html"><span class="chapter-number">7</span>&nbsp; <span class="chapter-title">Sampling and Research Populations</span></a></li></ol></nav>
+        <a class="flex-grow-1" role="navigation" data-bs-toggle="collapse" data-bs-target=".quarto-sidebar-collapse-item" aria-controls="quarto-sidebar" aria-expanded="false" aria-label="Toggle sidebar navigation" onclick="if (window.quartoToggleHeadroom) { window.quartoToggleHeadroom(); }">      
+        </a>
+      <button type="button" class="btn quarto-search-button" aria-label="Search" onclick="window.quartoOpenSearch();">
+        <i class="bi bi-search"></i>
+      </button>
+    </div>
+  </nav>
+</header>
+<!-- content -->
+<div id="quarto-content" class="quarto-container page-columns page-rows-contents page-layout-article">
+<!-- sidebar -->
+  <nav id="quarto-sidebar" class="sidebar collapse collapse-horizontal quarto-sidebar-collapse-item sidebar-navigation floating overflow-auto">
+    <div class="pt-lg-2 mt-2 text-left sidebar-header">
+    <div class="sidebar-title mb-0 py-0">
+      <a href="./">Research Methods Course Notes</a> 
+        <div class="sidebar-tools-main">
+  <a href="" class="quarto-reader-toggle quarto-navigation-tool px-1" onclick="window.quartoToggleReader(); return false;" title="Toggle reader mode">
+  <div class="quarto-reader-toggle-btn">
+  <i class="bi"></i>
+  </div>
+</a>
+</div>
+    </div>
+      </div>
+        <div class="mt-2 flex-shrink-0 align-items-center">
+        <div class="sidebar-search">
+        <div id="quarto-search" class="" title="Search"></div>
+        </div>
+        </div>
+    <div class="sidebar-menu-container"> 
+    <ul class="list-unstyled mt-1">
+        <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./index.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">Preface</span></a>
+  </div>
+</li>
+        <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./chapter-01-inquiry.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">1</span>&nbsp; <span class="chapter-title">Research Questions and Scientific Inquiry</span></span></a>
+  </div>
+</li>
+        <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./chapter-02-purpose-theory-units.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">2</span>&nbsp; <span class="chapter-title">Research Purposes, Theory, and Units of Analysis</span></span></a>
+  </div>
+</li>
+        <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./chapter-03-relationships.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">3</span>&nbsp; <span class="chapter-title">Relationships and Concepts</span></span></a>
+  </div>
+</li>
+        <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./chapter-04-conceptualization.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">4</span>&nbsp; <span class="chapter-title">Conceptualization</span></span></a>
+  </div>
+</li>
+        <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./chapter-05-operationalization.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">5</span>&nbsp; <span class="chapter-title">Operationalization and Measurement</span></span></a>
+  </div>
+</li>
+        <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./chapter-06-reliability-validity.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">6</span>&nbsp; <span class="chapter-title">Reliability, Validity, and Measurement Choices</span></span></a>
+  </div>
+</li>
+        <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./chapter-07-sampling.html" class="sidebar-item-text sidebar-link active">
+ <span class="menu-text"><span class="chapter-number">7</span>&nbsp; <span class="chapter-title">Sampling and Research Populations</span></span></a>
+  </div>
+</li>
+        <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./references.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">References</span></a>
+  </div>
+</li>
+    </ul>
+    </div>
+</nav>
+<div id="quarto-sidebar-glass" class="quarto-sidebar-collapse-item" data-bs-toggle="collapse" data-bs-target=".quarto-sidebar-collapse-item"></div>
+<!-- margin-sidebar -->
+    <div id="quarto-margin-sidebar" class="sidebar margin-sidebar">
+        <nav id="TOC" role="doc-toc" class="toc-active">
+    <h2 id="toc-title">Table of contents</h2>
+   
+  <ul>
+  <li><a href="#from-a-population-to-an-analytic-sample" id="toc-from-a-population-to-an-analytic-sample" class="nav-link active" data-scroll-target="#from-a-population-to-an-analytic-sample"><span class="header-section-number">7.1</span> From a Population to an Analytic Sample</a></li>
+  <li><a href="#how-researchers-select-cases" id="toc-how-researchers-select-cases" class="nav-link" data-scroll-target="#how-researchers-select-cases"><span class="header-section-number">7.2</span> How Researchers Select Cases</a></li>
+  <li><a href="#the-realities-of-collecting-data" id="toc-the-realities-of-collecting-data" class="nav-link" data-scroll-target="#the-realities-of-collecting-data"><span class="header-section-number">7.3</span> The Realities of Collecting Data</a>
+  <ul class="collapse">
+  <li><a href="#studying-a-defined-prison-population" id="toc-studying-a-defined-prison-population" class="nav-link" data-scroll-target="#studying-a-defined-prison-population"><span class="header-section-number">7.3.1</span> Studying a Defined Prison Population</a></li>
+  <li><a href="#collecting-different-kinds-of-data-in-a-womens-prison" id="toc-collecting-different-kinds-of-data-in-a-womens-prison" class="nav-link" data-scroll-target="#collecting-different-kinds-of-data-in-a-womens-prison"><span class="header-section-number">7.3.2</span> Collecting Different Kinds of Data in a Women’s Prison</a></li>
+  <li><a href="#studying-peer-behavior-in-school-based-research" id="toc-studying-peer-behavior-in-school-based-research" class="nav-link" data-scroll-target="#studying-peer-behavior-in-school-based-research"><span class="header-section-number">7.3.3</span> Studying Peer Behavior in School-Based Research</a></li>
+  </ul></li>
+  <li><a href="#chapter-summary" id="toc-chapter-summary" class="nav-link" data-scroll-target="#chapter-summary"><span class="header-section-number">7.4</span> Chapter Summary</a></li>
+  <li><a href="#key-terms" id="toc-key-terms" class="nav-link" data-scroll-target="#key-terms"><span class="header-section-number">7.5</span> Key Terms</a></li>
+  </ul>
+</nav>
+    </div>
+<!-- main -->
+<main class="content" id="quarto-document-content">
+
+<header id="title-block-header" class="quarto-title-block default">
+<div class="quarto-title">
+<h1 class="title"><span class="chapter-number">7</span>&nbsp; <span class="chapter-title">Sampling and Research Populations</span></h1>
+</div>
+
+
+
+<div class="quarto-title-meta">
+
+    
+  
+    
+  </div>
+  
+
+
+</header>
+
+
+<div class="chapter-07">
+<style>
+/* Increase roadmap text size in rendered HTML */
+.mermaid .nodeLabel,
+.mermaid .nodeLabel p,
+.mermaid .cluster-label,
+.mermaid .cluster-label span {
+  font-size: 20px !important;
+  line-height: 1.2 !important;
+}
+
+/* Highlight the current chapter */
+.chapter-01 .step01 rect, .chapter-01 .step01 polygon,
+.chapter-02 .step02 rect, .chapter-02 .step02 polygon,
+.chapter-03 .step03 rect, .chapter-03 .step03 polygon,
+.chapter-04 .step04 rect, .chapter-04 .step04 polygon,
+.chapter-05 .step05 rect, .chapter-05 .step05 polygon,
+.chapter-06 .step06 rect, .chapter-06 .step06 polygon,
+.chapter-07 .step07 rect, .chapter-07 .step07 polygon,
+.chapter-08 .step08 rect, .chapter-08 .step08 polygon,
+.chapter-09 .step09 rect, .chapter-09 .step09 polygon,
+.chapter-10 .step10 rect, .chapter-10 .step10 polygon,
+.chapter-11 .step11 rect, .chapter-11 .step11 polygon,
+.chapter-12 .step12 rect, .chapter-12 .step12 polygon,
+.chapter-13 .step13 rect, .chapter-13 .step13 polygon,
+.chapter-14 .step14 rect, .chapter-14 .step14 polygon,
+.chapter-15 .step15 rect, .chapter-15 .step15 polygon {
+  fill: #f8dfa0 !important;
+  stroke: #8a5a00 !important;
+  stroke-width: 2px !important;
+}
+
+.chapter-01 .step01 .nodeLabel,
+.chapter-02 .step02 .nodeLabel,
+.chapter-03 .step03 .nodeLabel,
+.chapter-04 .step04 .nodeLabel,
+.chapter-05 .step05 .nodeLabel,
+.chapter-06 .step06 .nodeLabel,
+.chapter-07 .step07 .nodeLabel,
+.chapter-08 .step08 .nodeLabel,
+.chapter-09 .step09 .nodeLabel,
+.chapter-10 .step10 .nodeLabel,
+.chapter-11 .step11 .nodeLabel,
+.chapter-12 .step12 .nodeLabel,
+.chapter-13 .step13 .nodeLabel,
+.chapter-14 .step14 .nodeLabel,
+.chapter-15 .step15 .nodeLabel {
+  color: #3f2b00 !important;
+}
+</style>
+<div class="cell" data-layout-align="default">
+<div class="cell-output-display">
+<div>
+<p></p><figure class="figure"><p></p>
+<div>
+<pre class="mermaid mermaid-js">%%{init: {"themeVariables": {"fontSize": "20px"}}}%%
+flowchart TD
+    A["An observation or problem"] --&gt; B["1. Research questions and&lt;br/&gt;scientific inquiry"]
+
+    subgraph P1["Part I: Build the question"]
+        direction LR
+        C["2. Purpose, theory, and&lt;br/&gt;units of analysis"] --&gt; D["3. Relationships&lt;br/&gt;and concepts"]
+        D --&gt; E["4. Conceptualization"]
+        E --&gt; F["5. Operationalization&lt;br/&gt;and measurement"]
+        F --&gt; G["6. Reliability, validity,&lt;br/&gt;and measurement choices"]
+        G --&gt; H["7. Sampling and&lt;br/&gt;research populations"]
+    end
+
+    subgraph P2["Part II: Examine the question"]
+        direction LR
+        J["8. Survey research&lt;br/&gt;and questionnaires"] ~~~
+        K["9. Experiments&lt;br/&gt;and causal claims"] ~~~
+        L["10. Quasi-experiments&lt;br/&gt;and evaluation"] ~~~
+        M["11. Interviews and&lt;br/&gt;focus groups"] ~~~
+        N["12. Field observation"] ~~~
+        O["13. Administrative&lt;br/&gt;and secondary data"] ~~~
+        P["14. Content analysis&lt;br/&gt;and coding"] ~~~
+        Q["15. Mixed methods"]
+    end
+
+    B --&gt; P1
+    P1 --&gt; P2
+    P2 --&gt; T["Draw conclusions and identify&lt;br/&gt;what remains uncertain"]
+
+    classDef endpoint fill:#ffffff,stroke:#52677a,stroke-width:1.5px,color:#1b2e40;
+    classDef stage fill:#ffffff,stroke:#8292a2,stroke-width:1px,color:#1b2e40;
+    classDef step01 fill:#ffffff,stroke:#8292a2,stroke-width:1px,color:#1b2e40;
+    classDef step02 fill:#ffffff,stroke:#8292a2,stroke-width:1px,color:#1b2e40;
+    classDef step03 fill:#ffffff,stroke:#8292a2,stroke-width:1px,color:#1b2e40;
+    classDef step04 fill:#ffffff,stroke:#8292a2,stroke-width:1px,color:#1b2e40;
+    classDef step05 fill:#ffffff,stroke:#8292a2,stroke-width:1px,color:#1b2e40;
+    classDef step06 fill:#ffffff,stroke:#8292a2,stroke-width:1px,color:#1b2e40;
+    classDef step07 fill:#ffffff,stroke:#8292a2,stroke-width:1px,color:#1b2e40;
+    classDef step08 fill:#ffffff,stroke:#8292a2,stroke-width:1px,color:#1b2e40;
+    classDef step09 fill:#ffffff,stroke:#8292a2,stroke-width:1px,color:#1b2e40;
+    classDef step10 fill:#ffffff,stroke:#8292a2,stroke-width:1px,color:#1b2e40;
+    classDef step11 fill:#ffffff,stroke:#8292a2,stroke-width:1px,color:#1b2e40;
+    classDef step12 fill:#ffffff,stroke:#8292a2,stroke-width:1px,color:#1b2e40;
+    classDef step13 fill:#ffffff,stroke:#8292a2,stroke-width:1px,color:#1b2e40;
+    classDef step14 fill:#ffffff,stroke:#8292a2,stroke-width:1px,color:#1b2e40;
+    classDef step15 fill:#ffffff,stroke:#8292a2,stroke-width:1px,color:#1b2e40;
+
+    class A,T endpoint;
+    class B step01;
+    class C step02;
+    class D step03;
+    class E step04;
+    class F step05;
+    class G step06;
+    class H step07;
+    class J step08;
+    class K step09;
+    class L step10;
+    class M step11;
+    class N step12;
+    class O step13;
+    class P step14;
+    class Q step15;
+
+    style P1 fill:#f4f7fa,stroke:#52677a,stroke-width:1.5px,color:#1b2e40;
+    style P2 fill:#f4f7fa,stroke:#52677a,stroke-width:1.5px,color:#1b2e40;
+</pre>
+</div>
+<p></p></figure><p></p>
+</div>
+</div>
+</div>
+</div>
+<p>A study can ask a compelling question and measure its concepts carefully, but it still has to answer a practical question: Who will provide the evidence? After we develop a researchable question, we have to go get data to answer that question.</p>
+<p>Suppose you want to understand popularity among adolescents. Would you ask students at one school? A group of schools? Young people across the country? Random teens walking down the street? And if you could not reach everyone you wanted to study, how would you choose whom to include?</p>
+<p>These are questions about <strong>sampling</strong>. They connect a research question to the people, events, or records that researchers can actually study.</p>
+<section id="from-a-population-to-an-analytic-sample" class="level2" data-number="7.1">
+<h2 data-number="7.1" class="anchored" data-anchor-id="from-a-population-to-an-analytic-sample"><span class="header-section-number">7.1</span> From a Population to an Analytic Sample</h2>
+<p>My study of popularity trajectories offers a useful example. The study used data from the <a href="https://addhealth.cpc.unc.edu/">National Longitudinal Study of Adolescent to Adult Health (Add Health)</a>, which began with a nationally representative sample of students in grades 7–12 in 1994–95. The analysis examined nearly two thousand respondents, ages 11–32 <span class="citation" data-cites="young2014role">[@young2014role]</span>.</p>
+<p>Those numbers describe different stages of a research process. The original Add Health study included a much larger group. My analysis focused on a particular subset of respondents who fit that study’s focus and had relevant data. To understand a study’s sample, ask not only how many cases it included, but how those cases came to be included.</p>
+<table class="caption-top table">
+<colgroup>
+<col style="width: 33%">
+<col style="width: 33%">
+<col style="width: 33%">
+</colgroup>
+<thead>
+<tr class="header">
+<th>Sampling term</th>
+<th>What it means</th>
+<th>Question to ask</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td><strong>Target population</strong></td>
+<td>The larger group the researchers want to understand</td>
+<td>Who is the study meant to tell us about?</td>
+</tr>
+<tr class="even">
+<td><strong>Accessible population</strong></td>
+<td>The part of the target population researchers can realistically reach</td>
+<td>Whom could the researchers actually contact or observe?</td>
+</tr>
+<tr class="odd">
+<td><strong>Sampling frame</strong></td>
+<td>The list, roster, or source used to identify possible cases</td>
+<td>What did researchers select cases from?</td>
+</tr>
+<tr class="even">
+<td><strong>Sample</strong></td>
+<td>The people or cases selected for the study</td>
+<td>Who was chosen or invited to participate?</td>
+</tr>
+<tr class="odd">
+<td><strong>Analytic sample</strong></td>
+<td>The cases included in a particular analysis</td>
+<td>Who had the data needed for the analysis?</td>
+</tr>
+</tbody>
+</table>
+<p>These stages do not always line up perfectly. A researcher may want to study all adolescents in the United States, but recruit participants through a set of schools. Some eligible students may not participate. Later, an analysis may include only respondents with complete information on the variables being studied.</p>
+<p>This is why a study’s sample size, by itself, does not tell us whom the findings represent. We need to know how the cases were reached and selected, who participated, and which cases were ultimately analyzed.</p>
+</section>
+<section id="how-researchers-select-cases" class="level2" data-number="7.2">
+<h2 data-number="7.2" class="anchored" data-anchor-id="how-researchers-select-cases"><span class="header-section-number">7.2</span> How Researchers Select Cases</h2>
+<p>Researchers use different approaches to select people or cases. The choice depends on the question, the population, and the time and resources available.</p>
+<table class="caption-top table">
+<colgroup>
+<col style="width: 25%">
+<col style="width: 25%">
+<col style="width: 25%">
+<col style="width: 25%">
+</colgroup>
+<thead>
+<tr class="header">
+<th>Approach</th>
+<th>How it works</th>
+<th>A possible strength</th>
+<th>A possible limitation</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td><strong>Census</strong></td>
+<td>Researchers attempt to include every member of a defined population</td>
+<td>Can describe a clearly bounded group in detail</td>
+<td>Reaching everyone may be difficult; some people may not respond</td>
+</tr>
+<tr class="even">
+<td><strong>Convenience sampling</strong></td>
+<td>Researchers select cases that are readily available</td>
+<td>Can be practical when access or resources are limited</td>
+<td>The cases may differ from people who were not reached</td>
+</tr>
+<tr class="odd">
+<td><strong>Systematic sampling</strong></td>
+<td>Researchers select cases at regular intervals from an organized list, usually starting at a randomly chosen point</td>
+<td>Provides a consistent way to select cases from a frame</td>
+<td>Depends on a suitable, complete list; patterns in the list can affect who is selected</td>
+</tr>
+</tbody>
+</table>
+<p>A <em>census</em> does not guarantee that every member will participate. For example, a researcher may invite everyone in a prison, school, or police department to take part, but some may decline or be unavailable. The intended census and the completed data collection can therefore differ.</p>
+<p><em>Convenience</em> samples can be useful, especially when researchers are exploring a question or working with a population that is difficult to reach. But the researcher should be cautious about extending findings beyond the people who were accessible.</p>
+<p><em>Systematic</em> sampling requires an organized list or other sampling frame. Imagine a list of 1,000 people and a goal of selecting 100. A researcher might choose a random starting point and then select every tenth person. If the list is incomplete, or if its ordering reflects a pattern related to the study, the resulting sample may not represent the intended population well.</p>
+</section>
+<section id="the-realities-of-collecting-data" class="level2" data-number="7.3">
+<h2 data-number="7.3" class="anchored" data-anchor-id="the-realities-of-collecting-data"><span class="header-section-number">7.3</span> The Realities of Collecting Data</h2>
+<p>Sampling decisions take shape under real conditions: researchers need access to people and settings, and the information they need may come from more than one kind of data collection. The studies below give us examples to examine. As you read each paper’s methods section, look for how the researchers moved from the population they wanted to understand to the people and cases they could analyze.</p>
+<section id="studying-a-defined-prison-population" class="level3" data-number="7.3.1">
+<h3 data-number="7.3.1" class="anchored" data-anchor-id="studying-a-defined-prison-population"><span class="header-section-number">7.3.1</span> Studying a Defined Prison Population</h3>
+<p>Young, Meyers, and Morse’s study “What Is ‘Prison Culture?’” analyzes data from 266 incarcerated men <span class="citation" data-cites="youngmeyersmorse2023prison">[@youngmeyersmorse2023prison]</span>. This gives us a chance to ask how researchers define a population within a particular setting and what access to that setting makes possible.</p>
+<p>As you read, look for how the paper describes the participants and setting. What group does the study tell us about? What would we need to know before extending the findings to other prisons or incarcerated populations?</p>
+</section>
+<section id="collecting-different-kinds-of-data-in-a-womens-prison" class="level3" data-number="7.3.2">
+<h3 data-number="7.3.2" class="anchored" data-anchor-id="collecting-different-kinds-of-data-in-a-womens-prison"><span class="header-section-number">7.3.2</span> Collecting Different Kinds of Data in a Women’s Prison</h3>
+<p>Young’s study “What Does Culture ‘Look Like’?” includes two studies in a women’s prison <span class="citation" data-cites="young2026culturetrust">[@young2026culturetrust]</span>. The first uses qualitative inquiry with 29 participants to examine what trust means in that setting. The second uses data from 198 participants to develop and examine measures of a cultural model of trust.</p>
+<p>The two studies let us consider how researchers’ questions shape whom they need to reach and what information they need to collect. Look at the methods for each study: How did the researchers recruit participants? What did each study ask participants to do? What practical challenges might come with gathering qualitative and quantitative data in a prison?</p>
+</section>
+<section id="studying-peer-behavior-in-school-based-research" class="level3" data-number="7.3.3">
+<h3 data-number="7.3.3" class="anchored" data-anchor-id="studying-peer-behavior-in-school-based-research"><span class="header-section-number">7.3.3</span> Studying Peer Behavior in School-Based Research</h3>
+<p>The peer-measurement papers by Young and colleagues offer another sampling challenge <span class="citation" data-cites="youngbarnesmeldrumweerman2011misperceptions youngrebellonbarnesweerman2015peer">[@youngbarnesmeldrumweerman2011misperceptions; @youngrebellonbarnesweerman2015peer]</span>. Research on peers depends on deciding who counts as a peer and which people can provide information about one another.</p>
+<p>As you read these papers, look for how they define eligibility and identify the relevant peer group. Who is asked to report? Which people can be named or described? Which respondents or cases have the information needed for each analysis? The answers help show how the boundaries of a study shape the peer behavior researchers can observe.</p>
+<p>Across these examples, the practical conditions of research shape who can participate, what data can be collected, and which cases can be analyzed. Sampling is not just a decision made before data collection begins. Researchers must keep track of how the study’s population and access to information shape the evidence throughout the process.</p>
+</section>
+</section>
+<section id="chapter-summary" class="level2" data-number="7.4">
+<h2 data-number="7.4" class="anchored" data-anchor-id="chapter-summary"><span class="header-section-number">7.4</span> Chapter Summary</h2>
+<ul>
+<li>Sampling connects a research question to the people, events, or records that provide evidence.</li>
+<li>A target population, accessible population, sampling frame, sample, and analytic sample can refer to different groups.</li>
+<li>A census, convenience sample, and systematic sample are different ways of selecting or approaching cases.</li>
+<li>Access, participation, and the availability of usable information shape who appears in the final data.</li>
+<li>Readers can evaluate a study’s scope by tracing how researchers moved from the intended population to the analyzed cases.</li>
+</ul>
+</section>
+<section id="key-terms" class="level2" data-number="7.5">
+<h2 data-number="7.5" class="anchored" data-anchor-id="key-terms"><span class="header-section-number">7.5</span> Key Terms</h2>
+<ul>
+<li><strong>Target population:</strong> The larger group researchers want to understand.</li>
+<li><strong>Accessible population:</strong> The part of the target population researchers can realistically reach.</li>
+<li><strong>Sampling frame:</strong> The list, roster, or source used to identify possible cases.</li>
+<li><strong>Sample:</strong> The people or cases selected for a study.</li>
+<li><strong>Analytic sample:</strong> The cases included in a particular analysis.</li>
+<li><strong>Census:</strong> An attempt to include every member of a defined population.</li>
+<li><strong>Convenience sampling:</strong> Selecting cases that are readily available.</li>
+<li><strong>Systematic sampling:</strong> Selecting cases at regular intervals from an organized list, typically using a random starting point.</li>
+</ul>
+
+
+</section>
+
+</main> <!-- /main -->
+<script id="quarto-html-after-body" type="application/javascript">
+  window.document.addEventListener("DOMContentLoaded", function (event) {
+    const icon = "";
+    const anchorJS = new window.AnchorJS();
+    anchorJS.options = {
+      placement: 'right',
+      icon: icon
+    };
+    anchorJS.add('.anchored');
+    const isCodeAnnotation = (el) => {
+      for (const clz of el.classList) {
+        if (clz.startsWith('code-annotation-')) {                     
+          return true;
+        }
+      }
+      return false;
+    }
+    const onCopySuccess = function(e) {
+      // button target
+      const button = e.trigger;
+      // don't keep focus
+      button.blur();
+      // flash "checked"
+      button.classList.add('code-copy-button-checked');
+      var currentTitle = button.getAttribute("title");
+      button.setAttribute("title", "Copied!");
+      let tooltip;
+      if (window.bootstrap) {
+        button.setAttribute("data-bs-toggle", "tooltip");
+        button.setAttribute("data-bs-placement", "left");
+        button.setAttribute("data-bs-title", "Copied!");
+        tooltip = new bootstrap.Tooltip(button, 
+          { trigger: "manual", 
+            customClass: "code-copy-button-tooltip",
+            offset: [0, -8]});
+        tooltip.show();    
+      }
+      setTimeout(function() {
+        if (tooltip) {
+          tooltip.hide();
+          button.removeAttribute("data-bs-title");
+          button.removeAttribute("data-bs-toggle");
+          button.removeAttribute("data-bs-placement");
+        }
+        button.setAttribute("title", currentTitle);
+        button.classList.remove('code-copy-button-checked');
+      }, 1000);
+      // clear code selection
+      e.clearSelection();
+    }
+    const getTextToCopy = function(trigger) {
+      const outerScaffold = trigger.parentElement.cloneNode(true);
+      const codeEl = outerScaffold.querySelector('code');
+      for (const childEl of codeEl.children) {
+        if (isCodeAnnotation(childEl)) {
+          childEl.remove();
+        }
+      }
+      return codeEl.innerText;
+    }
+    const clipboard = new window.ClipboardJS('.code-copy-button:not([data-in-quarto-modal])', {
+      text: getTextToCopy
+    });
+    clipboard.on('success', onCopySuccess);
+    if (window.document.getElementById('quarto-embedded-source-code-modal')) {
+      const clipboardModal = new window.ClipboardJS('.code-copy-button[data-in-quarto-modal]', {
+        text: getTextToCopy,
+        container: window.document.getElementById('quarto-embedded-source-code-modal')
+      });
+      clipboardModal.on('success', onCopySuccess);
+    }
+      var localhostRegex = new RegExp(/^(?:http|https):\/\/localhost\:?[0-9]*\//);
+      var mailtoRegex = new RegExp(/^mailto:/);
+        var filterRegex = new RegExp('/' + window.location.host + '/');
+      var isInternal = (href) => {
+          return filterRegex.test(href) || localhostRegex.test(href) || mailtoRegex.test(href);
+      }
+      // Inspect non-navigation links and adorn them if external
+     var links = window.document.querySelectorAll('a[href]:not(.nav-link):not(.navbar-brand):not(.toc-action):not(.sidebar-link):not(.sidebar-item-toggle):not(.pagination-link):not(.no-external):not([aria-hidden]):not(.dropdown-item):not(.quarto-navigation-tool):not(.about-link)');
+      for (var i=0; i<links.length; i++) {
+        const link = links[i];
+        if (!isInternal(link.href)) {
+          // undo the damage that might have been done by quarto-nav.js in the case of
+          // links that we want to consider external
+          if (link.dataset.originalHref !== undefined) {
+            link.href = link.dataset.originalHref;
+          }
+        }
+      }
+    function tippyHover(el, contentFn, onTriggerFn, onUntriggerFn) {
+      const config = {
+        allowHTML: true,
+        maxWidth: 500,
+        delay: 100,
+        arrow: false,
+        appendTo: function(el) {
+            return el.parentElement;
+        },
+        interactive: true,
+        interactiveBorder: 10,
+        theme: 'quarto',
+        placement: 'bottom-start',
+      };
+      if (contentFn) {
+        config.content = contentFn;
+      }
+      if (onTriggerFn) {
+        config.onTrigger = onTriggerFn;
+      }
+      if (onUntriggerFn) {
+        config.onUntrigger = onUntriggerFn;
+      }
+      window.tippy(el, config); 
+    }
+    const noterefs = window.document.querySelectorAll('a[role="doc-noteref"]');
+    for (var i=0; i<noterefs.length; i++) {
+      const ref = noterefs[i];
+      tippyHover(ref, function() {
+        // use id or data attribute instead here
+        let href = ref.getAttribute('data-footnote-href') || ref.getAttribute('href');
+        try { href = new URL(href).hash; } catch {}
+        const id = href.replace(/^#\/?/, "");
+        const note = window.document.getElementById(id);
+        if (note) {
+          return note.innerHTML;
+        } else {
+          return "";
+        }
+      });
+    }
+    const xrefs = window.document.querySelectorAll('a.quarto-xref');
+    const processXRef = (id, note) => {
+      // Strip column container classes
+      const stripColumnClz = (el) => {
+        el.classList.remove("page-full", "page-columns");
+        if (el.children) {
+          for (const child of el.children) {
+            stripColumnClz(child);
+          }
+        }
+      }
+      stripColumnClz(note)
+      if (id === null || id.startsWith('sec-')) {
+        // Special case sections, only their first couple elements
+        const container = document.createElement("div");
+        if (note.children && note.children.length > 2) {
+          container.appendChild(note.children[0].cloneNode(true));
+          for (let i = 1; i < note.children.length; i++) {
+            const child = note.children[i];
+            if (child.tagName === "P" && child.innerText === "") {
+              continue;
+            } else {
+              container.appendChild(child.cloneNode(true));
+              break;
+            }
+          }
+          if (window.Quarto?.typesetMath) {
+            window.Quarto.typesetMath(container);
+          }
+          return container.innerHTML
+        } else {
+          if (window.Quarto?.typesetMath) {
+            window.Quarto.typesetMath(note);
+          }
+          return note.innerHTML;
+        }
+      } else {
+        // Remove any anchor links if they are present
+        const anchorLink = note.querySelector('a.anchorjs-link');
+        if (anchorLink) {
+          anchorLink.remove();
+        }
+        if (window.Quarto?.typesetMath) {
+          window.Quarto.typesetMath(note);
+        }
+        if (note.classList.contains("callout")) {
+          return note.outerHTML;
+        } else {
+          return note.innerHTML;
+        }
+      }
+    }
+    for (var i=0; i<xrefs.length; i++) {
+      const xref = xrefs[i];
+      tippyHover(xref, undefined, function(instance) {
+        instance.disable();
+        let url = xref.getAttribute('href');
+        let hash = undefined; 
+        if (url.startsWith('#')) {
+          hash = url;
+        } else {
+          try { hash = new URL(url).hash; } catch {}
+        }
+        if (hash) {
+          const id = hash.replace(/^#\/?/, "");
+          const note = window.document.getElementById(id);
+          if (note !== null) {
+            try {
+              const html = processXRef(id, note.cloneNode(true));
+              instance.setContent(html);
+            } finally {
+              instance.enable();
+              instance.show();
+            }
+          } else {
+            // See if we can fetch this
+            fetch(url.split('#')[0])
+            .then(res => res.text())
+            .then(html => {
+              const parser = new DOMParser();
+              const htmlDoc = parser.parseFromString(html, "text/html");
+              const note = htmlDoc.getElementById(id);
+              if (note !== null) {
+                const html = processXRef(id, note);
+                instance.setContent(html);
+              } 
+            }).finally(() => {
+              instance.enable();
+              instance.show();
+            });
+          }
+        } else {
+          // See if we can fetch a full url (with no hash to target)
+          // This is a special case and we should probably do some content thinning / targeting
+          fetch(url)
+          .then(res => res.text())
+          .then(html => {
+            const parser = new DOMParser();
+            const htmlDoc = parser.parseFromString(html, "text/html");
+            const note = htmlDoc.querySelector('main.content');
+            if (note !== null) {
+              // This should only happen for chapter cross references
+              // (since there is no id in the URL)
+              // remove the first header
+              if (note.children.length > 0 && note.children[0].tagName === "HEADER") {
+                note.children[0].remove();
+              }
+              const html = processXRef(null, note);
+              instance.setContent(html);
+            } 
+          }).finally(() => {
+            instance.enable();
+            instance.show();
+          });
+        }
+      }, function(instance) {
+      });
+    }
+        let selectedAnnoteEl;
+        const selectorForAnnotation = ( cell, annotation) => {
+          let cellAttr = 'data-code-cell="' + cell + '"';
+          let lineAttr = 'data-code-annotation="' +  annotation + '"';
+          const selector = 'span[' + cellAttr + '][' + lineAttr + ']';
+          return selector;
+        }
+        const selectCodeLines = (annoteEl) => {
+          const doc = window.document;
+          const targetCell = annoteEl.getAttribute("data-target-cell");
+          const targetAnnotation = annoteEl.getAttribute("data-target-annotation");
+          const annoteSpan = window.document.querySelector(selectorForAnnotation(targetCell, targetAnnotation));
+          const lines = annoteSpan.getAttribute("data-code-lines").split(",");
+          const lineIds = lines.map((line) => {
+            return targetCell + "-" + line;
+          })
+          let top = null;
+          let height = null;
+          let parent = null;
+          if (lineIds.length > 0) {
+              //compute the position of the single el (top and bottom and make a div)
+              const el = window.document.getElementById(lineIds[0]);
+              top = el.offsetTop;
+              height = el.offsetHeight;
+              parent = el.parentElement.parentElement;
+            if (lineIds.length > 1) {
+              const lastEl = window.document.getElementById(lineIds[lineIds.length - 1]);
+              const bottom = lastEl.offsetTop + lastEl.offsetHeight;
+              height = bottom - top;
+            }
+            if (top !== null && height !== null && parent !== null) {
+              // cook up a div (if necessary) and position it 
+              let div = window.document.getElementById("code-annotation-line-highlight");
+              if (div === null) {
+                div = window.document.createElement("div");
+                div.setAttribute("id", "code-annotation-line-highlight");
+                div.style.position = 'absolute';
+                parent.appendChild(div);
+              }
+              div.style.top = top - 2 + "px";
+              div.style.height = height + 4 + "px";
+              div.style.left = 0;
+              let gutterDiv = window.document.getElementById("code-annotation-line-highlight-gutter");
+              if (gutterDiv === null) {
+                gutterDiv = window.document.createElement("div");
+                gutterDiv.setAttribute("id", "code-annotation-line-highlight-gutter");
+                gutterDiv.style.position = 'absolute';
+                const codeCell = window.document.getElementById(targetCell);
+                const gutter = codeCell.querySelector('.code-annotation-gutter');
+                gutter.appendChild(gutterDiv);
+              }
+              gutterDiv.style.top = top - 2 + "px";
+              gutterDiv.style.height = height + 4 + "px";
+            }
+            selectedAnnoteEl = annoteEl;
+          }
+        };
+        const unselectCodeLines = () => {
+          const elementsIds = ["code-annotation-line-highlight", "code-annotation-line-highlight-gutter"];
+          elementsIds.forEach((elId) => {
+            const div = window.document.getElementById(elId);
+            if (div) {
+              div.remove();
+            }
+          });
+          selectedAnnoteEl = undefined;
+        };
+          // Handle positioning of the toggle
+      window.addEventListener(
+        "resize",
+        throttle(() => {
+          elRect = undefined;
+          if (selectedAnnoteEl) {
+            selectCodeLines(selectedAnnoteEl);
+          }
+        }, 10)
+      );
+      function throttle(fn, ms) {
+      let throttle = false;
+      let timer;
+        return (...args) => {
+          if(!throttle) { // first call gets through
+              fn.apply(this, args);
+              throttle = true;
+          } else { // all the others get throttled
+              if(timer) clearTimeout(timer); // cancel #2
+              timer = setTimeout(() => {
+                fn.apply(this, args);
+                timer = throttle = false;
+              }, ms);
+          }
+        };
+      }
+        // Attach click handler to the DT
+        const annoteDls = window.document.querySelectorAll('dt[data-target-cell]');
+        for (const annoteDlNode of annoteDls) {
+          annoteDlNode.addEventListener('click', (event) => {
+            const clickedEl = event.target;
+            if (clickedEl !== selectedAnnoteEl) {
+              unselectCodeLines();
+              const activeEl = window.document.querySelector('dt[data-target-cell].code-annotation-active');
+              if (activeEl) {
+                activeEl.classList.remove('code-annotation-active');
+              }
+              selectCodeLines(clickedEl);
+              clickedEl.classList.add('code-annotation-active');
+            } else {
+              // Unselect the line
+              unselectCodeLines();
+              clickedEl.classList.remove('code-annotation-active');
+            }
+          });
+        }
+    const findCites = (el) => {
+      const parentEl = el.parentElement;
+      if (parentEl) {
+        const cites = parentEl.dataset.cites;
+        if (cites) {
+          return {
+            el,
+            cites: cites.split(' ')
+          };
+        } else {
+          return findCites(el.parentElement)
+        }
+      } else {
+        return undefined;
+      }
+    };
+    var bibliorefs = window.document.querySelectorAll('a[role="doc-biblioref"]');
+    for (var i=0; i<bibliorefs.length; i++) {
+      const ref = bibliorefs[i];
+      const citeInfo = findCites(ref);
+      if (citeInfo) {
+        tippyHover(citeInfo.el, function() {
+          var popup = window.document.createElement('div');
+          citeInfo.cites.forEach(function(cite) {
+            var citeDiv = window.document.createElement('div');
+            citeDiv.classList.add('hanging-indent');
+            citeDiv.classList.add('csl-entry');
+            var biblioDiv = window.document.getElementById('ref-' + cite);
+            if (biblioDiv) {
+              citeDiv.innerHTML = biblioDiv.innerHTML;
+            }
+            popup.appendChild(citeDiv);
+          });
+          return popup.innerHTML;
+        });
+      }
+    }
+  });
+  </script>
+<nav class="page-navigation">
+  <div class="nav-page nav-page-previous">
+      <a href="./chapter-06-reliability-validity.html" class="pagination-link" aria-label="Reliability, Validity, and Measurement Choices">
+        <i class="bi bi-arrow-left-short"></i> <span class="nav-page-text"><span class="chapter-number">6</span>&nbsp; <span class="chapter-title">Reliability, Validity, and Measurement Choices</span></span>
+      </a>          
+  </div>
+  <div class="nav-page nav-page-next">
+      <a href="./references.html" class="pagination-link" aria-label="References">
+        <span class="nav-page-text">References</span> <i class="bi bi-arrow-right-short"></i>
+      </a>
+  </div>
+</nav>
+</div> <!-- /content -->
+<footer class="footer">
+  <div class="nav-footer">
+    <div class="nav-footer-left">
+<p>Research Methods Course Notes was written by Jacob T.N. Young.</p>
+</div>   
+    <div class="nav-footer-center">
+      &nbsp;
+    </div>
+    <div class="nav-footer-right">
+      &nbsp;
+    </div>
+  </div>
+</footer>
+
+
+
+
+</body></html>

@@ -37,7 +37,7 @@ ul.task-list li input[type="checkbox"] {
 <script src="site_libs/quarto-search/fuse.min.js"></script>
 <script src="site_libs/quarto-search/quarto-search.js"></script>
 <meta name="quarto:offset" content="./">
-<link href="./references.html" rel="next">
+<link href="./chapter-06-reliability-validity.html" rel="next">
 <link href="./chapter-04-conceptualization.html" rel="prev">
 <script src="site_libs/quarto-html/quarto.js" type="module"></script>
 <script src="site_libs/quarto-html/tabsets/tabsets.js" type="module"></script>
@@ -162,6 +162,18 @@ ul.task-list li input[type="checkbox"] {
 </li>
         <li class="sidebar-item">
   <div class="sidebar-item-container"> 
+  <a href="./chapter-06-reliability-validity.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">6</span>&nbsp; <span class="chapter-title">Reliability, Validity, and Measurement Choices</span></span></a>
+  </div>
+</li>
+        <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./chapter-07-sampling.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">7</span>&nbsp; <span class="chapter-title">Sampling and Research Populations</span></span></a>
+  </div>
+</li>
+        <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
   <a href="./references.html" class="sidebar-item-text sidebar-link">
  <span class="menu-text">References</span></a>
   </div>
@@ -255,24 +267,44 @@ ul.task-list li input[type="checkbox"] {
 <p>In this chapter, we move from defining concepts to deciding how to represent them with evidence.</p>
 <div class="chapter-05">
 <style>
-/* Shared styles for highlighting the current location in the roadmap */
-.chapter-02 .purpose_theory rect,
-.chapter-02 .purpose_theory polygon,
-.chapter-03 .relationships_concepts rect,
-.chapter-03 .relationships_concepts polygon,
-.chapter-04 .conceptualization rect,
-.chapter-04 .conceptualization polygon,
-.chapter-05 .operationalization rect,
-.chapter-05 .operationalization polygon {
+/* Highlight the current chapter */
+.chapter-01 .step01 rect, .chapter-01 .step01 polygon,
+.chapter-02 .step02 rect, .chapter-02 .step02 polygon,
+.chapter-03 .step03 rect, .chapter-03 .step03 polygon,
+.chapter-04 .step04 rect, .chapter-04 .step04 polygon,
+.chapter-05 .step05 rect, .chapter-05 .step05 polygon,
+.chapter-06 .step06 rect, .chapter-06 .step06 polygon,
+.chapter-07 .step07 rect, .chapter-07 .step07 polygon,
+.chapter-08 .step08 rect, .chapter-08 .step08 polygon,
+.chapter-09 .step09 rect, .chapter-09 .step09 polygon,
+.chapter-10 .step10 rect, .chapter-10 .step10 polygon,
+.chapter-11 .step11 rect, .chapter-11 .step11 polygon,
+.chapter-12 .step12 rect, .chapter-12 .step12 polygon,
+.chapter-13 .step13 rect, .chapter-13 .step13 polygon,
+.chapter-14 .step14 rect, .chapter-14 .step14 polygon,
+.chapter-15 .step15 rect, .chapter-15 .step15 polygon,
+.chapter-16 .step16 rect, .chapter-16 .step16 polygon {
   fill: #f8dfa0 !important;
   stroke: #8a5a00 !important;
   stroke-width: 2px !important;
 }
 
-.chapter-02 .purpose_theory .nodeLabel,
-.chapter-03 .relationships_concepts .nodeLabel,
-.chapter-04 .conceptualization .nodeLabel,
-.chapter-05 .operationalization .nodeLabel {
+.chapter-01 .step01 .nodeLabel,
+.chapter-02 .step02 .nodeLabel,
+.chapter-03 .step03 .nodeLabel,
+.chapter-04 .step04 .nodeLabel,
+.chapter-05 .step05 .nodeLabel,
+.chapter-06 .step06 .nodeLabel,
+.chapter-07 .step07 .nodeLabel,
+.chapter-08 .step08 .nodeLabel,
+.chapter-09 .step09 .nodeLabel,
+.chapter-10 .step10 .nodeLabel,
+.chapter-11 .step11 .nodeLabel,
+.chapter-12 .step12 .nodeLabel,
+.chapter-13 .step13 .nodeLabel,
+.chapter-14 .step14 .nodeLabel,
+.chapter-15 .step15 .nodeLabel,
+.chapter-16 .step16 .nodeLabel {
   color: #3f2b00 !important;
 }
 </style>
@@ -282,35 +314,81 @@ ul.task-list li input[type="checkbox"] {
 <p></p><figure class="figure"><p></p>
 <div>
 <pre class="mermaid mermaid-js">flowchart TD
-    A["An observation or problem"] --&gt; B["A researchable question"]
+    A["An observation or problem"] --&gt; B["1. Research questions and&lt;br/&gt;scientific inquiry"]
 
     subgraph P1["Part I: Build the question"]
         direction LR
-        C["Purpose and theory"] --&gt; D["Relationships and concepts"]
-        D --&gt; E["Define concepts"]
-        E --&gt; F["Operationalize and measure concepts"]
-        F --&gt; G["Reliability, validity, population, and sample"]
+        C["2. Purpose, theory, and&lt;br/&gt;units of analysis"] --&gt; D["3. Relationships&lt;br/&gt;and concepts"]
+        D --&gt; E["4. Conceptualization"]
+        E --&gt; F["5. Operationalization&lt;br/&gt;and measurement"]
+        F --&gt; G["6. Reliability, validity,&lt;br/&gt;and measurement choices"]
+        G --&gt; H["7. Sampling and&lt;br/&gt;research populations"]
     end
 
-    subgraph P2["Part II: Investigate the question"]
+    subgraph P2["Part II: Examine the question"]
         direction LR
-        H["Study the same question using different methods&lt;br/&gt;Surveys, experiments, interviews, observation,&lt;br/&gt;administrative and network data, content analysis, and more"]
-        H --&gt; I["Compare the evidence each method produces"]
+        I["Study the same question&lt;br/&gt;using different methods"]
+
+        I --&gt; J["8. Surveys and&lt;br/&gt;questionnaire design"]
+        I --&gt; K["9. Experiments and&lt;br/&gt;causal claims"]
+        I --&gt; L["10. Quasi-experiments and&lt;br/&gt;evaluation research"]
+        I --&gt; M["11. Interviews and&lt;br/&gt;focus groups"]
+        I --&gt; N["12. Field observation"]
+        I --&gt; O["13. Administrative and&lt;br/&gt;secondary data"]
+        I --&gt; P["14. Content analysis&lt;br/&gt;and coding"]
+        I --&gt; Q["15. Mixed methods"]
+
+        J --&gt; R["16. Compare methods&lt;br/&gt;and synthesize evidence"]
+        K --&gt; R
+        L --&gt; R
+        M --&gt; R
+        N --&gt; R
+        O --&gt; R
+        P --&gt; R
+        Q --&gt; R
     end
 
     B --&gt; P1
     P1 --&gt; P2
-    P2 --&gt; J["Draw conclusions and identify what remains uncertain"]
+    P2 --&gt; T["Draw conclusions and identify&lt;br/&gt;what remains uncertain"]
 
     classDef endpoint fill:#ffffff,stroke:#52677a,stroke-width:1.5px,color:#1b2e40;
     classDef stage fill:#ffffff,stroke:#8292a2,stroke-width:1px,color:#1b2e40;
+    classDef step01 fill:#ffffff,stroke:#8292a2,stroke-width:1px,color:#1b2e40;
+    classDef step02 fill:#ffffff,stroke:#8292a2,stroke-width:1px,color:#1b2e40;
+    classDef step03 fill:#ffffff,stroke:#8292a2,stroke-width:1px,color:#1b2e40;
+    classDef step04 fill:#ffffff,stroke:#8292a2,stroke-width:1px,color:#1b2e40;
+    classDef step05 fill:#ffffff,stroke:#8292a2,stroke-width:1px,color:#1b2e40;
+    classDef step06 fill:#ffffff,stroke:#8292a2,stroke-width:1px,color:#1b2e40;
+    classDef step07 fill:#ffffff,stroke:#8292a2,stroke-width:1px,color:#1b2e40;
+    classDef step08 fill:#ffffff,stroke:#8292a2,stroke-width:1px,color:#1b2e40;
+    classDef step09 fill:#ffffff,stroke:#8292a2,stroke-width:1px,color:#1b2e40;
+    classDef step10 fill:#ffffff,stroke:#8292a2,stroke-width:1px,color:#1b2e40;
+    classDef step11 fill:#ffffff,stroke:#8292a2,stroke-width:1px,color:#1b2e40;
+    classDef step12 fill:#ffffff,stroke:#8292a2,stroke-width:1px,color:#1b2e40;
+    classDef step13 fill:#ffffff,stroke:#8292a2,stroke-width:1px,color:#1b2e40;
+    classDef step14 fill:#ffffff,stroke:#8292a2,stroke-width:1px,color:#1b2e40;
+    classDef step15 fill:#ffffff,stroke:#8292a2,stroke-width:1px,color:#1b2e40;
+    classDef step16 fill:#ffffff,stroke:#8292a2,stroke-width:1px,color:#1b2e40;
 
-    class A,B,J endpoint;
-    class C,D,E,F,G,H,I stage;
-    class C purpose_theory;
-    class D relationships_concepts;
-    class E conceptualization;
-    class F operationalization;
+    class A,T endpoint;
+    class B step01;
+    class C step02;
+    class D step03;
+    class E step04;
+    class F step05;
+    class G step06;
+    class H step07;
+    class J step08;
+    class K step09;
+    class L step10;
+    class M step11;
+    class N step12;
+    class O step13;
+    class P step14;
+    class Q step15;
+    class R step16;
+    class I stage;
 
     style P1 fill:#f4f7fa,stroke:#52677a,stroke-width:1.5px,color:#1b2e40;
     style P2 fill:#f4f7fa,stroke:#52677a,stroke-width:1.5px,color:#1b2e40;
@@ -325,9 +403,8 @@ ul.task-list li input[type="checkbox"] {
 </section>
 <section id="from-a-concept-to-a-measure" class="level2" data-number="5.4">
 <h2 data-number="5.4" class="anchored" data-anchor-id="from-a-concept-to-a-measure"><span class="header-section-number">5.4</span> From a Concept to a Measure</h2>
-<p>A <strong>concept</strong> is an idea researchers want to understand. A <strong>measure</strong> is the specific information used to represent that idea.</p>
-<p>For example, if the concept is popularity, a researcher might use the number of peer friendship nominations a person receives. That count is a measure of popularity. It does not capture every possible meaning of popularity, but it provides evidence that researchers can examine.</p>
-<p>Researchers sometimes use the word <strong>indicator</strong> for information that represents a concept. In this book, we will use <em>measure</em> for this idea and will not draw a distinction between <em>indicator</em> and <em>measure</em>.</p>
+<p>As we have seen, a concept is an idea researchers want to understand and that idea is made precise through the process of conceptualization. A <strong>measure</strong> is the specific information used to represent that idea and is developed through operationalization.</p>
+<p>For example, if the concept is popularity, and it has been conceptualized as having many friends, then a researcher might use the number of peer friendship nominations a person receives to operationalize the concept. That count is a <em>measure</em> of popularity. It does not capture every possible meaning of popularity, but it provides evidence that researchers can examine.</p>
 <p>A simple way to map the decisions is:</p>
 <table class="caption-top table">
 <colgroup>
@@ -408,12 +485,12 @@ ul.task-list li input[type="checkbox"] {
 <p>The study measured other concepts in other ways. Sexual minority status was based on women’s responses about whom they were sexually attracted to. Mental health was measured using seven items from a depression scale, while perceived health change came from a separate question asking women to compare their health with the period before their current prison stay <span class="citation" data-cites="kreager2024sexuality">[@kreager2024sexuality]</span>.</p>
 <p>The body-camera study used a different strategy. Officers answered three survey questions about whether cameras should be expanded, adopted throughout the department, and whether their advantages outweighed their disadvantages. Each response used a four-point agreement scale. The researchers averaged the three responses to create a measure of camera legitimacy <span class="citation" data-cites="youngready2015diffusion">[@youngready2015diffusion]</span>.</p>
 <p>The researchers also used field contact forms to record whether a camera was activated during an encounter. Those forms helped identify incidents shared by multiple officers and construct a network linking officers who worked together on the same incidents <span class="citation" data-cites="youngready2015diffusion">[@youngready2015diffusion]</span>.</p>
-<p>These examples show how a single study can use surveys, peer nominations, and incident reports to measure different concepts. They also show why measures must be understood in context: a count of friendship nominations tells us something different from a survey scale or an incident record.</p>
+<p>These examples show how a single study can use surveys, peer nominations, and incident reports to measure different concepts.</p>
 </section>
 <section id="one-concept-can-have-more-than-one-measure" class="level2" data-number="5.6">
 <h2 data-number="5.6" class="anchored" data-anchor-id="one-concept-can-have-more-than-one-measure"><span class="header-section-number">5.6</span> One Concept Can Have More Than One Measure</h2>
 <p>Researchers may use more than one measure for a concept, especially when the concept has multiple dimensions. They may also compare measures to see whether they tell a similar story.</p>
-<p>In the women’s-prison study, friendship and power or influence were measured separately. Both involve relationships among women, but they answer different questions. Friendship nominations indicated whom respondents got along with; power or influence nominations indicated whom respondents saw as powerful and influential. Treating these as interchangeable would erase an important distinction.</p>
+<p>In the women’s-prison study, <strong>friendship</strong> and <strong>power or influence</strong> were measured separately. Both involve relationships among women, but they answer different questions. Friendship nominations indicated whom respondents got along with, while power or influence nominations indicated whom respondents saw as powerful and influential. Treating these as interchangeable would erase an important distinction.</p>
 <p>The body-camera study also separated officers’ views from their behavior. The legitimacy scale measured officers’ attitudes toward camera use. Camera activation records showed whether the device was turned on during an incident. These measures may be related, but they are not the same: supporting a technology does not guarantee that someone uses it in every situation.</p>
 <p>Researchers need to decide whether their question calls for one measure, several measures, or measures of different dimensions. The goal is to make the relationship between the concept and the evidence clear.</p>
 <div class="callout callout-style-simple callout-tip callout-titled" title="Ask what the measure can tell you">
@@ -529,7 +606,7 @@ ul.task-list li input[type="checkbox"] {
 <ol type="1">
 <li>Restate what the concept means in your study.</li>
 <li>Identify one or more ways you could measure it.</li>
-<li>Name the source of that information, such as a survey response, interview, observation, record, or network nomination.</li>
+<li>Name the source of that information, such as a survey response, interview, observation, or record.</li>
 <li>Explain how you would turn the information into a measure.</li>
 <li>Identify one aspect of the concept your measure might not capture.</li>
 </ol>
@@ -537,13 +614,13 @@ ul.task-list li input[type="checkbox"] {
 </section>
 <section id="looking-ahead" class="level2" data-number="5.12">
 <h2 data-number="5.12" class="anchored" data-anchor-id="looking-ahead"><span class="header-section-number">5.12</span> Looking Ahead</h2>
-<p>Operationalization connects concepts to observable evidence. But a measure can be consistent without representing the concept well, or it can be relevant in theory but difficult to apply consistently. Chapter 6 focuses on <strong>reliability, validity, and measurement choices</strong>.</p>
+<p>Operationalization connects concepts to observable evidence. But a measure can be consistent without representing the concept well, or it can be relevant in theory but difficult to apply consistently. Chapter 6 focuses on reliability, validity, and measurement choices.</p>
 </section>
 <section id="chapter-summary" class="level2" data-number="5.13">
 <h2 data-number="5.13" class="anchored" data-anchor-id="chapter-summary"><span class="header-section-number">5.13</span> Chapter Summary</h2>
 <ul>
 <li><strong>Operationalization</strong> is the process of deciding how to represent a concept with observable information.</li>
-<li>A <strong>measure</strong> is the specific information used to represent a concept. Some researchers use <em>indicator</em> to refer to this idea; this book does not distinguish the terms.</li>
+<li>A <strong>measure</strong> is the specific information used to represent a concept.</li>
 <li>Different measures can represent different dimensions or meanings of the same broad concept.</li>
 <li>Researchers may draw on surveys, peer nominations, incident reports, administrative records, and other sources.</li>
 <li>Clear descriptions of measures help readers understand what the evidence can and cannot show.</li>
@@ -972,8 +1049,8 @@ ul.task-list li input[type="checkbox"] {
       </a>          
   </div>
   <div class="nav-page nav-page-next">
-      <a href="./references.html" class="pagination-link" aria-label="References">
-        <span class="nav-page-text">References</span> <i class="bi bi-arrow-right-short"></i>
+      <a href="./chapter-06-reliability-validity.html" class="pagination-link" aria-label="Reliability, Validity, and Measurement Choices">
+        <span class="nav-page-text"><span class="chapter-number">6</span>&nbsp; <span class="chapter-title">Reliability, Validity, and Measurement Choices</span></span> <i class="bi bi-arrow-right-short"></i>
       </a>
   </div>
 </nav>

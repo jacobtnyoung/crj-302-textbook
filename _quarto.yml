@@ -18,6 +18,9 @@ book:
     - chapter-04-conceptualization.qmd
     - chapter-05-operationalization.qmd
     - chapter-06-reliability-validity.qmd
+    - chapter-07-sampling.qmd
+    - chapter-08-surveys.qmd
+    - chapter-09-experiments.qmd
     - references.qmd
 
 format:

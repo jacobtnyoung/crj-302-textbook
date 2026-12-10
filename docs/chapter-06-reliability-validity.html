@@ -1,0 +1,1086 @@
+<!DOCTYPE html>
+<html xmlns="http://www.w3.org/1999/xhtml" lang="en" xml:lang="en"><head>
+
+<meta charset="utf-8">
+<meta name="generator" content="quarto-1.10.18">
+
+<meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=yes">
+
+<meta name="author" content="Jacob T.N. Young">
+
+<title>6&nbsp; Reliability, Validity, and Measurement Choices – Research Methods Course Notes</title>
+<style>
+/* Default styles provided by pandoc.
+** See https://pandoc.org/MANUAL.html#variables-for-html for config info.
+*/
+span.smallcaps{font-variant: small-caps;}
+div.columns{display: flex; gap: 1.5em;}
+div.column{flex: auto;}
+@media screen {
+div.columns{gap: min(4vw, 1.5em);}
+div.column{overflow-x: auto;}
+}
+div.hanging-indent{margin-left: 1.5em; text-indent: -1.5em;}
+ul.task-list{list-style: none;}
+ul.task-list li input[type="checkbox"] {
+  width: 0.8em;
+  margin: 0 0.8em 0.2em -1em; /* quarto-specific, see https://github.com/quarto-dev/quarto-cli/issues/4556 */ 
+  vertical-align: middle;
+}
+</style>
+
+
+<script src="site_libs/quarto-nav/quarto-nav.js"></script>
+<script src="site_libs/quarto-nav/headroom.min.js"></script>
+<script src="site_libs/clipboard/clipboard.min.js"></script>
+<script src="site_libs/quarto-search/autocomplete.umd.js"></script>
+<script src="site_libs/quarto-search/fuse.min.js"></script>
+<script src="site_libs/quarto-search/quarto-search.js"></script>
+<meta name="quarto:offset" content="./">
+<link href="./chapter-07-sampling.html" rel="next">
+<link href="./chapter-05-operationalization.html" rel="prev">
+<script src="site_libs/quarto-html/quarto.js" type="module"></script>
+<script src="site_libs/quarto-html/tabsets/tabsets.js" type="module"></script>
+<script src="site_libs/quarto-html/popper.min.js"></script>
+<script src="site_libs/quarto-html/tippy.umd.min.js"></script>
+<script src="site_libs/quarto-html/anchor.min.js"></script>
+<link href="site_libs/quarto-html/tippy.css" rel="stylesheet">
+<link href="site_libs/quarto-html/quarto-syntax-highlighting-64a204ab8560d761af7679ceaba22944.css" rel="stylesheet" id="quarto-text-highlighting-styles">
+<script src="site_libs/bootstrap/bootstrap.min.js"></script>
+<link href="site_libs/bootstrap/bootstrap-icons.css" rel="stylesheet">
+<link href="site_libs/bootstrap/bootstrap-2202478e21b5d5705478b75c28beab00.min.css" rel="stylesheet" append-hash="true" id="quarto-bootstrap" data-mode="light">
+<script id="quarto-search-options" type="application/json">{
+  "location": "sidebar",
+  "copy-button": false,
+  "collapse-after": 3,
+  "panel-placement": "start",
+  "type": "textbox",
+  "limit": 50,
+  "keyboard-shortcut": [
+    "f",
+    "/",
+    "s"
+  ],
+  "show-item-context": false,
+  "language": {
+    "search-no-results-text": "No results",
+    "search-matching-documents-text": "matching documents",
+    "search-copy-link-title": "Copy link to search",
+    "search-hide-matches-text": "Hide additional matches",
+    "search-more-match-text": "more match in this document",
+    "search-more-matches-text": "more matches in this document",
+    "search-clear-button-title": "Clear",
+    "search-text-placeholder": "",
+    "search-detached-cancel-button-title": "Cancel",
+    "search-submit-button-title": "Submit",
+    "search-label": "Search"
+  }
+}</script>
+<script src="site_libs/quarto-diagram/mermaid.min.js"></script>
+<script src="site_libs/quarto-diagram/mermaid-init.js"></script>
+<link href="site_libs/quarto-diagram/mermaid.css" rel="stylesheet">
+
+
+</head>
+
+<body class="nav-sidebar floating quarto-light">
+
+<div id="quarto-search-results"></div>
+  <header id="quarto-header" class="headroom fixed-top">
+  <nav class="quarto-secondary-nav">
+    <div class="container-fluid d-flex">
+      <button type="button" class="quarto-btn-toggle btn" data-bs-toggle="collapse" role="button" data-bs-target=".quarto-sidebar-collapse-item" aria-controls="quarto-sidebar" aria-expanded="false" aria-label="Toggle sidebar navigation" onclick="if (window.quartoToggleHeadroom) { window.quartoToggleHeadroom(); }">
+        <i class="bi bi-layout-text-sidebar-reverse"></i>
+      </button>
+        <nav class="quarto-page-breadcrumbs" aria-label="breadcrumb"><ol class="breadcrumb"><li class="breadcrumb-item"><a href="./chapter-06-reliability-validity.html"><span class="chapter-number">6</span>&nbsp; <span class="chapter-title">Reliability, Validity, and Measurement Choices</span></a></li></ol></nav>
+        <a class="flex-grow-1" role="navigation" data-bs-toggle="collapse" data-bs-target=".quarto-sidebar-collapse-item" aria-controls="quarto-sidebar" aria-expanded="false" aria-label="Toggle sidebar navigation" onclick="if (window.quartoToggleHeadroom) { window.quartoToggleHeadroom(); }">      
+        </a>
+      <button type="button" class="btn quarto-search-button" aria-label="Search" onclick="window.quartoOpenSearch();">
+        <i class="bi bi-search"></i>
+      </button>
+    </div>
+  </nav>
+</header>
+<!-- content -->
+<div id="quarto-content" class="quarto-container page-columns page-rows-contents page-layout-article">
+<!-- sidebar -->
+  <nav id="quarto-sidebar" class="sidebar collapse collapse-horizontal quarto-sidebar-collapse-item sidebar-navigation floating overflow-auto">
+    <div class="pt-lg-2 mt-2 text-left sidebar-header">
+    <div class="sidebar-title mb-0 py-0">
+      <a href="./">Research Methods Course Notes</a> 
+        <div class="sidebar-tools-main">
+  <a href="" class="quarto-reader-toggle quarto-navigation-tool px-1" onclick="window.quartoToggleReader(); return false;" title="Toggle reader mode">
+  <div class="quarto-reader-toggle-btn">
+  <i class="bi"></i>
+  </div>
+</a>
+</div>
+    </div>
+      </div>
+        <div class="mt-2 flex-shrink-0 align-items-center">
+        <div class="sidebar-search">
+        <div id="quarto-search" class="" title="Search"></div>
+        </div>
+        </div>
+    <div class="sidebar-menu-container"> 
+    <ul class="list-unstyled mt-1">
+        <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./index.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">Preface</span></a>
+  </div>
+</li>
+        <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./chapter-01-inquiry.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">1</span>&nbsp; <span class="chapter-title">Research Questions and Scientific Inquiry</span></span></a>
+  </div>
+</li>
+        <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./chapter-02-purpose-theory-units.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">2</span>&nbsp; <span class="chapter-title">Research Purposes, Theory, and Units of Analysis</span></span></a>
+  </div>
+</li>
+        <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./chapter-03-relationships.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">3</span>&nbsp; <span class="chapter-title">Relationships and Concepts</span></span></a>
+  </div>
+</li>
+        <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./chapter-04-conceptualization.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">4</span>&nbsp; <span class="chapter-title">Conceptualization</span></span></a>
+  </div>
+</li>
+        <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./chapter-05-operationalization.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">5</span>&nbsp; <span class="chapter-title">Operationalization and Measurement</span></span></a>
+  </div>
+</li>
+        <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./chapter-06-reliability-validity.html" class="sidebar-item-text sidebar-link active">
+ <span class="menu-text"><span class="chapter-number">6</span>&nbsp; <span class="chapter-title">Reliability, Validity, and Measurement Choices</span></span></a>
+  </div>
+</li>
+        <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./chapter-07-sampling.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">7</span>&nbsp; <span class="chapter-title">Sampling and Research Populations</span></span></a>
+  </div>
+</li>
+        <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./references.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">References</span></a>
+  </div>
+</li>
+    </ul>
+    </div>
+</nav>
+<div id="quarto-sidebar-glass" class="quarto-sidebar-collapse-item" data-bs-toggle="collapse" data-bs-target=".quarto-sidebar-collapse-item"></div>
+<!-- margin-sidebar -->
+    <div id="quarto-margin-sidebar" class="sidebar margin-sidebar">
+        <nav id="TOC" role="doc-toc" class="toc-active">
+    <h2 id="toc-title">Table of contents</h2>
+   
+  <ul>
+  <li><a href="#the-question" id="toc-the-question" class="nav-link active" data-scroll-target="#the-question"><span class="header-section-number">6.1</span> The Question</a></li>
+  <li><a href="#what-you-will-learn" id="toc-what-you-will-learn" class="nav-link" data-scroll-target="#what-you-will-learn"><span class="header-section-number">6.2</span> What You Will Learn</a></li>
+  <li><a href="#the-roadmap-where-we-are" id="toc-the-roadmap-where-we-are" class="nav-link" data-scroll-target="#the-roadmap-where-we-are"><span class="header-section-number">6.3</span> The Roadmap: Where We Are</a></li>
+  <li><a href="#reliability-does-the-measure-work-consistently" id="toc-reliability-does-the-measure-work-consistently" class="nav-link" data-scroll-target="#reliability-does-the-measure-work-consistently"><span class="header-section-number">6.4</span> Reliability: Does the Measure Work Consistently?</a>
+  <ul class="collapse">
+  <li><a href="#an-example-camera-legitimacy" id="toc-an-example-camera-legitimacy" class="nav-link" data-scroll-target="#an-example-camera-legitimacy"><span class="header-section-number">6.4.1</span> An Example: Camera Legitimacy</a></li>
+  </ul></li>
+  <li><a href="#validity-does-the-measure-fit-the-concept" id="toc-validity-does-the-measure-fit-the-concept" class="nav-link" data-scroll-target="#validity-does-the-measure-fit-the-concept"><span class="header-section-number">6.5</span> Validity: Does the Measure Fit the Concept?</a>
+  <ul class="collapse">
+  <li><a href="#an-example-friendship-and-social-status" id="toc-an-example-friendship-and-social-status" class="nav-link" data-scroll-target="#an-example-friendship-and-social-status"><span class="header-section-number">6.5.1</span> An Example: Friendship and Social Status</a></li>
+  </ul></li>
+  <li><a href="#measurement-error-when-the-recorded-information-misses" id="toc-measurement-error-when-the-recorded-information-misses" class="nav-link" data-scroll-target="#measurement-error-when-the-recorded-information-misses"><span class="header-section-number">6.6</span> Measurement Error: When the Recorded Information Misses</a></li>
+  <li><a href="#reliability-and-validity-work-together" id="toc-reliability-and-validity-work-together" class="nav-link" data-scroll-target="#reliability-and-validity-work-together"><span class="header-section-number">6.7</span> Reliability and Validity Work Together</a></li>
+  <li><a href="#choosing-a-measure-involves-tradeoffs" id="toc-choosing-a-measure-involves-tradeoffs" class="nav-link" data-scroll-target="#choosing-a-measure-involves-tradeoffs"><span class="header-section-number">6.8</span> Choosing a Measure Involves Tradeoffs</a></li>
+  <li><a href="#check-your-understanding" id="toc-check-your-understanding" class="nav-link" data-scroll-target="#check-your-understanding"><span class="header-section-number">6.9</span> Check Your Understanding</a></li>
+  <li><a href="#test-your-knowledge-evaluate-a-measure" id="toc-test-your-knowledge-evaluate-a-measure" class="nav-link" data-scroll-target="#test-your-knowledge-evaluate-a-measure"><span class="header-section-number">6.10</span> Test Your Knowledge: Evaluate a Measure</a>
+  <ul class="collapse">
+  <li><a href="#the-scenario" id="toc-the-scenario" class="nav-link" data-scroll-target="#the-scenario"><span class="header-section-number">6.10.1</span> The Scenario</a></li>
+  <li><a href="#your-task" id="toc-your-task" class="nav-link" data-scroll-target="#your-task"><span class="header-section-number">6.10.2</span> Your Task</a></li>
+  </ul></li>
+  <li><a href="#data-investigation-evaluate-a-published-measure" id="toc-data-investigation-evaluate-a-published-measure" class="nav-link" data-scroll-target="#data-investigation-evaluate-a-published-measure"><span class="header-section-number">6.11</span> Data Investigation: Evaluate a Published Measure</a></li>
+  <li><a href="#project-connection-assess-your-measure" id="toc-project-connection-assess-your-measure" class="nav-link" data-scroll-target="#project-connection-assess-your-measure"><span class="header-section-number">6.12</span> Project Connection: Assess Your Measure</a></li>
+  <li><a href="#looking-ahead" id="toc-looking-ahead" class="nav-link" data-scroll-target="#looking-ahead"><span class="header-section-number">6.13</span> Looking Ahead</a></li>
+  <li><a href="#chapter-summary" id="toc-chapter-summary" class="nav-link" data-scroll-target="#chapter-summary"><span class="header-section-number">6.14</span> Chapter Summary</a></li>
+  <li><a href="#key-terms" id="toc-key-terms" class="nav-link" data-scroll-target="#key-terms"><span class="header-section-number">6.15</span> Key Terms</a></li>
+  </ul>
+</nav>
+    </div>
+<!-- main -->
+<main class="content" id="quarto-document-content">
+
+<header id="title-block-header" class="quarto-title-block default">
+<div class="quarto-title">
+<h1 class="title"><span class="chapter-number">6</span>&nbsp; <span class="chapter-title">Reliability, Validity, and Measurement Choices</span></h1>
+</div>
+
+
+
+<div class="quarto-title-meta">
+
+    
+  
+    
+  </div>
+  
+
+
+</header>
+
+
+<section id="the-question" class="level2" data-number="6.1">
+<h2 data-number="6.1" class="anchored" data-anchor-id="the-question"><span class="header-section-number">6.1</span> The Question</h2>
+<div class="callout callout-style-simple callout-note callout-titled" title="Central question">
+<div class="callout-header d-flex align-content-center">
+<div class="callout-icon-container">
+<i class="callout-icon"></i>
+</div>
+<div class="callout-title-container flex-fill">
+<span class="screen-reader-only">Note</span>Central question
+</div>
+</div>
+<div class="callout-body-container callout-body">
+<p><strong>How do we know whether a measure works well?</strong></p>
+</div>
+</div>
+<p>A measure can be clear and easy to use, but does it produce consistent information? And does it capture the idea researchers want to understand?</p>
+<p>These questions matter because research conclusions depend on the evidence gathered. If a measure changes unpredictably, it can be hard to tell whether a pattern is real or reflects measurement error. If a measure is consistent but represents the wrong idea, it can still lead researchers to the wrong conclusion.</p>
+<p>In the previous chapters, we saw how researchers operationalized concepts such as popularity, friendship, health, and camera legitimacy. Now we ask how to evaluate those measures. How do we know whether a measure is a good measure? What criteria do we use to determine whether a measure is “good”?</p>
+<p>We will use the body-camera network study by Justin Ready and me <span class="citation" data-cites="youngready2015diffusion">[@youngready2015diffusion]</span> and the study of sexuality, social organization, and health in a women’s prison <span class="citation" data-cites="kreager2024sexuality">[@kreager2024sexuality]</span> to explore <strong>reliability</strong>, <strong>validity</strong>, and the choices researchers make when measuring concepts.</p>
+</section>
+<section id="what-you-will-learn" class="level2" data-number="6.2">
+<h2 data-number="6.2" class="anchored" data-anchor-id="what-you-will-learn"><span class="header-section-number">6.2</span> What You Will Learn</h2>
+<p>After completing this chapter, you should be able to:</p>
+<ol type="1">
+<li>Explain the difference between reliability and validity.</li>
+<li>Identify common sources of measurement error.</li>
+<li>Describe evidence researchers can use to evaluate a measure.</li>
+<li>Explain why a reliable measure may still fail to capture its intended concept.</li>
+<li>Evaluate the fit between a concept and its measure.</li>
+</ol>
+</section>
+<section id="the-roadmap-where-we-are" class="level2" data-number="6.3">
+<h2 data-number="6.3" class="anchored" data-anchor-id="the-roadmap-where-we-are"><span class="header-section-number">6.3</span> The Roadmap: Where We Are</h2>
+<p>The roadmap shows where this chapter fits in the book. In Chapter 4, we clarified what concepts mean. In Chapter 5, we considered how researchers represent those concepts with measures. This chapter asks how well those measures work.</p>
+<div class="chapter-06">
+<style>
+/* Highlight the current chapter */
+.chapter-01 .step01 rect, .chapter-01 .step01 polygon,
+.chapter-02 .step02 rect, .chapter-02 .step02 polygon,
+.chapter-03 .step03 rect, .chapter-03 .step03 polygon,
+.chapter-04 .step04 rect, .chapter-04 .step04 polygon,
+.chapter-05 .step05 rect, .chapter-05 .step05 polygon,
+.chapter-06 .step06 rect, .chapter-06 .step06 polygon,
+.chapter-07 .step07 rect, .chapter-07 .step07 polygon,
+.chapter-08 .step08 rect, .chapter-08 .step08 polygon,
+.chapter-09 .step09 rect, .chapter-09 .step09 polygon,
+.chapter-10 .step10 rect, .chapter-10 .step10 polygon,
+.chapter-11 .step11 rect, .chapter-11 .step11 polygon,
+.chapter-12 .step12 rect, .chapter-12 .step12 polygon,
+.chapter-13 .step13 rect, .chapter-13 .step13 polygon,
+.chapter-14 .step14 rect, .chapter-14 .step14 polygon,
+.chapter-15 .step15 rect, .chapter-15 .step15 polygon,
+.chapter-16 .step16 rect, .chapter-16 .step16 polygon {
+  fill: #f8dfa0 !important;
+  stroke: #8a5a00 !important;
+  stroke-width: 2px !important;
+}
+
+.chapter-01 .step01 .nodeLabel,
+.chapter-02 .step02 .nodeLabel,
+.chapter-03 .step03 .nodeLabel,
+.chapter-04 .step04 .nodeLabel,
+.chapter-05 .step05 .nodeLabel,
+.chapter-06 .step06 .nodeLabel,
+.chapter-07 .step07 .nodeLabel,
+.chapter-08 .step08 .nodeLabel,
+.chapter-09 .step09 .nodeLabel,
+.chapter-10 .step10 .nodeLabel,
+.chapter-11 .step11 .nodeLabel,
+.chapter-12 .step12 .nodeLabel,
+.chapter-13 .step13 .nodeLabel,
+.chapter-14 .step14 .nodeLabel,
+.chapter-15 .step15 .nodeLabel,
+.chapter-16 .step16 .nodeLabel {
+  color: #3f2b00 !important;
+}
+</style>
+<div class="cell" data-layout-align="default">
+<div class="cell-output-display">
+<div>
+<p></p><figure class="figure"><p></p>
+<div>
+<pre class="mermaid mermaid-js">flowchart TD
+    A["An observation or problem"] --&gt; B["1. Research questions and&lt;br/&gt;scientific inquiry"]
+
+    subgraph P1["Part I: Build the question"]
+        direction LR
+        C["2. Purpose, theory, and&lt;br/&gt;units of analysis"] --&gt; D["3. Relationships&lt;br/&gt;and concepts"]
+        D --&gt; E["4. Conceptualization"]
+        E --&gt; F["5. Operationalization&lt;br/&gt;and measurement"]
+        F --&gt; G["6. Reliability, validity,&lt;br/&gt;and measurement choices"]
+        G --&gt; H["7. Sampling and&lt;br/&gt;research populations"]
+    end
+
+    subgraph P2["Part II: Examine the question"]
+        direction LR
+        I["Study the same question&lt;br/&gt;using different methods"]
+
+        I --&gt; J["8. Surveys and&lt;br/&gt;questionnaire design"]
+        I --&gt; K["9. Experiments and&lt;br/&gt;causal claims"]
+        I --&gt; L["10. Quasi-experiments and&lt;br/&gt;evaluation research"]
+        I --&gt; M["11. Interviews and&lt;br/&gt;focus groups"]
+        I --&gt; N["12. Field observation"]
+        I --&gt; O["13. Administrative and&lt;br/&gt;secondary data"]
+        I --&gt; P["14. Content analysis&lt;br/&gt;and coding"]
+        I --&gt; Q["15. Mixed methods"]
+
+        J --&gt; R["16. Compare methods&lt;br/&gt;and synthesize evidence"]
+        K --&gt; R
+        L --&gt; R
+        M --&gt; R
+        N --&gt; R
+        O --&gt; R
+        P --&gt; R
+        Q --&gt; R
+    end
+
+    B --&gt; P1
+    P1 --&gt; P2
+    P2 --&gt; T["Draw conclusions and identify&lt;br/&gt;what remains uncertain"]
+
+    classDef endpoint fill:#ffffff,stroke:#52677a,stroke-width:1.5px,color:#1b2e40;
+    classDef stage fill:#ffffff,stroke:#8292a2,stroke-width:1px,color:#1b2e40;
+    classDef step01 fill:#ffffff,stroke:#8292a2,stroke-width:1px,color:#1b2e40;
+    classDef step02 fill:#ffffff,stroke:#8292a2,stroke-width:1px,color:#1b2e40;
+    classDef step03 fill:#ffffff,stroke:#8292a2,stroke-width:1px,color:#1b2e40;
+    classDef step04 fill:#ffffff,stroke:#8292a2,stroke-width:1px,color:#1b2e40;
+    classDef step05 fill:#ffffff,stroke:#8292a2,stroke-width:1px,color:#1b2e40;
+    classDef step06 fill:#ffffff,stroke:#8292a2,stroke-width:1px,color:#1b2e40;
+    classDef step07 fill:#ffffff,stroke:#8292a2,stroke-width:1px,color:#1b2e40;
+    classDef step08 fill:#ffffff,stroke:#8292a2,stroke-width:1px,color:#1b2e40;
+    classDef step09 fill:#ffffff,stroke:#8292a2,stroke-width:1px,color:#1b2e40;
+    classDef step10 fill:#ffffff,stroke:#8292a2,stroke-width:1px,color:#1b2e40;
+    classDef step11 fill:#ffffff,stroke:#8292a2,stroke-width:1px,color:#1b2e40;
+    classDef step12 fill:#ffffff,stroke:#8292a2,stroke-width:1px,color:#1b2e40;
+    classDef step13 fill:#ffffff,stroke:#8292a2,stroke-width:1px,color:#1b2e40;
+    classDef step14 fill:#ffffff,stroke:#8292a2,stroke-width:1px,color:#1b2e40;
+    classDef step15 fill:#ffffff,stroke:#8292a2,stroke-width:1px,color:#1b2e40;
+    classDef step16 fill:#ffffff,stroke:#8292a2,stroke-width:1px,color:#1b2e40;
+
+    class A,T endpoint;
+    class B step01;
+    class C step02;
+    class D step03;
+    class E step04;
+    class F step05;
+    class G step06;
+    class H step07;
+    class J step08;
+    class K step09;
+    class L step10;
+    class M step11;
+    class N step12;
+    class O step13;
+    class P step14;
+    class Q step15;
+    class R step16;
+    class I stage;
+
+    style P1 fill:#f4f7fa,stroke:#52677a,stroke-width:1.5px,color:#1b2e40;
+    style P2 fill:#f4f7fa,stroke:#52677a,stroke-width:1.5px,color:#1b2e40;
+</pre>
+</div>
+<p></p></figure><p></p>
+</div>
+</div>
+</div>
+</div>
+<p>Reliability and validity help researchers evaluate the evidence they have chosen to collect. These ideas also matter when deciding whether a measure developed in one setting will work in another.</p>
+</section>
+<section id="reliability-does-the-measure-work-consistently" class="level2" data-number="6.4">
+<h2 data-number="6.4" class="anchored" data-anchor-id="reliability-does-the-measure-work-consistently"><span class="header-section-number">6.4</span> Reliability: Does the Measure Work Consistently?</h2>
+<p><strong>Reliability</strong> refers to the consistency of a measure. If the same concept is measured under similar conditions, a reliable measure should produce reasonably consistent information.</p>
+<p>Imagine a bathroom scale that shows a different weight every time a person steps on it, even when nothing has changed. The scale is <em>un</em>reliable. In research, inconsistency can come from unclear questions, different interpretations, inconsistent coding, or changes in how a measure is administered.</p>
+<p>Researchers can examine reliability in several ways:</p>
+<ul>
+<li>Across items: Do questions intended to measure the same idea tend to produce similar responses?</li>
+<li>Across time: Does the measure produce similar results when the same people are measured again under similar conditions?</li>
+<li>Across observers: Do different researchers or observers record the same event in similar ways?</li>
+</ul>
+<p>The relevant form of reliability depends on the measure. If a study combines several survey questions into one scale, researchers may examine consistency across those questions. If researchers code observations or written material, they may examine whether different coders make similar decisions.</p>
+<section id="an-example-camera-legitimacy" class="level3" data-number="6.4.1">
+<h3 data-number="6.4.1" class="anchored" data-anchor-id="an-example-camera-legitimacy"><span class="header-section-number">6.4.1</span> An Example: Camera Legitimacy</h3>
+<p>In the body-camera network study, officers answered three questions about support for camera use. The questions asked whether cameras should be expanded to other departments, adopted throughout the department, and whether their advantages outweighed their disadvantages. The responses were combined into a measure of camera legitimacy <span class="citation" data-cites="youngready2015diffusion">[@youngready2015diffusion]</span>.</p>
+<p>How does reliability come into play here? Let’s examine an analogy. Imagine stepping on a bathroom scale three times in a row, without your weight changing. If it reads 150, then 163, then 148 pounds, the scale is not giving consistent readings. If the readings are close to one another, that is evidence of reliability.</p>
+<p>When we create measures and examine reliability, we try to approximate this situation of “stepping on the same scale” multiple times. A survey cannot usually repeat the exact same question three times and learn much. If I asked you “whether cameras should be expanded to other departments” three times in a row, you would probably give me the same answer (I hope). Instead, surveys often ask several related questions about the same concept. For camera legitimacy, the three questions approached officers’ support for cameras in slightly different ways. If officers who supported one statement tended to support the others too, the answers “hang together.” That pattern gives researchers evidence that the items are consistently measuring a shared attitude—much like repeated, similar readings from the scale.</p>
+<p>If officers who agreed with one statement also tended to agree with the other two, their answers fit together as a group. This is called <strong>internal consistency</strong> and researchers often summarize it using <strong>Cronbach’s alpha</strong>, a statistic that shows how closely the responses to related questions tend to move together and varies from 0 to 1, where a value of 1 means that each item’s responses line up perfectly with the others.</p>
+<p>The study reported Cronbach’s alpha values of .867 at the first survey and .885 at the second. These values suggest that the three responses tended to fit together fairly closely at each survey. Not all the time, but most of the time officers who agreed that cameras should be expanded to other departments also agreed that they should be adopted and that their advantages outweighted their disadvantages.</p>
+<p>Cronbach’s alpha answers a limited question: Do responses to these items tend to <em>move</em> together? And that is one way of telling us whether a measure is reliable.</p>
+<div class="callout callout-style-simple callout-tip callout-titled" title="Reliability is about consistency">
+<div class="callout-header d-flex align-content-center">
+<div class="callout-icon-container">
+<i class="callout-icon"></i>
+</div>
+<div class="callout-title-container flex-fill">
+<span class="screen-reader-only">Tip</span>Reliability is about consistency
+</div>
+</div>
+<div class="callout-body-container callout-body">
+<p>A measure can be reliable without being valid. A scale may produce consistent results while consistently measuring an idea other than the one researchers intended.</p>
+</div>
+</div>
+</section>
+</section>
+<section id="validity-does-the-measure-fit-the-concept" class="level2" data-number="6.5">
+<h2 data-number="6.5" class="anchored" data-anchor-id="validity-does-the-measure-fit-the-concept"><span class="header-section-number">6.5</span> Validity: Does the Measure Fit the Concept?</h2>
+<p><strong>Validity</strong> concerns whether the evidence supports the interpretation researchers want to make from a measure. Researchers ask whether the measure represents the concept as they have defined it and whether the resulting conclusions are appropriate.</p>
+<p>Validity is not established by one statistic alone. Researchers build a case using several kinds of evidence, including:</p>
+<ul>
+<li>whether the measure covers the important parts of the concept;</li>
+<li>whether it behaves as expected in relation to other concepts;</li>
+<li>whether it differs from concepts it should not represent; and</li>
+<li>whether it is appropriate for the population and setting.</li>
+</ul>
+<p>For example, suppose a researcher wants to measure <em>social connection</em> but asks only how many people someone knows. That question may capture the size of a person’s social circle. It may not capture whether those relationships are close, supportive, or meaningful. The measure might be consistent while representing only one part of social connection.</p>
+<section id="an-example-friendship-and-social-status" class="level3" data-number="6.5.1">
+<h3 data-number="6.5.1" class="anchored" data-anchor-id="an-example-friendship-and-social-status"><span class="header-section-number">6.5.1</span> An Example: Friendship and Social Status</h3>
+<p>In the women’s-prison study, participants nominated people they “get along with most” and separately nominated residents they viewed as “most powerful and influential.” These measures were related to social relationships, but they represented different concepts: peer acceptance and social status <span class="citation" data-cites="kreager2024sexuality">[@kreager2024sexuality]</span>.</p>
+<p>Keeping them separate helps the researchers make clearer claims. A person could be liked by many peers without being viewed as powerful. Another person could be influential without having many close or positive relationships. Combining the two measures into one general score would obscure that difference.</p>
+<p>Validity also depends on the meaning a study assigns to a concept. In the previous chapters, we used popularity as an example. If popularity means being well liked, friendship nominations may fit that definition. If popularity means having status or influence, friendship nominations may not capture the intended idea as directly. Researchers need to align the measure with the concept and explain their reasoning.</p>
+</section>
+</section>
+<section id="measurement-error-when-the-recorded-information-misses" class="level2" data-number="6.6">
+<h2 data-number="6.6" class="anchored" data-anchor-id="measurement-error-when-the-recorded-information-misses"><span class="header-section-number">6.6</span> Measurement Error: When the Recorded Information Misses</h2>
+<p><strong>Measurement error</strong> is the difference between the information a measure records and the information researchers intended to capture. Error may be random, making results less consistent, or systematic, pushing results in a particular direction.</p>
+<p>Common sources include:</p>
+<ul>
+<li>Unclear wording: People interpret a question differently.</li>
+<li>Recall problems: People have difficulty remembering past events or behavior.</li>
+<li>Social desirability: People report what seems acceptable rather than what happened.</li>
+<li>Observer differences: Researchers apply coding rules differently.</li>
+<li>Incomplete records: Administrative data may omit events or record them inconsistently.</li>
+<li>Mismatch with context: A measure developed for one population or setting may not fit another.</li>
+</ul>
+<p>Consider a question asking whether an officer “supports body cameras.” One officer might interpret support as believing cameras improve accountability. Another might think it means supporting mandatory activation in every encounter. If the question does not make its meaning clear, answers may vary for reasons unrelated to the intended concept.</p>
+<p>Researchers can reduce some measurement error by defining concepts carefully, writing clear questions, training observers, establishing coding rules, and checking whether measures work as intended in the study population.</p>
+</section>
+<section id="reliability-and-validity-work-together" class="level2" data-number="6.7">
+<h2 data-number="6.7" class="anchored" data-anchor-id="reliability-and-validity-work-together"><span class="header-section-number">6.7</span> Reliability and Validity Work Together</h2>
+<p>Reliability and validity are connected, but they are not interchangeable.</p>
+<table class="caption-top table">
+<colgroup>
+<col style="width: 33%">
+<col style="width: 33%">
+<col style="width: 33%">
+</colgroup>
+<thead>
+<tr class="header">
+<th style="text-align: left;">Measure</th>
+<th style="text-align: left;">Reliable?</th>
+<th style="text-align: left;">Valid for the intended concept?</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td style="text-align: left;">A scale produces similar results, and its items represent the concept well</td>
+<td style="text-align: left;">Likely</td>
+<td style="text-align: left;">Likely</td>
+</tr>
+<tr class="even">
+<td style="text-align: left;">A scale produces similar results, but its items capture only a different concept</td>
+<td style="text-align: left;">Likely</td>
+<td style="text-align: left;">Not necessarily</td>
+</tr>
+<tr class="odd">
+<td style="text-align: left;">Different observers apply a coding rule inconsistently</td>
+<td style="text-align: left;">Unclear</td>
+<td style="text-align: left;">Difficult to establish</td>
+</tr>
+<tr class="even">
+<td style="text-align: left;">A measure captures the concept in theory, but responses vary unpredictably</td>
+<td style="text-align: left;">Not reliably</td>
+<td style="text-align: left;">Difficult to establish</td>
+</tr>
+</tbody>
+</table>
+<p>Reliability is generally necessary for strong validity evidence: if a measure behaves inconsistently, it is hard to interpret what it captures. But consistency alone is not enough. Researchers need evidence that the measure fits the concept and the conclusions they want to draw.</p>
+<div class="callout callout-style-simple callout-important callout-titled" title="Ask both questions">
+<div class="callout-header d-flex align-content-center">
+<div class="callout-icon-container">
+<i class="callout-icon"></i>
+</div>
+<div class="callout-title-container flex-fill">
+<span class="screen-reader-only">Important</span>Ask both questions
+</div>
+</div>
+<div class="callout-body-container callout-body">
+<p><strong>Reliability:</strong> Is the measure consistent?</p>
+<p><strong>Validity:</strong> Does the measure support the interpretation we want to make?</p>
+</div>
+</div>
+</section>
+<section id="choosing-a-measure-involves-tradeoffs" class="level2" data-number="6.8">
+<h2 data-number="6.8" class="anchored" data-anchor-id="choosing-a-measure-involves-tradeoffs"><span class="header-section-number">6.8</span> Choosing a Measure Involves Tradeoffs</h2>
+<p>Researchers often choose among several possible measures. A detailed measure may capture more of a concept but take more time to complete. A brief question may be easier to use but leave out important dimensions. Self-reports can capture people’s experiences and perceptions, while records can document events collected for another purpose. Each source has strengths and limitations.</p>
+<p>The women’s-prison study illustrates this variety. Friendship and power or influence were measured through peer nominations. Mental health was represented with seven items adapted from a depression scale, while perceived health change was measured with a separate question comparing current health with health before the current prison stay <span class="citation" data-cites="kreager2024sexuality">[@kreager2024sexuality]</span>.</p>
+<p>These measures provide different kinds of information. A mental health scale and a single question about perceived health change should not be treated as interchangeable measures of “health.” Each supports a different interpretation.</p>
+<p>The best measure depends on the research question, the study’s definition of the concept, the population, and the kind of evidence researchers can reasonably collect. Chapter 7 will take up questions about populations and samples; later chapters will examine how particular methods shape the information researchers gather.</p>
+</section>
+<section id="check-your-understanding" class="level2" data-number="6.9">
+<h2 data-number="6.9" class="anchored" data-anchor-id="check-your-understanding"><span class="header-section-number">6.9</span> Check Your Understanding</h2>
+<p>For each example, decide whether the main concern is reliability, validity, or both.</p>
+<ol type="1">
+<li>Two observers watch the same interaction but record different levels of aggression.</li>
+<li>A survey scale consistently measures how much respondents trust the police, but researchers describe it as a measure of police fairness.</li>
+<li>A question asks people how many times they were arrested in the past ten years, and many respondents cannot remember accurately.</li>
+<li>A scale includes several questions about camera support, but none asks about whether officers consider the policy fair.</li>
+</ol>
+<div class="callout callout-style-simple callout-note callout-titled" title="Check your answers">
+<div class="callout-header d-flex align-content-center collapsed" data-bs-toggle="collapse" data-bs-target=".callout-4-contents" aria-controls="callout-4" aria-expanded="false" aria-label="Toggle callout">
+<div class="callout-icon-container">
+<i class="callout-icon"></i>
+</div>
+<div class="callout-title-container flex-fill">
+<span class="screen-reader-only">Note</span>Check your answers
+</div>
+<div class="callout-btn-toggle d-inline-block border-0 py-1 ps-1 pe-0 float-end"><i class="callout-toggle"></i></div>
+</div>
+<div id="callout-4" class="callout-4-contents callout-collapse collapse">
+<div class="callout-body-container callout-body">
+<ol type="1">
+<li><strong>Reliability.</strong> The observers are not recording the same event consistently. The coding rules may need clarification or additional training.</li>
+<li><strong>Validity.</strong> The measure may consistently capture trust, but that does not establish that it measures fairness.</li>
+<li><strong>Reliability and validity may both be affected.</strong> Inaccurate recall can produce inconsistent responses and make the measure a poor record of actual arrests.</li>
+<li><strong>Validity.</strong> The items may consistently measure support for cameras, but they may not cover the intended concept of perceived fairness.</li>
+</ol>
+</div>
+</div>
+</div>
+</section>
+<section id="test-your-knowledge-evaluate-a-measure" class="level2" data-number="6.10">
+<h2 data-number="6.10" class="anchored" data-anchor-id="test-your-knowledge-evaluate-a-measure"><span class="header-section-number">6.10</span> Test Your Knowledge: Evaluate a Measure</h2>
+<section id="the-scenario" class="level3" data-number="6.10.1">
+<h3 data-number="6.10.1" class="anchored" data-anchor-id="the-scenario"><span class="header-section-number">6.10.1</span> The Scenario</h3>
+<p>A researcher wants to measure whether students feel safe on campus. The researcher asks one question: “How many crimes occurred on campus last month?”</p>
+</section>
+<section id="your-task" class="level3" data-number="6.10.2">
+<h3 data-number="6.10.2" class="anchored" data-anchor-id="your-task"><span class="header-section-number">6.10.2</span> Your Task</h3>
+<ol type="1">
+<li>What concept is the researcher trying to measure?</li>
+<li>What information does the question actually collect?</li>
+<li>Could the measure be reliable?</li>
+<li>Does it directly capture students’ feelings of safety? Explain.</li>
+<li>What additional measure might help the researcher understand students’ perceived safety?</li>
+</ol>
+<div class="callout callout-style-simple callout-note callout-titled" title="Review the answers">
+<div class="callout-header d-flex align-content-center collapsed" data-bs-toggle="collapse" data-bs-target=".callout-5-contents" aria-controls="callout-5" aria-expanded="false" aria-label="Toggle callout">
+<div class="callout-icon-container">
+<i class="callout-icon"></i>
+</div>
+<div class="callout-title-container flex-fill">
+<span class="screen-reader-only">Note</span>Review the answers
+</div>
+<div class="callout-btn-toggle d-inline-block border-0 py-1 ps-1 pe-0 float-end"><i class="callout-toggle"></i></div>
+</div>
+<div id="callout-5" class="callout-5-contents callout-collapse collapse">
+<div class="callout-body-container callout-body">
+<p>The researcher wants to measure perceived safety, but the question collects information about the number of crimes. The crime count could be recorded consistently and still fail to capture students’ feelings of safety. A question asking students how safe they feel in specific campus locations could provide more direct evidence about perceived safety.</p>
+</div>
+</div>
+</div>
+</section>
+</section>
+<section id="data-investigation-evaluate-a-published-measure" class="level2" data-number="6.11">
+<h2 data-number="6.11" class="anchored" data-anchor-id="data-investigation-evaluate-a-published-measure"><span class="header-section-number">6.11</span> Data Investigation: Evaluate a Published Measure</h2>
+<p>Choose a measure from a published study or public data source.</p>
+<ol type="1">
+<li>What concept is the measure intended to represent?</li>
+<li>What information does the measure use?</li>
+<li>What evidence suggests that it is reliable?</li>
+<li>What evidence suggests that it is valid for the study’s purpose?</li>
+<li>What might the measure miss or record inaccurately?</li>
+<li>Would the measure fit a different population or setting? Why or why not?</li>
+</ol>
+</section>
+<section id="project-connection-assess-your-measure" class="level2" data-number="6.12">
+<h2 data-number="6.12" class="anchored" data-anchor-id="project-connection-assess-your-measure"><span class="header-section-number">6.12</span> Project Connection: Assess Your Measure</h2>
+<p>Return to the concept and measure you developed in Chapter 5.</p>
+<ol type="1">
+<li>What could make your measure inconsistent?</li>
+<li>What evidence would suggest that it represents your concept well?</li>
+<li>What important part of the concept might it miss?</li>
+<li>Would the measure work in the population and setting you have in mind?</li>
+<li>What is one change that could improve the measure?</li>
+</ol>
+<p>You do not need to solve every measurement problem at this stage. The goal is to identify where your evidence is strong and where it may be limited.</p>
+</section>
+<section id="looking-ahead" class="level2" data-number="6.13">
+<h2 data-number="6.13" class="anchored" data-anchor-id="looking-ahead"><span class="header-section-number">6.13</span> Looking Ahead</h2>
+<p>We have considered whether measures are consistent and whether they fit the concepts they are intended to represent. The next chapter turns to <strong>sampling and research populations</strong>: deciding which people, events, or other cases a study will examine and what conclusions the evidence can support.</p>
+</section>
+<section id="chapter-summary" class="level2" data-number="6.14">
+<h2 data-number="6.14" class="anchored" data-anchor-id="chapter-summary"><span class="header-section-number">6.14</span> Chapter Summary</h2>
+<ul>
+<li><strong>Reliability</strong> concerns the consistency of a measure.</li>
+<li><strong>Validity</strong> concerns whether a measure supports the interpretation researchers want to make.</li>
+<li>A measure can be reliable without being valid for the intended concept.</li>
+<li>Measurement error can result from unclear wording, recall problems, social desirability, inconsistent coding, incomplete records, or a poor fit with the setting.</li>
+<li>Researchers may choose among multiple measures, each with its own strengths and limitations.</li>
+<li>The camera-network and women’s-prison studies show how researchers use different measures for attitudes, relationships, social status, and health.</li>
+<li>Chapter 7 will examine populations, samples, and the scope of research conclusions.</li>
+</ul>
+</section>
+<section id="key-terms" class="level2" data-number="6.15">
+<h2 data-number="6.15" class="anchored" data-anchor-id="key-terms"><span class="header-section-number">6.15</span> Key Terms</h2>
+<ul>
+<li><strong>Measurement error:</strong> The difference between what a measure records and the information researchers intended to capture.</li>
+<li><strong>Reliability:</strong> The consistency of a measure.</li>
+<li><strong>Validity:</strong> The degree to which evidence supports the interpretation of a measure for a particular purpose.</li>
+</ul>
+
+
+</section>
+
+</main> <!-- /main -->
+<script id="quarto-html-after-body" type="application/javascript">
+  window.document.addEventListener("DOMContentLoaded", function (event) {
+    const icon = "";
+    const anchorJS = new window.AnchorJS();
+    anchorJS.options = {
+      placement: 'right',
+      icon: icon
+    };
+    anchorJS.add('.anchored');
+    const isCodeAnnotation = (el) => {
+      for (const clz of el.classList) {
+        if (clz.startsWith('code-annotation-')) {                     
+          return true;
+        }
+      }
+      return false;
+    }
+    const onCopySuccess = function(e) {
+      // button target
+      const button = e.trigger;
+      // don't keep focus
+      button.blur();
+      // flash "checked"
+      button.classList.add('code-copy-button-checked');
+      var currentTitle = button.getAttribute("title");
+      button.setAttribute("title", "Copied!");
+      let tooltip;
+      if (window.bootstrap) {
+        button.setAttribute("data-bs-toggle", "tooltip");
+        button.setAttribute("data-bs-placement", "left");
+        button.setAttribute("data-bs-title", "Copied!");
+        tooltip = new bootstrap.Tooltip(button, 
+          { trigger: "manual", 
+            customClass: "code-copy-button-tooltip",
+            offset: [0, -8]});
+        tooltip.show();    
+      }
+      setTimeout(function() {
+        if (tooltip) {
+          tooltip.hide();
+          button.removeAttribute("data-bs-title");
+          button.removeAttribute("data-bs-toggle");
+          button.removeAttribute("data-bs-placement");
+        }
+        button.setAttribute("title", currentTitle);
+        button.classList.remove('code-copy-button-checked');
+      }, 1000);
+      // clear code selection
+      e.clearSelection();
+    }
+    const getTextToCopy = function(trigger) {
+      const outerScaffold = trigger.parentElement.cloneNode(true);
+      const codeEl = outerScaffold.querySelector('code');
+      for (const childEl of codeEl.children) {
+        if (isCodeAnnotation(childEl)) {
+          childEl.remove();
+        }
+      }
+      return codeEl.innerText;
+    }
+    const clipboard = new window.ClipboardJS('.code-copy-button:not([data-in-quarto-modal])', {
+      text: getTextToCopy
+    });
+    clipboard.on('success', onCopySuccess);
+    if (window.document.getElementById('quarto-embedded-source-code-modal')) {
+      const clipboardModal = new window.ClipboardJS('.code-copy-button[data-in-quarto-modal]', {
+        text: getTextToCopy,
+        container: window.document.getElementById('quarto-embedded-source-code-modal')
+      });
+      clipboardModal.on('success', onCopySuccess);
+    }
+      var localhostRegex = new RegExp(/^(?:http|https):\/\/localhost\:?[0-9]*\//);
+      var mailtoRegex = new RegExp(/^mailto:/);
+        var filterRegex = new RegExp('/' + window.location.host + '/');
+      var isInternal = (href) => {
+          return filterRegex.test(href) || localhostRegex.test(href) || mailtoRegex.test(href);
+      }
+      // Inspect non-navigation links and adorn them if external
+     var links = window.document.querySelectorAll('a[href]:not(.nav-link):not(.navbar-brand):not(.toc-action):not(.sidebar-link):not(.sidebar-item-toggle):not(.pagination-link):not(.no-external):not([aria-hidden]):not(.dropdown-item):not(.quarto-navigation-tool):not(.about-link)');
+      for (var i=0; i<links.length; i++) {
+        const link = links[i];
+        if (!isInternal(link.href)) {
+          // undo the damage that might have been done by quarto-nav.js in the case of
+          // links that we want to consider external
+          if (link.dataset.originalHref !== undefined) {
+            link.href = link.dataset.originalHref;
+          }
+        }
+      }
+    function tippyHover(el, contentFn, onTriggerFn, onUntriggerFn) {
+      const config = {
+        allowHTML: true,
+        maxWidth: 500,
+        delay: 100,
+        arrow: false,
+        appendTo: function(el) {
+            return el.parentElement;
+        },
+        interactive: true,
+        interactiveBorder: 10,
+        theme: 'quarto',
+        placement: 'bottom-start',
+      };
+      if (contentFn) {
+        config.content = contentFn;
+      }
+      if (onTriggerFn) {
+        config.onTrigger = onTriggerFn;
+      }
+      if (onUntriggerFn) {
+        config.onUntrigger = onUntriggerFn;
+      }
+      window.tippy(el, config); 
+    }
+    const noterefs = window.document.querySelectorAll('a[role="doc-noteref"]');
+    for (var i=0; i<noterefs.length; i++) {
+      const ref = noterefs[i];
+      tippyHover(ref, function() {
+        // use id or data attribute instead here
+        let href = ref.getAttribute('data-footnote-href') || ref.getAttribute('href');
+        try { href = new URL(href).hash; } catch {}
+        const id = href.replace(/^#\/?/, "");
+        const note = window.document.getElementById(id);
+        if (note) {
+          return note.innerHTML;
+        } else {
+          return "";
+        }
+      });
+    }
+    const xrefs = window.document.querySelectorAll('a.quarto-xref');
+    const processXRef = (id, note) => {
+      // Strip column container classes
+      const stripColumnClz = (el) => {
+        el.classList.remove("page-full", "page-columns");
+        if (el.children) {
+          for (const child of el.children) {
+            stripColumnClz(child);
+          }
+        }
+      }
+      stripColumnClz(note)
+      if (id === null || id.startsWith('sec-')) {
+        // Special case sections, only their first couple elements
+        const container = document.createElement("div");
+        if (note.children && note.children.length > 2) {
+          container.appendChild(note.children[0].cloneNode(true));
+          for (let i = 1; i < note.children.length; i++) {
+            const child = note.children[i];
+            if (child.tagName === "P" && child.innerText === "") {
+              continue;
+            } else {
+              container.appendChild(child.cloneNode(true));
+              break;
+            }
+          }
+          if (window.Quarto?.typesetMath) {
+            window.Quarto.typesetMath(container);
+          }
+          return container.innerHTML
+        } else {
+          if (window.Quarto?.typesetMath) {
+            window.Quarto.typesetMath(note);
+          }
+          return note.innerHTML;
+        }
+      } else {
+        // Remove any anchor links if they are present
+        const anchorLink = note.querySelector('a.anchorjs-link');
+        if (anchorLink) {
+          anchorLink.remove();
+        }
+        if (window.Quarto?.typesetMath) {
+          window.Quarto.typesetMath(note);
+        }
+        if (note.classList.contains("callout")) {
+          return note.outerHTML;
+        } else {
+          return note.innerHTML;
+        }
+      }
+    }
+    for (var i=0; i<xrefs.length; i++) {
+      const xref = xrefs[i];
+      tippyHover(xref, undefined, function(instance) {
+        instance.disable();
+        let url = xref.getAttribute('href');
+        let hash = undefined; 
+        if (url.startsWith('#')) {
+          hash = url;
+        } else {
+          try { hash = new URL(url).hash; } catch {}
+        }
+        if (hash) {
+          const id = hash.replace(/^#\/?/, "");
+          const note = window.document.getElementById(id);
+          if (note !== null) {
+            try {
+              const html = processXRef(id, note.cloneNode(true));
+              instance.setContent(html);
+            } finally {
+              instance.enable();
+              instance.show();
+            }
+          } else {
+            // See if we can fetch this
+            fetch(url.split('#')[0])
+            .then(res => res.text())
+            .then(html => {
+              const parser = new DOMParser();
+              const htmlDoc = parser.parseFromString(html, "text/html");
+              const note = htmlDoc.getElementById(id);
+              if (note !== null) {
+                const html = processXRef(id, note);
+                instance.setContent(html);
+              } 
+            }).finally(() => {
+              instance.enable();
+              instance.show();
+            });
+          }
+        } else {
+          // See if we can fetch a full url (with no hash to target)
+          // This is a special case and we should probably do some content thinning / targeting
+          fetch(url)
+          .then(res => res.text())
+          .then(html => {
+            const parser = new DOMParser();
+            const htmlDoc = parser.parseFromString(html, "text/html");
+            const note = htmlDoc.querySelector('main.content');
+            if (note !== null) {
+              // This should only happen for chapter cross references
+              // (since there is no id in the URL)
+              // remove the first header
+              if (note.children.length > 0 && note.children[0].tagName === "HEADER") {
+                note.children[0].remove();
+              }
+              const html = processXRef(null, note);
+              instance.setContent(html);
+            } 
+          }).finally(() => {
+            instance.enable();
+            instance.show();
+          });
+        }
+      }, function(instance) {
+      });
+    }
+        let selectedAnnoteEl;
+        const selectorForAnnotation = ( cell, annotation) => {
+          let cellAttr = 'data-code-cell="' + cell + '"';
+          let lineAttr = 'data-code-annotation="' +  annotation + '"';
+          const selector = 'span[' + cellAttr + '][' + lineAttr + ']';
+          return selector;
+        }
+        const selectCodeLines = (annoteEl) => {
+          const doc = window.document;
+          const targetCell = annoteEl.getAttribute("data-target-cell");
+          const targetAnnotation = annoteEl.getAttribute("data-target-annotation");
+          const annoteSpan = window.document.querySelector(selectorForAnnotation(targetCell, targetAnnotation));
+          const lines = annoteSpan.getAttribute("data-code-lines").split(",");
+          const lineIds = lines.map((line) => {
+            return targetCell + "-" + line;
+          })
+          let top = null;
+          let height = null;
+          let parent = null;
+          if (lineIds.length > 0) {
+              //compute the position of the single el (top and bottom and make a div)
+              const el = window.document.getElementById(lineIds[0]);
+              top = el.offsetTop;
+              height = el.offsetHeight;
+              parent = el.parentElement.parentElement;
+            if (lineIds.length > 1) {
+              const lastEl = window.document.getElementById(lineIds[lineIds.length - 1]);
+              const bottom = lastEl.offsetTop + lastEl.offsetHeight;
+              height = bottom - top;
+            }
+            if (top !== null && height !== null && parent !== null) {
+              // cook up a div (if necessary) and position it 
+              let div = window.document.getElementById("code-annotation-line-highlight");
+              if (div === null) {
+                div = window.document.createElement("div");
+                div.setAttribute("id", "code-annotation-line-highlight");
+                div.style.position = 'absolute';
+                parent.appendChild(div);
+              }
+              div.style.top = top - 2 + "px";
+              div.style.height = height + 4 + "px";
+              div.style.left = 0;
+              let gutterDiv = window.document.getElementById("code-annotation-line-highlight-gutter");
+              if (gutterDiv === null) {
+                gutterDiv = window.document.createElement("div");
+                gutterDiv.setAttribute("id", "code-annotation-line-highlight-gutter");
+                gutterDiv.style.position = 'absolute';
+                const codeCell = window.document.getElementById(targetCell);
+                const gutter = codeCell.querySelector('.code-annotation-gutter');
+                gutter.appendChild(gutterDiv);
+              }
+              gutterDiv.style.top = top - 2 + "px";
+              gutterDiv.style.height = height + 4 + "px";
+            }
+            selectedAnnoteEl = annoteEl;
+          }
+        };
+        const unselectCodeLines = () => {
+          const elementsIds = ["code-annotation-line-highlight", "code-annotation-line-highlight-gutter"];
+          elementsIds.forEach((elId) => {
+            const div = window.document.getElementById(elId);
+            if (div) {
+              div.remove();
+            }
+          });
+          selectedAnnoteEl = undefined;
+        };
+          // Handle positioning of the toggle
+      window.addEventListener(
+        "resize",
+        throttle(() => {
+          elRect = undefined;
+          if (selectedAnnoteEl) {
+            selectCodeLines(selectedAnnoteEl);
+          }
+        }, 10)
+      );
+      function throttle(fn, ms) {
+      let throttle = false;
+      let timer;
+        return (...args) => {
+          if(!throttle) { // first call gets through
+              fn.apply(this, args);
+              throttle = true;
+          } else { // all the others get throttled
+              if(timer) clearTimeout(timer); // cancel #2
+              timer = setTimeout(() => {
+                fn.apply(this, args);
+                timer = throttle = false;
+              }, ms);
+          }
+        };
+      }
+        // Attach click handler to the DT
+        const annoteDls = window.document.querySelectorAll('dt[data-target-cell]');
+        for (const annoteDlNode of annoteDls) {
+          annoteDlNode.addEventListener('click', (event) => {
+            const clickedEl = event.target;
+            if (clickedEl !== selectedAnnoteEl) {
+              unselectCodeLines();
+              const activeEl = window.document.querySelector('dt[data-target-cell].code-annotation-active');
+              if (activeEl) {
+                activeEl.classList.remove('code-annotation-active');
+              }
+              selectCodeLines(clickedEl);
+              clickedEl.classList.add('code-annotation-active');
+            } else {
+              // Unselect the line
+              unselectCodeLines();
+              clickedEl.classList.remove('code-annotation-active');
+            }
+          });
+        }
+    const findCites = (el) => {
+      const parentEl = el.parentElement;
+      if (parentEl) {
+        const cites = parentEl.dataset.cites;
+        if (cites) {
+          return {
+            el,
+            cites: cites.split(' ')
+          };
+        } else {
+          return findCites(el.parentElement)
+        }
+      } else {
+        return undefined;
+      }
+    };
+    var bibliorefs = window.document.querySelectorAll('a[role="doc-biblioref"]');
+    for (var i=0; i<bibliorefs.length; i++) {
+      const ref = bibliorefs[i];
+      const citeInfo = findCites(ref);
+      if (citeInfo) {
+        tippyHover(citeInfo.el, function() {
+          var popup = window.document.createElement('div');
+          citeInfo.cites.forEach(function(cite) {
+            var citeDiv = window.document.createElement('div');
+            citeDiv.classList.add('hanging-indent');
+            citeDiv.classList.add('csl-entry');
+            var biblioDiv = window.document.getElementById('ref-' + cite);
+            if (biblioDiv) {
+              citeDiv.innerHTML = biblioDiv.innerHTML;
+            }
+            popup.appendChild(citeDiv);
+          });
+          return popup.innerHTML;
+        });
+      }
+    }
+  });
+  </script>
+<nav class="page-navigation">
+  <div class="nav-page nav-page-previous">
+      <a href="./chapter-05-operationalization.html" class="pagination-link" aria-label="Operationalization and Measurement">
+        <i class="bi bi-arrow-left-short"></i> <span class="nav-page-text"><span class="chapter-number">5</span>&nbsp; <span class="chapter-title">Operationalization and Measurement</span></span>
+      </a>          
+  </div>
+  <div class="nav-page nav-page-next">
+      <a href="./chapter-07-sampling.html" class="pagination-link" aria-label="Sampling and Research Populations">
+        <span class="nav-page-text"><span class="chapter-number">7</span>&nbsp; <span class="chapter-title">Sampling and Research Populations</span></span> <i class="bi bi-arrow-right-short"></i>
+      </a>
+  </div>
+</nav>
+</div> <!-- /content -->
+<footer class="footer">
+  <div class="nav-footer">
+    <div class="nav-footer-left">
+<p>Research Methods Course Notes was written by Jacob T.N. Young.</p>
+</div>   
+    <div class="nav-footer-center">
+      &nbsp;
+    </div>
+    <div class="nav-footer-right">
+      &nbsp;
+    </div>
+  </div>
+</footer>
+
+
+
+
+</body></html>

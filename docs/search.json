@@ -704,7 +704,7 @@
     "href": "chapter-05-operationalization.html#the-roadmap-where-we-are",
     "title": "5  Operationalization and Measurement",
     "section": "5.3 The Roadmap: Where We Are",
-    "text": "5.3 The Roadmap: Where We Are\nIn this chapter, we move from defining concepts to deciding how to represent them with evidence.\n\n\n\n\n\n\n\nflowchart TD\n    A[\"An observation or problem\"] --&gt; B[\"A researchable question\"]\n\n    subgraph P1[\"Part I: Build the question\"]\n        direction LR\n        C[\"Purpose and theory\"] --&gt; D[\"Relationships and concepts\"]\n        D --&gt; E[\"Define concepts\"]\n        E --&gt; F[\"Operationalize and measure concepts\"]\n        F --&gt; G[\"Reliability, validity, population, and sample\"]\n    end\n\n    subgraph P2[\"Part II: Investigate the question\"]\n        direction LR\n        H[\"Study the same question using different methods&lt;br/&gt;Surveys, experiments, interviews, observation,&lt;br/&gt;administrative and network data, content analysis, and more\"]\n        H --&gt; I[\"Compare the evidence each method produces\"]\n    end\n\n    B --&gt; P1\n    P1 --&gt; P2\n    P2 --&gt; J[\"Draw conclusions and identify what remains uncertain\"]\n\n    classDef endpoint fill:#ffffff,stroke:#52677a,stroke-width:1.5px,color:#1b2e40;\n    classDef stage fill:#ffffff,stroke:#8292a2,stroke-width:1px,color:#1b2e40;\n\n    class A,B,J endpoint;\n    class C,D,E,F,G,H,I stage;\n    class C purpose_theory;\n    class D relationships_concepts;\n    class E conceptualization;\n    class F operationalization;\n\n    style P1 fill:#f4f7fa,stroke:#52677a,stroke-width:1.5px,color:#1b2e40;\n    style P2 fill:#f4f7fa,stroke:#52677a,stroke-width:1.5px,color:#1b2e40;\n\n\n\n\n\n\n\nChapter 4 focused on what concepts mean. This chapter focuses on how researchers turn those concepts into observable information. Chapter 6 will examine how to evaluate measurement quality, including reliability and validity.",
+    "text": "5.3 The Roadmap: Where We Are\nIn this chapter, we move from defining concepts to deciding how to represent them with evidence.\n\n\n\n\n\n\n\nflowchart TD\n    A[\"An observation or problem\"] --&gt; B[\"1. Research questions and&lt;br/&gt;scientific inquiry\"]\n\n    subgraph P1[\"Part I: Build the question\"]\n        direction LR\n        C[\"2. Purpose, theory, and&lt;br/&gt;units of analysis\"] --&gt; D[\"3. Relationships&lt;br/&gt;and concepts\"]\n        D --&gt; E[\"4. Conceptualization\"]\n        E --&gt; F[\"5. Operationalization&lt;br/&gt;and measurement\"]\n        F --&gt; G[\"6. Reliability, validity,&lt;br/&gt;and measurement choices\"]\n        G --&gt; H[\"7. Sampling and&lt;br/&gt;research populations\"]\n    end\n\n    subgraph P2[\"Part II: Examine the question\"]\n        direction LR\n        I[\"Study the same question&lt;br/&gt;using different methods\"]\n\n        I --&gt; J[\"8. Surveys and&lt;br/&gt;questionnaire design\"]\n        I --&gt; K[\"9. Experiments and&lt;br/&gt;causal claims\"]\n        I --&gt; L[\"10. Quasi-experiments and&lt;br/&gt;evaluation research\"]\n        I --&gt; M[\"11. Interviews and&lt;br/&gt;focus groups\"]\n        I --&gt; N[\"12. Field observation\"]\n        I --&gt; O[\"13. Administrative and&lt;br/&gt;secondary data\"]\n        I --&gt; P[\"14. Content analysis&lt;br/&gt;and coding\"]\n        I --&gt; Q[\"15. Mixed methods\"]\n\n        J --&gt; R[\"16. Compare methods&lt;br/&gt;and synthesize evidence\"]\n        K --&gt; R\n        L --&gt; R\n        M --&gt; R\n        N --&gt; R\n        O --&gt; R\n        P --&gt; R\n        Q --&gt; R\n    end\n\n    B --&gt; P1\n    P1 --&gt; P2\n    P2 --&gt; T[\"Draw conclusions and identify&lt;br/&gt;what remains uncertain\"]\n\n    classDef endpoint fill:#ffffff,stroke:#52677a,stroke-width:1.5px,color:#1b2e40;\n    classDef stage fill:#ffffff,stroke:#8292a2,stroke-width:1px,color:#1b2e40;\n    classDef step01 fill:#ffffff,stroke:#8292a2,stroke-width:1px,color:#1b2e40;\n    classDef step02 fill:#ffffff,stroke:#8292a2,stroke-width:1px,color:#1b2e40;\n    classDef step03 fill:#ffffff,stroke:#8292a2,stroke-width:1px,color:#1b2e40;\n    classDef step04 fill:#ffffff,stroke:#8292a2,stroke-width:1px,color:#1b2e40;\n    classDef step05 fill:#ffffff,stroke:#8292a2,stroke-width:1px,color:#1b2e40;\n    classDef step06 fill:#ffffff,stroke:#8292a2,stroke-width:1px,color:#1b2e40;\n    classDef step07 fill:#ffffff,stroke:#8292a2,stroke-width:1px,color:#1b2e40;\n    classDef step08 fill:#ffffff,stroke:#8292a2,stroke-width:1px,color:#1b2e40;\n    classDef step09 fill:#ffffff,stroke:#8292a2,stroke-width:1px,color:#1b2e40;\n    classDef step10 fill:#ffffff,stroke:#8292a2,stroke-width:1px,color:#1b2e40;\n    classDef step11 fill:#ffffff,stroke:#8292a2,stroke-width:1px,color:#1b2e40;\n    classDef step12 fill:#ffffff,stroke:#8292a2,stroke-width:1px,color:#1b2e40;\n    classDef step13 fill:#ffffff,stroke:#8292a2,stroke-width:1px,color:#1b2e40;\n    classDef step14 fill:#ffffff,stroke:#8292a2,stroke-width:1px,color:#1b2e40;\n    classDef step15 fill:#ffffff,stroke:#8292a2,stroke-width:1px,color:#1b2e40;\n    classDef step16 fill:#ffffff,stroke:#8292a2,stroke-width:1px,color:#1b2e40;\n\n    class A,T endpoint;\n    class B step01;\n    class C step02;\n    class D step03;\n    class E step04;\n    class F step05;\n    class G step06;\n    class H step07;\n    class J step08;\n    class K step09;\n    class L step10;\n    class M step11;\n    class N step12;\n    class O step13;\n    class P step14;\n    class Q step15;\n    class R step16;\n    class I stage;\n\n    style P1 fill:#f4f7fa,stroke:#52677a,stroke-width:1.5px,color:#1b2e40;\n    style P2 fill:#f4f7fa,stroke:#52677a,stroke-width:1.5px,color:#1b2e40;\n\n\n\n\n\n\n\nChapter 4 focused on what concepts mean. This chapter focuses on how researchers turn those concepts into observable information. Chapter 6 will examine how to evaluate measurement quality, including reliability and validity.",
     "crumbs": [
       "<span class='chapter-number'>5</span>  <span class='chapter-title'>Operationalization and Measurement</span>"
     ]
@@ -724,7 +724,7 @@
     "href": "chapter-05-operationalization.html#three-studies-three-measurement-strategies",
     "title": "5  Operationalization and Measurement",
     "section": "5.5 Three Studies, Three Measurement Strategies",
-    "text": "5.5 Three Studies, Three Measurement Strategies\nThe studies we have discussed use different kinds of information to represent their concepts. Comparing them helps show that operationalization involves choices, not a single formula.\n\n\n\n\n\n\n\n\nStudy\nConcept\nHow the study measured it\n\n\n\n\nYoung (2014)\nPopularity\nPeer-network information represented adolescents’ popularity across time.\n\n\nKreager et al. (2024)\nFriendship and social influence\nWomen nominated peers they got along with and peers they viewed as powerful or influential. Researchers counted nominations received.\n\n\nYoung and Ready (2015)\nCamera legitimacy\nOfficers answered three survey items about support for camera use; researchers averaged the responses into a legitimacy measure.\n\n\n\nIn the women’s-prison study, asking “Who do you get along with most?” measured friendship ties. Asking “Unit residents you feel are the most powerful and influential?” measured a related but different concept: social status. Women could nominate as many peers as they wished, and researchers counted the nominations each person received [@kreager2024sexuality].\nThe study measured other concepts in other ways. Sexual minority status was based on women’s responses about whom they were sexually attracted to. Mental health was measured using seven items from a depression scale, while perceived health change came from a separate question asking women to compare their health with the period before their current prison stay [@kreager2024sexuality].\nThe body-camera study used a different strategy. Officers answered three survey questions about whether cameras should be expanded, adopted throughout the department, and whether their advantages outweighed their disadvantages. Each response used a four-point agreement scale. The researchers averaged the three responses to create a measure of camera legitimacy [@youngready2015diffusion].\nThe researchers also used field contact forms to record whether a camera was activated during an encounter. Those forms helped identify incidents shared by multiple officers and construct a network linking officers who worked together on the same incidents [@youngready2015diffusion].\nThese examples show how a single study can use surveys, peer nominations, and incident reports to measure different concepts. They also show why measures must be understood in context: a count of friendship nominations tells us something different from a survey scale or an incident record.",
+    "text": "5.5 Three Studies, Three Measurement Strategies\nThe studies we have discussed use different kinds of information to represent their concepts. Comparing them helps show that operationalization involves choices, not a single formula.\n\n\n\n\n\n\n\n\nStudy\nConcept\nHow the study measured it\n\n\n\n\nYoung (2014)\nPopularity\nPeer-network information represented adolescents’ popularity across time.\n\n\nKreager et al. (2024)\nFriendship and social influence\nWomen nominated peers they got along with and peers they viewed as powerful or influential. Researchers counted nominations received.\n\n\nYoung and Ready (2015)\nCamera legitimacy\nOfficers answered three survey items about support for camera use; researchers averaged the responses into a legitimacy measure.\n\n\n\nIn the women’s-prison study, asking “Who do you get along with most?” measured friendship ties. Asking “Unit residents you feel are the most powerful and influential?” measured a related but different concept: social status. Women could nominate as many peers as they wished, and researchers counted the nominations each person received [@kreager2024sexuality].\nThe study measured other concepts in other ways. Sexual minority status was based on women’s responses about whom they were sexually attracted to. Mental health was measured using seven items from a depression scale, while perceived health change came from a separate question asking women to compare their health with the period before their current prison stay [@kreager2024sexuality].\nThe body-camera study used a different strategy. Officers answered three survey questions about whether cameras should be expanded, adopted throughout the department, and whether their advantages outweighed their disadvantages. Each response used a four-point agreement scale. The researchers averaged the three responses to create a measure of camera legitimacy [@youngready2015diffusion].\nThe researchers also used field contact forms to record whether a camera was activated during an encounter. Those forms helped identify incidents shared by multiple officers and construct a network linking officers who worked together on the same incidents [@youngready2015diffusion].\nThese examples show how a single study can use surveys, peer nominations, and incident reports to measure different concepts.",
     "crumbs": [
       "<span class='chapter-number'>5</span>  <span class='chapter-title'>Operationalization and Measurement</span>"
     ]
@@ -734,7 +734,7 @@
     "href": "chapter-05-operationalization.html#one-concept-can-have-more-than-one-measure",
     "title": "5  Operationalization and Measurement",
     "section": "5.6 One Concept Can Have More Than One Measure",
-    "text": "5.6 One Concept Can Have More Than One Measure\nResearchers may use more than one measure for a concept, especially when the concept has multiple dimensions. They may also compare measures to see whether they tell a similar story.\nIn the women’s-prison study, friendship and power or influence were measured separately. Both involve relationships among women, but they answer different questions. Friendship nominations indicated whom respondents got along with; power or influence nominations indicated whom respondents saw as powerful and influential. Treating these as interchangeable would erase an important distinction.\nThe body-camera study also separated officers’ views from their behavior. The legitimacy scale measured officers’ attitudes toward camera use. Camera activation records showed whether the device was turned on during an incident. These measures may be related, but they are not the same: supporting a technology does not guarantee that someone uses it in every situation.\nResearchers need to decide whether their question calls for one measure, several measures, or measures of different dimensions. The goal is to make the relationship between the concept and the evidence clear.\n\n\n\n\n\n\nTipAsk what the measure can tell you\n\n\n\nFor each measure, ask:\n\nWhat information does it capture?\nWhat part of the concept might it miss?\nDoes it represent the concept as the study defined it?",
+    "text": "5.6 One Concept Can Have More Than One Measure\nResearchers may use more than one measure for a concept, especially when the concept has multiple dimensions. They may also compare measures to see whether they tell a similar story.\nIn the women’s-prison study, friendship and power or influence were measured separately. Both involve relationships among women, but they answer different questions. Friendship nominations indicated whom respondents got along with, while power or influence nominations indicated whom respondents saw as powerful and influential. Treating these as interchangeable would erase an important distinction.\nThe body-camera study also separated officers’ views from their behavior. The legitimacy scale measured officers’ attitudes toward camera use. Camera activation records showed whether the device was turned on during an incident. These measures may be related, but they are not the same: supporting a technology does not guarantee that someone uses it in every situation.\nResearchers need to decide whether their question calls for one measure, several measures, or measures of different dimensions. The goal is to make the relationship between the concept and the evidence clear.\n\n\n\n\n\n\nTipAsk what the measure can tell you\n\n\n\nFor each measure, ask:\n\nWhat information does it capture?\nWhat part of the concept might it miss?\nDoes it represent the concept as the study defined it?",
     "crumbs": [
       "<span class='chapter-number'>5</span>  <span class='chapter-title'>Operationalization and Measurement</span>"
     ]
@@ -784,7 +784,7 @@
     "href": "chapter-05-operationalization.html#project-connection-operationalize-one-concept",
     "title": "5  Operationalization and Measurement",
     "section": "5.11 Project Connection: Operationalize One Concept",
-    "text": "5.11 Project Connection: Operationalize One Concept\nReturn to your research question and the concept definition you developed in Chapter 4. Choose one concept to operationalize.\n\nRestate what the concept means in your study.\nIdentify one or more ways you could measure it.\nName the source of that information, such as a survey response, interview, observation, record, or network nomination.\nExplain how you would turn the information into a measure.\nIdentify one aspect of the concept your measure might not capture.\n\nYou are developing a preliminary plan. Chapter 6 will help you evaluate how well a measure represents its concept and how consistently it works.",
+    "text": "5.11 Project Connection: Operationalize One Concept\nReturn to your research question and the concept definition you developed in Chapter 4. Choose one concept to operationalize.\n\nRestate what the concept means in your study.\nIdentify one or more ways you could measure it.\nName the source of that information, such as a survey response, interview, observation, or record.\nExplain how you would turn the information into a measure.\nIdentify one aspect of the concept your measure might not capture.\n\nYou are developing a preliminary plan. Chapter 6 will help you evaluate how well a measure represents its concept and how consistently it works.",
     "crumbs": [
       "<span class='chapter-number'>5</span>  <span class='chapter-title'>Operationalization and Measurement</span>"
     ]
@@ -804,7 +804,7 @@
     "href": "chapter-05-operationalization.html#chapter-summary",
     "title": "5  Operationalization and Measurement",
     "section": "5.13 Chapter Summary",
-    "text": "5.13 Chapter Summary\n\nOperationalization is the process of deciding how to represent a concept with observable information.\nA measure is the specific information used to represent a concept. Some researchers use indicator to refer to this idea; this book does not distinguish the terms.\nDifferent measures can represent different dimensions or meanings of the same broad concept.\nResearchers may draw on surveys, peer nominations, incident reports, administrative records, and other sources.\nClear descriptions of measures help readers understand what the evidence can and cannot show.\nThe studies of popularity, women’s-prison social organization, and camera legitimacy illustrate different ways to connect concepts with data.\nChapter 6 will examine reliability, validity, and how to evaluate measurement choices.",
+    "text": "5.13 Chapter Summary\n\nOperationalization is the process of deciding how to represent a concept with observable information.\nA measure is the specific information used to represent a concept.\nDifferent measures can represent different dimensions or meanings of the same broad concept.\nResearchers may draw on surveys, peer nominations, incident reports, administrative records, and other sources.\nClear descriptions of measures help readers understand what the evidence can and cannot show.\nThe studies of popularity, women’s-prison social organization, and camera legitimacy illustrate different ways to connect concepts with data.\nChapter 6 will examine reliability, validity, and how to evaluate measurement choices.",
     "crumbs": [
       "<span class='chapter-number'>5</span>  <span class='chapter-title'>Operationalization and Measurement</span>"
     ]
@@ -824,7 +824,7 @@
     "href": "chapter-05-operationalization.html#from-a-concept-to-a-measure",
     "title": "5  Operationalization and Measurement",
     "section": "5.4 From a Concept to a Measure",
-    "text": "5.4 From a Concept to a Measure\nA concept is an idea researchers want to understand. A measure is the specific information used to represent that idea.\nFor example, if the concept is popularity, a researcher might use the number of peer friendship nominations a person receives. That count is a measure of popularity. It does not capture every possible meaning of popularity, but it provides evidence that researchers can examine.\nResearchers sometimes use the word indicator for information that represents a concept. In this book, we will use measure for this idea and will not draw a distinction between indicator and measure.\nA simple way to map the decisions is:\n\n\n\n\n\n\n\nResearch decision\nExample\n\n\n\n\nConcept\nPopularity\n\n\nOperational definition\nPopularity is a person’s position in their peer network\n\n\nMeasure\nNumber of peer friendship nominations received\n\n\n\nThe operational definition explains what the concept means for the study. The measure specifies what information will represent it.\n\n\n\n\n\n\nImportantA measure represents a concept\n\n\n\nA measure is evidence about a concept, not the concept itself. Researchers should explain why the measure fits the meaning they intend to study.",
+    "text": "5.4 From a Concept to a Measure\nAs we have seen, a concept is an idea researchers want to understand and that idea is made precise through the process of conceptualization. A measure is the specific information used to represent that idea and is developed through operationalization.\nFor example, if the concept is popularity, and it has been conceptualized as having many friends, then a researcher might use the number of peer friendship nominations a person receives to operationalize the concept. That count is a measure of popularity. It does not capture every possible meaning of popularity, but it provides evidence that researchers can examine.\nA simple way to map the decisions is:\n\n\n\n\n\n\n\nResearch decision\nExample\n\n\n\n\nConcept\nPopularity\n\n\nOperational definition\nPopularity is a person’s position in their peer network\n\n\nMeasure\nNumber of peer friendship nominations received\n\n\n\nThe operational definition explains what the concept means for the study. The measure specifies what information will represent it.\n\n\n\n\n\n\nImportantA measure represents a concept\n\n\n\nA measure is evidence about a concept, not the concept itself. Researchers should explain why the measure fits the meaning they intend to study.",
     "crumbs": [
       "<span class='chapter-number'>5</span>  <span class='chapter-title'>Operationalization and Measurement</span>"
     ]
@@ -837,6 +837,416 @@
     "text": "5.9 Test Your Knowledge: Choose a Measure\n\n5.9.1 The Scenario\nA researcher wants to study whether people feel connected to their neighbors.\n\n\n5.9.2 Your Task\nConsider these possible measures:\n\nhow many neighbors a person knows by name;\nhow often the person talks with neighbors;\nwhether the person believes neighbors would help in an emergency; and\nhow many neighbors the person identifies as friends.\n\n\nWhat concept is the researcher trying to understand?\nWhat does each possible measure capture?\nWhich measure or combination of measures best fits the idea of feeling connected?\nWhat part of the concept might your choice leave out?\nHow could the researcher explain the connection between the concept and the selected measure?\n\n\n\n\n\n\n\nNoteReview the answers\n\n\n\n\n\nThe concept is connection to neighbors. Knowing names, talking, expecting help, and identifying friends each capture a different aspect of connection. There is no single required answer. The researcher should choose measures that fit the study’s definition and explain what those measures represent.",
     "crumbs": [
       "<span class='chapter-number'>5</span>  <span class='chapter-title'>Operationalization and Measurement</span>"
+    ]
+  },
+  {
+    "objectID": "chapter-07-sampling.html",
+    "href": "chapter-07-sampling.html",
+    "title": "7  Sampling and Research Populations",
+    "section": "",
+    "text": "7.1 From a Population to an Analytic Sample\nA study can ask a compelling question and measure its concepts carefully, but it still has to answer a practical question: Who will provide the evidence? After we develop a researchable question, we have to go get data to answer that question.\nSuppose you want to understand popularity among adolescents. Would you ask students at one school? A group of schools? Young people across the country? Random teens walking down the street? And if you could not reach everyone you wanted to study, how would you choose whom to include?\nThese are questions about sampling. They connect a research question to the people, events, or records that researchers can actually study.\nMy study of popularity trajectories offers a useful example. The study used data from the National Longitudinal Study of Adolescent to Adult Health (Add Health), which began with a nationally representative sample of students in grades 7–12 in 1994–95. The analysis examined nearly two thousand respondents, ages 11–32 [@young2014role].\nThose numbers describe different stages of a research process. The original Add Health study included a much larger group. My analysis focused on a particular subset of respondents who fit that study’s focus and had relevant data. To understand a study’s sample, ask not only how many cases it included, but how those cases came to be included.\nThese stages do not always line up perfectly. A researcher may want to study all adolescents in the United States, but recruit participants through a set of schools. Some eligible students may not participate. Later, an analysis may include only respondents with complete information on the variables being studied.\nThis is why a study’s sample size, by itself, does not tell us whom the findings represent. We need to know how the cases were reached and selected, who participated, and which cases were ultimately analyzed.",
+    "crumbs": [
+      "<span class='chapter-number'>7</span>  <span class='chapter-title'>Sampling and Research Populations</span>"
+    ]
+  },
+  {
+    "objectID": "chapter-07-sampling.html#from-a-population-to-an-analytic-sample",
+    "href": "chapter-07-sampling.html#from-a-population-to-an-analytic-sample",
+    "title": "7  Sampling and Research Populations",
+    "section": "",
+    "text": "Sampling term\nWhat it means\nQuestion to ask\n\n\n\n\nTarget population\nThe larger group the researchers want to understand\nWho is the study meant to tell us about?\n\n\nAccessible population\nThe part of the target population researchers can realistically reach\nWhom could the researchers actually contact or observe?\n\n\nSampling frame\nThe list, roster, or source used to identify possible cases\nWhat did researchers select cases from?\n\n\nSample\nThe people or cases selected for the study\nWho was chosen or invited to participate?\n\n\nAnalytic sample\nThe cases included in a particular analysis\nWho had the data needed for the analysis?",
+    "crumbs": [
+      "<span class='chapter-number'>7</span>  <span class='chapter-title'>Sampling and Research Populations</span>"
+    ]
+  },
+  {
+    "objectID": "chapter-07-sampling.html#how-researchers-select-cases",
+    "href": "chapter-07-sampling.html#how-researchers-select-cases",
+    "title": "7  Sampling and Research Populations",
+    "section": "7.2 How Researchers Select Cases",
+    "text": "7.2 How Researchers Select Cases\nResearchers use different approaches to select people or cases. The choice depends on the question, the population, and the time and resources available.\n\n\n\n\n\n\n\n\n\nApproach\nHow it works\nA possible strength\nA possible limitation\n\n\n\n\nCensus\nResearchers attempt to include every member of a defined population\nCan describe a clearly bounded group in detail\nReaching everyone may be difficult; some people may not respond\n\n\nConvenience sampling\nResearchers select cases that are readily available\nCan be practical when access or resources are limited\nThe cases may differ from people who were not reached\n\n\nSystematic sampling\nResearchers select cases at regular intervals from an organized list, usually starting at a randomly chosen point\nProvides a consistent way to select cases from a frame\nDepends on a suitable, complete list; patterns in the list can affect who is selected\n\n\n\nA census does not guarantee that every member will participate. For example, a researcher may invite everyone in a prison, school, or police department to take part, but some may decline or be unavailable. The intended census and the completed data collection can therefore differ.\nConvenience samples can be useful, especially when researchers are exploring a question or working with a population that is difficult to reach. But the researcher should be cautious about extending findings beyond the people who were accessible.\nSystematic sampling requires an organized list or other sampling frame. Imagine a list of 1,000 people and a goal of selecting 100. A researcher might choose a random starting point and then select every tenth person. If the list is incomplete, or if its ordering reflects a pattern related to the study, the resulting sample may not represent the intended population well.",
+    "crumbs": [
+      "<span class='chapter-number'>7</span>  <span class='chapter-title'>Sampling and Research Populations</span>"
+    ]
+  },
+  {
+    "objectID": "chapter-07-sampling.html#the-realities-of-collecting-data",
+    "href": "chapter-07-sampling.html#the-realities-of-collecting-data",
+    "title": "7  Sampling and Research Populations",
+    "section": "7.3 The Realities of Collecting Data",
+    "text": "7.3 The Realities of Collecting Data\nSampling decisions take shape under real conditions: researchers need access to people and settings, and the information they need may come from more than one kind of data collection. The studies below give us examples to examine. As you read each paper’s methods section, look for how the researchers moved from the population they wanted to understand to the people and cases they could analyze.\n\n7.3.1 Studying a Defined Prison Population\nYoung, Meyers, and Morse’s study “What Is ‘Prison Culture?’” analyzes data from 266 incarcerated men [@youngmeyersmorse2023prison]. This gives us a chance to ask how researchers define a population within a particular setting and what access to that setting makes possible.\nAs you read, look for how the paper describes the participants and setting. What group does the study tell us about? What would we need to know before extending the findings to other prisons or incarcerated populations?\n\n\n7.3.2 Collecting Different Kinds of Data in a Women’s Prison\nYoung’s study “What Does Culture ‘Look Like’?” includes two studies in a women’s prison [@young2026culturetrust]. The first uses qualitative inquiry with 29 participants to examine what trust means in that setting. The second uses data from 198 participants to develop and examine measures of a cultural model of trust.\nThe two studies let us consider how researchers’ questions shape whom they need to reach and what information they need to collect. Look at the methods for each study: How did the researchers recruit participants? What did each study ask participants to do? What practical challenges might come with gathering qualitative and quantitative data in a prison?\n\n\n7.3.3 Studying Peer Behavior in School-Based Research\nThe peer-measurement papers by Young and colleagues offer another sampling challenge [@youngbarnesmeldrumweerman2011misperceptions; @youngrebellonbarnesweerman2015peer]. Research on peers depends on deciding who counts as a peer and which people can provide information about one another.\nAs you read these papers, look for how they define eligibility and identify the relevant peer group. Who is asked to report? Which people can be named or described? Which respondents or cases have the information needed for each analysis? The answers help show how the boundaries of a study shape the peer behavior researchers can observe.\nAcross these examples, the practical conditions of research shape who can participate, what data can be collected, and which cases can be analyzed. Sampling is not just a decision made before data collection begins. Researchers must keep track of how the study’s population and access to information shape the evidence throughout the process.",
+    "crumbs": [
+      "<span class='chapter-number'>7</span>  <span class='chapter-title'>Sampling and Research Populations</span>"
+    ]
+  },
+  {
+    "objectID": "chapter-07-sampling.html#read-the-methods-section-for-the-sampling-story",
+    "href": "chapter-07-sampling.html#read-the-methods-section-for-the-sampling-story",
+    "title": "7  Sampling and Research Populations",
+    "section": "7.4 Read the Methods Section for the Sampling Story",
+    "text": "7.4 Read the Methods Section for the Sampling Story\nA methods section is more than a description of procedures. It tells readers how a study moved from a broad research question to the cases that produced its evidence.\nAs you revisit the prison-culture and peer-measurement papers you have read, look for the sampling story:\n\nWhat population or group did the researchers want to understand?\nWhat setting, list, or data source gave them access to possible cases?\nHow did people or cases enter the study?\nWho participated, and who was included in the analysis?\nWhat limits do these choices place on the conclusions?\n\nThe goal is not to label a sample “good” or “bad” based on one feature. It is to understand what the sampling choices allow the study to show—and what they leave uncertain.",
+    "crumbs": [
+      "<span class='chapter-number'>7</span>  <span class='chapter-title'>Sampling and Research Populations</span>"
+    ]
+  },
+  {
+    "objectID": "chapter-07-sampling.html#apply-it-to-your-research-question",
+    "href": "chapter-07-sampling.html#apply-it-to-your-research-question",
+    "title": "7  Sampling and Research Populations",
+    "section": "7.5 Apply It to Your Research Question",
+    "text": "7.5 Apply It to Your Research Question\nFor your research question, identify:\n\nthe population you would ideally like to understand;\nthe people or cases you could realistically reach;\nthe source or list you could use to find them;\nhow you would select cases; and\nwhat practical obstacles could shape who ends up in your data.\n\nYour plan does not need to solve every access problem. It should make clear how the question connects to the people or cases you could study, and how that connection may shape the conclusions.",
+    "crumbs": [
+      "<span class='chapter-number'>7</span>  <span class='chapter-title'>Sampling and Research Populations</span>"
+    ]
+  },
+  {
+    "objectID": "chapter-07-sampling.html#key-takeaway",
+    "href": "chapter-07-sampling.html#key-takeaway",
+    "title": "7  Sampling and Research Populations",
+    "section": "7.6 Key Takeaway",
+    "text": "7.6 Key Takeaway\nSampling is the path from a research question to the cases that provide evidence. To understand what a study can tell us, trace that path: Who did the researchers want to study? Who could they reach? Who entered the sample? And who was included in the analysis?",
+    "crumbs": [
+      "<span class='chapter-number'>7</span>  <span class='chapter-title'>Sampling and Research Populations</span>"
+    ]
+  },
+  {
+    "objectID": "chapter-06-reliability-validity.html",
+    "href": "chapter-06-reliability-validity.html",
+    "title": "6  Reliability, Validity, and Measurement Choices",
+    "section": "",
+    "text": "6.1 The Question\nA measure can be clear and easy to use, but does it produce consistent information? And does it capture the idea researchers want to understand?\nThese questions matter because research conclusions depend on the evidence gathered. If a measure changes unpredictably, it can be hard to tell whether a pattern is real or reflects measurement error. If a measure is consistent but represents the wrong idea, it can still lead researchers to the wrong conclusion.\nIn the previous chapters, we saw how researchers operationalized concepts such as popularity, friendship, health, and camera legitimacy. Now we ask how to evaluate those measures. How do we know whether a measure is a good measure? What criteria do we use to determine whether a measure is “good”?\nWe will use the body-camera network study by Justin Ready and me [@youngready2015diffusion] and the study of sexuality, social organization, and health in a women’s prison [@kreager2024sexuality] to explore reliability, validity, and the choices researchers make when measuring concepts.",
+    "crumbs": [
+      "<span class='chapter-number'>6</span>  <span class='chapter-title'>Reliability, Validity, and Measurement Choices</span>"
+    ]
+  },
+  {
+    "objectID": "chapter-06-reliability-validity.html#the-question",
+    "href": "chapter-06-reliability-validity.html#the-question",
+    "title": "6  Reliability, Validity, and Measurement Choices",
+    "section": "",
+    "text": "NoteCentral question\n\n\n\nHow do we know whether a measure works well?",
+    "crumbs": [
+      "<span class='chapter-number'>6</span>  <span class='chapter-title'>Reliability, Validity, and Measurement Choices</span>"
+    ]
+  },
+  {
+    "objectID": "chapter-06-reliability-validity.html#what-you-will-learn",
+    "href": "chapter-06-reliability-validity.html#what-you-will-learn",
+    "title": "6  Reliability, Validity, and Measurement Choices",
+    "section": "6.2 What You Will Learn",
+    "text": "6.2 What You Will Learn\nAfter completing this chapter, you should be able to:\n\nExplain the difference between reliability and validity.\nIdentify common sources of measurement error.\nDescribe evidence researchers can use to evaluate a measure.\nExplain why a reliable measure may still fail to capture its intended concept.\nEvaluate the fit between a concept and its measure.",
+    "crumbs": [
+      "<span class='chapter-number'>6</span>  <span class='chapter-title'>Reliability, Validity, and Measurement Choices</span>"
+    ]
+  },
+  {
+    "objectID": "chapter-06-reliability-validity.html#the-roadmap-where-we-are",
+    "href": "chapter-06-reliability-validity.html#the-roadmap-where-we-are",
+    "title": "6  Reliability, Validity, and Measurement Choices",
+    "section": "6.3 The Roadmap: Where We Are",
+    "text": "6.3 The Roadmap: Where We Are\nThe roadmap shows where this chapter fits in the book. In Chapter 4, we clarified what concepts mean. In Chapter 5, we considered how researchers represent those concepts with measures. This chapter asks how well those measures work.\n\n\n\n\n\n\n\nflowchart TD\n    A[\"An observation or problem\"] --&gt; B[\"1. Research questions and&lt;br/&gt;scientific inquiry\"]\n\n    subgraph P1[\"Part I: Build the question\"]\n        direction LR\n        C[\"2. Purpose, theory, and&lt;br/&gt;units of analysis\"] --&gt; D[\"3. Relationships&lt;br/&gt;and concepts\"]\n        D --&gt; E[\"4. Conceptualization\"]\n        E --&gt; F[\"5. Operationalization&lt;br/&gt;and measurement\"]\n        F --&gt; G[\"6. Reliability, validity,&lt;br/&gt;and measurement choices\"]\n        G --&gt; H[\"7. Sampling and&lt;br/&gt;research populations\"]\n    end\n\n    subgraph P2[\"Part II: Examine the question\"]\n        direction LR\n        I[\"Study the same question&lt;br/&gt;using different methods\"]\n\n        I --&gt; J[\"8. Surveys and&lt;br/&gt;questionnaire design\"]\n        I --&gt; K[\"9. Experiments and&lt;br/&gt;causal claims\"]\n        I --&gt; L[\"10. Quasi-experiments and&lt;br/&gt;evaluation research\"]\n        I --&gt; M[\"11. Interviews and&lt;br/&gt;focus groups\"]\n        I --&gt; N[\"12. Field observation\"]\n        I --&gt; O[\"13. Administrative and&lt;br/&gt;secondary data\"]\n        I --&gt; P[\"14. Content analysis&lt;br/&gt;and coding\"]\n        I --&gt; Q[\"15. Mixed methods\"]\n\n        J --&gt; R[\"16. Compare methods&lt;br/&gt;and synthesize evidence\"]\n        K --&gt; R\n        L --&gt; R\n        M --&gt; R\n        N --&gt; R\n        O --&gt; R\n        P --&gt; R\n        Q --&gt; R\n    end\n\n    B --&gt; P1\n    P1 --&gt; P2\n    P2 --&gt; T[\"Draw conclusions and identify&lt;br/&gt;what remains uncertain\"]\n\n    classDef endpoint fill:#ffffff,stroke:#52677a,stroke-width:1.5px,color:#1b2e40;\n    classDef stage fill:#ffffff,stroke:#8292a2,stroke-width:1px,color:#1b2e40;\n    classDef step01 fill:#ffffff,stroke:#8292a2,stroke-width:1px,color:#1b2e40;\n    classDef step02 fill:#ffffff,stroke:#8292a2,stroke-width:1px,color:#1b2e40;\n    classDef step03 fill:#ffffff,stroke:#8292a2,stroke-width:1px,color:#1b2e40;\n    classDef step04 fill:#ffffff,stroke:#8292a2,stroke-width:1px,color:#1b2e40;\n    classDef step05 fill:#ffffff,stroke:#8292a2,stroke-width:1px,color:#1b2e40;\n    classDef step06 fill:#ffffff,stroke:#8292a2,stroke-width:1px,color:#1b2e40;\n    classDef step07 fill:#ffffff,stroke:#8292a2,stroke-width:1px,color:#1b2e40;\n    classDef step08 fill:#ffffff,stroke:#8292a2,stroke-width:1px,color:#1b2e40;\n    classDef step09 fill:#ffffff,stroke:#8292a2,stroke-width:1px,color:#1b2e40;\n    classDef step10 fill:#ffffff,stroke:#8292a2,stroke-width:1px,color:#1b2e40;\n    classDef step11 fill:#ffffff,stroke:#8292a2,stroke-width:1px,color:#1b2e40;\n    classDef step12 fill:#ffffff,stroke:#8292a2,stroke-width:1px,color:#1b2e40;\n    classDef step13 fill:#ffffff,stroke:#8292a2,stroke-width:1px,color:#1b2e40;\n    classDef step14 fill:#ffffff,stroke:#8292a2,stroke-width:1px,color:#1b2e40;\n    classDef step15 fill:#ffffff,stroke:#8292a2,stroke-width:1px,color:#1b2e40;\n    classDef step16 fill:#ffffff,stroke:#8292a2,stroke-width:1px,color:#1b2e40;\n\n    class A,T endpoint;\n    class B step01;\n    class C step02;\n    class D step03;\n    class E step04;\n    class F step05;\n    class G step06;\n    class H step07;\n    class J step08;\n    class K step09;\n    class L step10;\n    class M step11;\n    class N step12;\n    class O step13;\n    class P step14;\n    class Q step15;\n    class R step16;\n    class I stage;\n\n    style P1 fill:#f4f7fa,stroke:#52677a,stroke-width:1.5px,color:#1b2e40;\n    style P2 fill:#f4f7fa,stroke:#52677a,stroke-width:1.5px,color:#1b2e40;\n\n\n\n\n\n\n\nReliability and validity help researchers evaluate the evidence they have chosen to collect. These ideas also matter when deciding whether a measure developed in one setting will work in another.",
+    "crumbs": [
+      "<span class='chapter-number'>6</span>  <span class='chapter-title'>Reliability, Validity, and Measurement Choices</span>"
+    ]
+  },
+  {
+    "objectID": "chapter-06-reliability-validity.html#reliability-does-the-measure-work-consistently",
+    "href": "chapter-06-reliability-validity.html#reliability-does-the-measure-work-consistently",
+    "title": "6  Reliability, Validity, and Measurement Choices",
+    "section": "6.4 Reliability: Does the Measure Work Consistently?",
+    "text": "6.4 Reliability: Does the Measure Work Consistently?\nReliability refers to the consistency of a measure. If the same concept is measured under similar conditions, a reliable measure should produce reasonably consistent information.\nImagine a bathroom scale that shows a different weight every time a person steps on it, even when nothing has changed. The scale is unreliable. In research, inconsistency can come from unclear questions, different interpretations, inconsistent coding, or changes in how a measure is administered.\nResearchers can examine reliability in several ways:\n\nAcross items: Do questions intended to measure the same idea tend to produce similar responses?\nAcross time: Does the measure produce similar results when the same people are measured again under similar conditions?\nAcross observers: Do different researchers or observers record the same event in similar ways?\n\nThe relevant form of reliability depends on the measure. If a study combines several survey questions into one scale, researchers may examine consistency across those questions. If researchers code observations or written material, they may examine whether different coders make similar decisions.\n\n6.4.1 An Example: Camera Legitimacy\nIn the body-camera network study, officers answered three questions about support for camera use. The questions asked whether cameras should be expanded to other departments, adopted throughout the department, and whether their advantages outweighed their disadvantages. The responses were combined into a measure of camera legitimacy [@youngready2015diffusion].\nHow does reliability come into play here? Let’s examine an analogy. Imagine stepping on a bathroom scale three times in a row, without your weight changing. If it reads 150, then 163, then 148 pounds, the scale is not giving consistent readings. If the readings are close to one another, that is evidence of reliability.\nWhen we create measures and examine reliability, we try to approximate this situation of “stepping on the same scale” multiple times. A survey cannot usually repeat the exact same question three times and learn much. If I asked you “whether cameras should be expanded to other departments” three times in a row, you would probably give me the same answer (I hope). Instead, surveys often ask several related questions about the same concept. For camera legitimacy, the three questions approached officers’ support for cameras in slightly different ways. If officers who supported one statement tended to support the others too, the answers “hang together.” That pattern gives researchers evidence that the items are consistently measuring a shared attitude—much like repeated, similar readings from the scale.\nIf officers who agreed with one statement also tended to agree with the other two, their answers fit together as a group. This is called internal consistency and researchers often summarize it using Cronbach’s alpha, a statistic that shows how closely the responses to related questions tend to move together and varies from 0 to 1, where a value of 1 means that each item’s responses line up perfectly with the others.\nThe study reported Cronbach’s alpha values of .867 at the first survey and .885 at the second. These values suggest that the three responses tended to fit together fairly closely at each survey. Not all the time, but most of the time officers who agreed that cameras should be expanded to other departments also agreed that they should be adopted and that their advantages outweighted their disadvantages.\nCronbach’s alpha answers a limited question: Do responses to these items tend to move together? And that is one way of telling us whether a measure is reliable.\n\n\n\n\n\n\nTipReliability is about consistency\n\n\n\nA measure can be reliable without being valid. A scale may produce consistent results while consistently measuring an idea other than the one researchers intended.",
+    "crumbs": [
+      "<span class='chapter-number'>6</span>  <span class='chapter-title'>Reliability, Validity, and Measurement Choices</span>"
+    ]
+  },
+  {
+    "objectID": "chapter-06-reliability-validity.html#validity-does-the-measure-fit-the-concept",
+    "href": "chapter-06-reliability-validity.html#validity-does-the-measure-fit-the-concept",
+    "title": "6  Reliability, Validity, and Measurement Choices",
+    "section": "6.5 Validity: Does the Measure Fit the Concept?",
+    "text": "6.5 Validity: Does the Measure Fit the Concept?\nValidity concerns whether the evidence supports the interpretation researchers want to make from a measure. Researchers ask whether the measure represents the concept as they have defined it and whether the resulting conclusions are appropriate.\nValidity is not established by one statistic alone. Researchers build a case using several kinds of evidence, including:\n\nwhether the measure covers the important parts of the concept;\nwhether it behaves as expected in relation to other concepts;\nwhether it differs from concepts it should not represent; and\nwhether it is appropriate for the population and setting.\n\nFor example, suppose a researcher wants to measure social connection but asks only how many people someone knows. That question may capture the size of a person’s social circle. It may not capture whether those relationships are close, supportive, or meaningful. The measure might be consistent while representing only one part of social connection.\n\n6.5.1 An Example: Friendship and Social Status\nIn the women’s-prison study, participants nominated people they “get along with most” and separately nominated residents they viewed as “most powerful and influential.” These measures were related to social relationships, but they represented different concepts: peer acceptance and social status [@kreager2024sexuality].\nKeeping them separate helps the researchers make clearer claims. A person could be liked by many peers without being viewed as powerful. Another person could be influential without having many close or positive relationships. Combining the two measures into one general score would obscure that difference.\nValidity also depends on the meaning a study assigns to a concept. In the previous chapters, we used popularity as an example. If popularity means being well liked, friendship nominations may fit that definition. If popularity means having status or influence, friendship nominations may not capture the intended idea as directly. Researchers need to align the measure with the concept and explain their reasoning.",
+    "crumbs": [
+      "<span class='chapter-number'>6</span>  <span class='chapter-title'>Reliability, Validity, and Measurement Choices</span>"
+    ]
+  },
+  {
+    "objectID": "chapter-06-reliability-validity.html#measurement-error-when-the-recorded-information-misses",
+    "href": "chapter-06-reliability-validity.html#measurement-error-when-the-recorded-information-misses",
+    "title": "6  Reliability, Validity, and Measurement Choices",
+    "section": "6.6 Measurement Error: When the Recorded Information Misses",
+    "text": "6.6 Measurement Error: When the Recorded Information Misses\nMeasurement error is the difference between the information a measure records and the information researchers intended to capture. Error may be random, making results less consistent, or systematic, pushing results in a particular direction.\nCommon sources include:\n\nUnclear wording: People interpret a question differently.\nRecall problems: People have difficulty remembering past events or behavior.\nSocial desirability: People report what seems acceptable rather than what happened.\nObserver differences: Researchers apply coding rules differently.\nIncomplete records: Administrative data may omit events or record them inconsistently.\nMismatch with context: A measure developed for one population or setting may not fit another.\n\nConsider a question asking whether an officer “supports body cameras.” One officer might interpret support as believing cameras improve accountability. Another might think it means supporting mandatory activation in every encounter. If the question does not make its meaning clear, answers may vary for reasons unrelated to the intended concept.\nResearchers can reduce some measurement error by defining concepts carefully, writing clear questions, training observers, establishing coding rules, and checking whether measures work as intended in the study population.",
+    "crumbs": [
+      "<span class='chapter-number'>6</span>  <span class='chapter-title'>Reliability, Validity, and Measurement Choices</span>"
+    ]
+  },
+  {
+    "objectID": "chapter-06-reliability-validity.html#reliability-and-validity-work-together",
+    "href": "chapter-06-reliability-validity.html#reliability-and-validity-work-together",
+    "title": "6  Reliability, Validity, and Measurement Choices",
+    "section": "6.7 Reliability and Validity Work Together",
+    "text": "6.7 Reliability and Validity Work Together\nReliability and validity are connected, but they are not interchangeable.\n\n\n\n\n\n\n\n\nMeasure\nReliable?\nValid for the intended concept?\n\n\n\n\nA scale produces similar results, and its items represent the concept well\nLikely\nLikely\n\n\nA scale produces similar results, but its items capture only a different concept\nLikely\nNot necessarily\n\n\nDifferent observers apply a coding rule inconsistently\nUnclear\nDifficult to establish\n\n\nA measure captures the concept in theory, but responses vary unpredictably\nNot reliably\nDifficult to establish\n\n\n\nReliability is generally necessary for strong validity evidence: if a measure behaves inconsistently, it is hard to interpret what it captures. But consistency alone is not enough. Researchers need evidence that the measure fits the concept and the conclusions they want to draw.\n\n\n\n\n\n\nImportantAsk both questions\n\n\n\nReliability: Is the measure consistent?\nValidity: Does the measure support the interpretation we want to make?",
+    "crumbs": [
+      "<span class='chapter-number'>6</span>  <span class='chapter-title'>Reliability, Validity, and Measurement Choices</span>"
+    ]
+  },
+  {
+    "objectID": "chapter-06-reliability-validity.html#choosing-a-measure-involves-tradeoffs",
+    "href": "chapter-06-reliability-validity.html#choosing-a-measure-involves-tradeoffs",
+    "title": "6  Reliability, Validity, and Measurement Choices",
+    "section": "6.8 Choosing a Measure Involves Tradeoffs",
+    "text": "6.8 Choosing a Measure Involves Tradeoffs\nResearchers often choose among several possible measures. A detailed measure may capture more of a concept but take more time to complete. A brief question may be easier to use but leave out important dimensions. Self-reports can capture people’s experiences and perceptions, while records can document events collected for another purpose. Each source has strengths and limitations.\nThe women’s-prison study illustrates this variety. Friendship and power or influence were measured through peer nominations. Mental health was represented with seven items adapted from a depression scale, while perceived health change was measured with a separate question comparing current health with health before the current prison stay [@kreager2024sexuality].\nThese measures provide different kinds of information. A mental health scale and a single question about perceived health change should not be treated as interchangeable measures of “health.” Each supports a different interpretation.\nThe best measure depends on the research question, the study’s definition of the concept, the population, and the kind of evidence researchers can reasonably collect. Chapter 7 will take up questions about populations and samples; later chapters will examine how particular methods shape the information researchers gather.",
+    "crumbs": [
+      "<span class='chapter-number'>6</span>  <span class='chapter-title'>Reliability, Validity, and Measurement Choices</span>"
+    ]
+  },
+  {
+    "objectID": "chapter-06-reliability-validity.html#check-your-understanding",
+    "href": "chapter-06-reliability-validity.html#check-your-understanding",
+    "title": "6  Reliability, Validity, and Measurement Choices",
+    "section": "6.9 Check Your Understanding",
+    "text": "6.9 Check Your Understanding\nFor each example, decide whether the main concern is reliability, validity, or both.\n\nTwo observers watch the same interaction but record different levels of aggression.\nA survey scale consistently measures how much respondents trust the police, but researchers describe it as a measure of police fairness.\nA question asks people how many times they were arrested in the past ten years, and many respondents cannot remember accurately.\nA scale includes several questions about camera support, but none asks about whether officers consider the policy fair.\n\n\n\n\n\n\n\nNoteCheck your answers\n\n\n\n\n\n\nReliability. The observers are not recording the same event consistently. The coding rules may need clarification or additional training.\nValidity. The measure may consistently capture trust, but that does not establish that it measures fairness.\nReliability and validity may both be affected. Inaccurate recall can produce inconsistent responses and make the measure a poor record of actual arrests.\nValidity. The items may consistently measure support for cameras, but they may not cover the intended concept of perceived fairness.",
+    "crumbs": [
+      "<span class='chapter-number'>6</span>  <span class='chapter-title'>Reliability, Validity, and Measurement Choices</span>"
+    ]
+  },
+  {
+    "objectID": "chapter-06-reliability-validity.html#test-your-knowledge-evaluate-a-measure",
+    "href": "chapter-06-reliability-validity.html#test-your-knowledge-evaluate-a-measure",
+    "title": "6  Reliability, Validity, and Measurement Choices",
+    "section": "6.10 Test Your Knowledge: Evaluate a Measure",
+    "text": "6.10 Test Your Knowledge: Evaluate a Measure\n\n6.10.1 The Scenario\nA researcher wants to measure whether students feel safe on campus. The researcher asks one question: “How many crimes occurred on campus last month?”\n\n\n6.10.2 Your Task\n\nWhat concept is the researcher trying to measure?\nWhat information does the question actually collect?\nCould the measure be reliable?\nDoes it directly capture students’ feelings of safety? Explain.\nWhat additional measure might help the researcher understand students’ perceived safety?\n\n\n\n\n\n\n\nNoteReview the answers\n\n\n\n\n\nThe researcher wants to measure perceived safety, but the question collects information about the number of crimes. The crime count could be recorded consistently and still fail to capture students’ feelings of safety. A question asking students how safe they feel in specific campus locations could provide more direct evidence about perceived safety.",
+    "crumbs": [
+      "<span class='chapter-number'>6</span>  <span class='chapter-title'>Reliability, Validity, and Measurement Choices</span>"
+    ]
+  },
+  {
+    "objectID": "chapter-06-reliability-validity.html#data-investigation-evaluate-a-published-measure",
+    "href": "chapter-06-reliability-validity.html#data-investigation-evaluate-a-published-measure",
+    "title": "6  Reliability, Validity, and Measurement Choices",
+    "section": "6.11 Data Investigation: Evaluate a Published Measure",
+    "text": "6.11 Data Investigation: Evaluate a Published Measure\nChoose a measure from a published study or public data source.\n\nWhat concept is the measure intended to represent?\nWhat information does the measure use?\nWhat evidence suggests that it is reliable?\nWhat evidence suggests that it is valid for the study’s purpose?\nWhat might the measure miss or record inaccurately?\nWould the measure fit a different population or setting? Why or why not?",
+    "crumbs": [
+      "<span class='chapter-number'>6</span>  <span class='chapter-title'>Reliability, Validity, and Measurement Choices</span>"
+    ]
+  },
+  {
+    "objectID": "chapter-06-reliability-validity.html#project-connection-assess-your-measure",
+    "href": "chapter-06-reliability-validity.html#project-connection-assess-your-measure",
+    "title": "6  Reliability, Validity, and Measurement Choices",
+    "section": "6.12 Project Connection: Assess Your Measure",
+    "text": "6.12 Project Connection: Assess Your Measure\nReturn to the concept and measure you developed in Chapter 5.\n\nWhat could make your measure inconsistent?\nWhat evidence would suggest that it represents your concept well?\nWhat important part of the concept might it miss?\nWould the measure work in the population and setting you have in mind?\nWhat is one change that could improve the measure?\n\nYou do not need to solve every measurement problem at this stage. The goal is to identify where your evidence is strong and where it may be limited.",
+    "crumbs": [
+      "<span class='chapter-number'>6</span>  <span class='chapter-title'>Reliability, Validity, and Measurement Choices</span>"
+    ]
+  },
+  {
+    "objectID": "chapter-06-reliability-validity.html#looking-ahead",
+    "href": "chapter-06-reliability-validity.html#looking-ahead",
+    "title": "6  Reliability, Validity, and Measurement Choices",
+    "section": "6.13 Looking Ahead",
+    "text": "6.13 Looking Ahead\nWe have considered whether measures are consistent and whether they fit the concepts they are intended to represent. The next chapter turns to sampling and research populations: deciding which people, events, or other cases a study will examine and what conclusions the evidence can support.",
+    "crumbs": [
+      "<span class='chapter-number'>6</span>  <span class='chapter-title'>Reliability, Validity, and Measurement Choices</span>"
+    ]
+  },
+  {
+    "objectID": "chapter-06-reliability-validity.html#chapter-summary",
+    "href": "chapter-06-reliability-validity.html#chapter-summary",
+    "title": "6  Reliability, Validity, and Measurement Choices",
+    "section": "6.14 Chapter Summary",
+    "text": "6.14 Chapter Summary\n\nReliability concerns the consistency of a measure.\nValidity concerns whether a measure supports the interpretation researchers want to make.\nA measure can be reliable without being valid for the intended concept.\nMeasurement error can result from unclear wording, recall problems, social desirability, inconsistent coding, incomplete records, or a poor fit with the setting.\nResearchers may choose among multiple measures, each with its own strengths and limitations.\nThe camera-network and women’s-prison studies show how researchers use different measures for attitudes, relationships, social status, and health.\nChapter 7 will examine populations, samples, and the scope of research conclusions.",
+    "crumbs": [
+      "<span class='chapter-number'>6</span>  <span class='chapter-title'>Reliability, Validity, and Measurement Choices</span>"
+    ]
+  },
+  {
+    "objectID": "chapter-06-reliability-validity.html#key-terms",
+    "href": "chapter-06-reliability-validity.html#key-terms",
+    "title": "6  Reliability, Validity, and Measurement Choices",
+    "section": "6.15 Key Terms",
+    "text": "6.15 Key Terms\n\nMeasurement error: The difference between what a measure records and the information researchers intended to capture.\nReliability: The consistency of a measure.\nValidity: The degree to which evidence supports the interpretation of a measure for a particular purpose.",
+    "crumbs": [
+      "<span class='chapter-number'>6</span>  <span class='chapter-title'>Reliability, Validity, and Measurement Choices</span>"
+    ]
+  },
+  {
+    "objectID": "chapter-07-sampling.html#chapter-summary",
+    "href": "chapter-07-sampling.html#chapter-summary",
+    "title": "7  Sampling and Research Populations",
+    "section": "7.4 Chapter Summary",
+    "text": "7.4 Chapter Summary\n\nSampling connects a research question to the people, events, or records that provide evidence.\nA target population, accessible population, sampling frame, sample, and analytic sample can refer to different groups.\nA census, convenience sample, and systematic sample are different ways of selecting or approaching cases.\nAccess, participation, and the availability of usable information shape who appears in the final data.\nReaders can evaluate a study’s scope by tracing how researchers moved from the intended population to the analyzed cases.",
+    "crumbs": [
+      "<span class='chapter-number'>7</span>  <span class='chapter-title'>Sampling and Research Populations</span>"
+    ]
+  },
+  {
+    "objectID": "chapter-07-sampling.html#key-terms",
+    "href": "chapter-07-sampling.html#key-terms",
+    "title": "7  Sampling and Research Populations",
+    "section": "7.5 Key Terms",
+    "text": "7.5 Key Terms\n\nTarget population: The larger group researchers want to understand.\nAccessible population: The part of the target population researchers can realistically reach.\nSampling frame: The list, roster, or source used to identify possible cases.\nSample: The people or cases selected for a study.\nAnalytic sample: The cases included in a particular analysis.\nCensus: An attempt to include every member of a defined population.\nConvenience sampling: Selecting cases that are readily available.\nSystematic sampling: Selecting cases at regular intervals from an organized list, typically using a random starting point.",
+    "crumbs": [
+      "<span class='chapter-number'>7</span>  <span class='chapter-title'>Sampling and Research Populations</span>"
+    ]
+  },
+  {
+    "objectID": "chapter-08-surveys.html",
+    "href": "chapter-08-surveys.html",
+    "title": "8  Survey Research and Questionnaire Design",
+    "section": "",
+    "text": "8.1 The Question\nSurveys seem simple: ask people questions, record their answers, and look for patterns. But a survey response is not a direct window into someone’s beliefs or experiences. People interpret questions, remember events, decide what they are willing to report, and choose among the response options researchers provide.\nThe wording and structure of a questionnaire affect what researchers learn. A question about whether someone trusts the police, for example, may mean something different to different respondents. A question about what a person’s friends do asks the respondent to report on other people. Understanding survey research means paying attention to both the questions and the people answering them.",
+    "crumbs": [
+      "<span class='chapter-number'>8</span>  <span class='chapter-title'>Survey Research and Questionnaire Design</span>"
+    ]
+  },
+  {
+    "objectID": "chapter-08-surveys.html#the-question",
+    "href": "chapter-08-surveys.html#the-question",
+    "title": "8  Survey Research and Questionnaire Design",
+    "section": "",
+    "text": "NoteCentral question\n\n\n\nHow do we ask people questions so their answers provide useful evidence?",
+    "crumbs": [
+      "<span class='chapter-number'>8</span>  <span class='chapter-title'>Survey Research and Questionnaire Design</span>"
+    ]
+  },
+  {
+    "objectID": "chapter-08-surveys.html#what-you-will-learn",
+    "href": "chapter-08-surveys.html#what-you-will-learn",
+    "title": "8  Survey Research and Questionnaire Design",
+    "section": "8.2 What You Will Learn",
+    "text": "8.2 What You Will Learn\nAfter completing this chapter, you should be able to:\n\nExplain the difference between survey research and a questionnaire.\nIdentify common problems in survey questions and response options.\nExplain how question wording, order, and format can shape responses.\nDistinguish what respondents report about themselves from what they report about others.\nEvaluate how questionnaire choices affect the evidence a study produces.\nDraft survey questions that fit a research concept and target population.",
+    "crumbs": [
+      "<span class='chapter-number'>8</span>  <span class='chapter-title'>Survey Research and Questionnaire Design</span>"
+    ]
+  },
+  {
+    "objectID": "chapter-08-surveys.html#the-roadmap-where-we-are",
+    "href": "chapter-08-surveys.html#the-roadmap-where-we-are",
+    "title": "8  Survey Research and Questionnaire Design",
+    "section": "8.3 The Roadmap: Where We Are",
+    "text": "8.3 The Roadmap: Where We Are\nChapter 7 considered who a study includes. This chapter turns to how researchers ask people for information. The question, population, and sampling plan still matter, but now we focus on the wording and structure of the questions people answer.\n\n\n\n\n\n\n\n%%{init: {\"themeVariables\": {\"fontSize\": \"20px\"}}}%%\nflowchart TD\n    A[\"An observation or problem\"] --&gt; B[\"1. Research questions and&lt;br/&gt;scientific inquiry\"]\n\n    subgraph P1[\"Part I: Build the question\"]\n        direction LR\n        C[\"2. Purpose, theory, and&lt;br/&gt;units of analysis\"] --&gt; D[\"3. Relationships&lt;br/&gt;and concepts\"]\n        D --&gt; E[\"4. Conceptualization\"]\n        E --&gt; F[\"5. Operationalization&lt;br/&gt;and measurement\"]\n        F --&gt; G[\"6. Reliability, validity,&lt;br/&gt;and measurement choices\"]\n        G --&gt; H[\"7. Sampling and&lt;br/&gt;research populations\"]\n    end\n\n    subgraph P2[\"Part II: Examine the question\"]\n        direction LR\n        J[\"8. Survey research&lt;br/&gt;and questionnaires\"] ~~~\n        K[\"9. Experiments&lt;br/&gt;and causal claims\"] ~~~\n        L[\"10. Quasi-experiments&lt;br/&gt;and evaluation\"] ~~~\n        M[\"11. Interviews and&lt;br/&gt;focus groups\"] ~~~\n        N[\"12. Field observation\"] ~~~\n        O[\"13. Administrative&lt;br/&gt;and secondary data\"] ~~~\n        P[\"14. Content analysis&lt;br/&gt;and coding\"] ~~~\n        Q[\"15. Mixed methods\"]\n    end\n\n    B --&gt; P1\n    P1 --&gt; P2\n    P2 --&gt; T[\"Draw conclusions and identify&lt;br/&gt;what remains uncertain\"]\n\n    classDef endpoint fill:#ffffff,stroke:#52677a,stroke-width:1.5px,color:#1b2e40;\n    classDef stage fill:#ffffff,stroke:#8292a2,stroke-width:1px,color:#1b2e40;\n    classDef step01 fill:#ffffff,stroke:#8292a2,stroke-width:1px,color:#1b2e40;\n    classDef step02 fill:#ffffff,stroke:#8292a2,stroke-width:1px,color:#1b2e40;\n    classDef step03 fill:#ffffff,stroke:#8292a2,stroke-width:1px,color:#1b2e40;\n    classDef step04 fill:#ffffff,stroke:#8292a2,stroke-width:1px,color:#1b2e40;\n    classDef step05 fill:#ffffff,stroke:#8292a2,stroke-width:1px,color:#1b2e40;\n    classDef step06 fill:#ffffff,stroke:#8292a2,stroke-width:1px,color:#1b2e40;\n    classDef step07 fill:#ffffff,stroke:#8292a2,stroke-width:1px,color:#1b2e40;\n    classDef step08 fill:#ffffff,stroke:#8292a2,stroke-width:1px,color:#1b2e40;\n    classDef step09 fill:#ffffff,stroke:#8292a2,stroke-width:1px,color:#1b2e40;\n    classDef step10 fill:#ffffff,stroke:#8292a2,stroke-width:1px,color:#1b2e40;\n    classDef step11 fill:#ffffff,stroke:#8292a2,stroke-width:1px,color:#1b2e40;\n    classDef step12 fill:#ffffff,stroke:#8292a2,stroke-width:1px,color:#1b2e40;\n    classDef step13 fill:#ffffff,stroke:#8292a2,stroke-width:1px,color:#1b2e40;\n    classDef step14 fill:#ffffff,stroke:#8292a2,stroke-width:1px,color:#1b2e40;\n    classDef step15 fill:#ffffff,stroke:#8292a2,stroke-width:1px,color:#1b2e40;\n\n    class A,T endpoint;\n    class B step01;\n    class C step02;\n    class D step03;\n    class E step04;\n    class F step05;\n    class G step06;\n    class H step07;\n    class J step08;\n    class K step09;\n    class L step10;\n    class M step11;\n    class N step12;\n    class O step13;\n    class P step14;\n    class Q step15;\n\n    style P1 fill:#f4f7fa,stroke:#52677a,stroke-width:1.5px,color:#1b2e40;\n    style P2 fill:#f4f7fa,stroke:#52677a,stroke-width:1.5px,color:#1b2e40;",
+    "crumbs": [
+      "<span class='chapter-number'>8</span>  <span class='chapter-title'>Survey Research and Questionnaire Design</span>"
+    ]
+  },
+  {
+    "objectID": "chapter-08-surveys.html#surveys-and-questionnaires",
+    "href": "chapter-08-surveys.html#surveys-and-questionnaires",
+    "title": "8  Survey Research and Questionnaire Design",
+    "section": "8.4 Surveys and Questionnaires",
+    "text": "8.4 Surveys and Questionnaires\nSurvey research is a way of collecting information from people by asking them questions in a structured way. A questionnaire is a set of questions used to collect that information. Surveys can be completed on paper or online, or administered by an interviewer. A questionnaire may also be part of a longer interview.\nSurveys are useful for studying experiences, attitudes, beliefs, and self-reported behavior. Researchers can ask many people the same questions and compare their responses. But the answers reflect what respondents understood and chose to report. A survey asking whether someone feels safe measures reported feelings of safety; it does not directly measure every risk that person faces.\nIt also matters who is answering and who the answer is about:\n\nThe respondent is the person answering the question.\nThe referent is the person, group, event, or situation the answer concerns.\n\nIf respondents answer questions about their own experiences, they are both the respondent and the referent. If they report what their friends do, they are respondents reporting about other people. That difference affects what the answer can tell us.",
+    "crumbs": [
+      "<span class='chapter-number'>8</span>  <span class='chapter-title'>Survey Research and Questionnaire Design</span>"
+    ]
+  },
+  {
+    "objectID": "chapter-08-surveys.html#from-a-concept-to-a-survey-question",
+    "href": "chapter-08-surveys.html#from-a-concept-to-a-survey-question",
+    "title": "8  Survey Research and Questionnaire Design",
+    "section": "8.5 From a Concept to a Survey Question",
+    "text": "8.5 From a Concept to a Survey Question\nA well-written question starts with a clear idea of what researchers want to know. Before writing an item, ask:\n\nWhat concept or behavior am I trying to learn about?\nWho is in the best position to answer?\nWhat time period or situation should the question cover?\nWhat answer choices would let respondents answer accurately?\n\nConsider the question: “Do you trust the police and believe they treat people fairly?” This asks about two related but distinct ideas. A respondent might trust the police while having concerns about fairness, or vice versa. Combining them makes it difficult to interpret a “yes” or “no.”\nA clearer questionnaire would ask about each idea separately:\n\n\n\n\n\n\n\n\nLess clear question\nWhat makes it difficult?\nA clearer approach\n\n\n\n\n“Do you trust the police and believe they treat people fairly?”\nCombines trust and fairness in one question\nAsk one question about trust and a separate question about fair treatment\n\n\n“How often do your friends get into trouble?”\n“Friends” and “get into trouble” can mean different things; no time period is specified\nDefine which friends and what behavior, then specify a time period\n\n\n“Don’t you agree that cameras make police encounters safer?”\nEncourages agreement and assumes cameras improve safety\nAsk neutrally whether cameras make encounters safer, less safe, or have no effect\n\n\n\nClear wording does not guarantee that every respondent will interpret a question in exactly the same way. It does help reduce avoidable confusion and makes responses easier to interpret.",
+    "crumbs": [
+      "<span class='chapter-number'>8</span>  <span class='chapter-title'>Survey Research and Questionnaire Design</span>"
+    ]
+  },
+  {
+    "objectID": "chapter-08-surveys.html#choosing-response-options",
+    "href": "chapter-08-surveys.html#choosing-response-options",
+    "title": "8  Survey Research and Questionnaire Design",
+    "section": "8.6 Choosing Response Options",
+    "text": "8.6 Choosing Response Options\nFor a closed-ended question, researchers provide a set of possible answers. Those options should fit the question and give respondents a reasonable way to describe their answer.\n\n\n\n\n\n\n\n\n\nQuestion format\nWhat respondents do\nUseful when…\nA consideration\n\n\n\n\nOpen-ended\nAnswer in their own words\nResearchers want respondents to explain an experience or provide answers the researcher may not anticipate\nResponses take more time to answer and analyze\n\n\nClosed-ended\nSelect from provided options\nResearchers want answers that are easier to compare across many respondents\nThe options may not include the respondent’s actual answer\n\n\n\nResponse categories should be clear and should not overlap. For example, if a question asks how many times something happened, options such as “1–3 times” and “3–5 times” overlap at three. Respondents should not have to guess which option to choose.\nResearchers also need to decide whether respondents should be able to answer “I don’t know,” “not applicable,” or “prefer not to answer.” These options are useful when they reflect real possibilities. They should not be added automatically: the best choices depend on what the question asks and what respondents are likely to know.\nWhen researchers use agreement scales, the response options should be easy to understand and balanced. A scale might range from “strongly disagree” to “strongly agree,” with clearly labeled choices between them. The question itself still matters: agreement with a vague or double-barreled statement will remain difficult to interpret.",
+    "crumbs": [
+      "<span class='chapter-number'>8</span>  <span class='chapter-title'>Survey Research and Questionnaire Design</span>"
+    ]
+  },
+  {
+    "objectID": "chapter-08-surveys.html#question-order-and-survey-format",
+    "href": "chapter-08-surveys.html#question-order-and-survey-format",
+    "title": "8  Survey Research and Questionnaire Design",
+    "section": "8.7 Question Order and Survey Format",
+    "text": "8.7 Question Order and Survey Format\nQuestions do not appear in isolation. Earlier questions can shape how respondents understand later ones. A series of questions about negative experiences, for example, may influence how a respondent answers a later, more general question about trust.\nResearchers should consider whether the questionnaire:\n\nbegins with clear, relevant questions;\ngroups related questions together;\ngives needed instructions before respondents answer;\nplaces sensitive or difficult questions where they make sense; and\nis short enough for respondents to complete carefully.\n\nThe way a survey is administered can matter too. Respondents may answer sensitive questions differently when speaking with an interviewer than when completing a private questionnaire. An interviewer can clarify instructions, but the interviewer’s presence may affect what people are willing to report. Each format has practical strengths and limitations.",
+    "crumbs": [
+      "<span class='chapter-number'>8</span>  <span class='chapter-title'>Survey Research and Questionnaire Design</span>"
+    ]
+  },
+  {
+    "objectID": "chapter-08-surveys.html#learning-from-existing-studies",
+    "href": "chapter-08-surveys.html#learning-from-existing-studies",
+    "title": "8  Survey Research and Questionnaire Design",
+    "section": "8.8 Learning from Existing Studies",
+    "text": "8.8 Learning from Existing Studies\nThe papers discussed in Chapter 7 show how questionnaire choices shape the evidence researchers collect.\n\n8.8.1 Asking about a Shared Culture\nYoung, Meyers, and Morse’s study of prison culture uses structured responses to examine beliefs about cultural domains among incarcerated men [@youngmeyersmorse2023prison]. As you read the paper, look at the questions and response options. What do respondents have to understand in order to answer? What kinds of shared beliefs can the researchers examine through those responses?\n\n\n8.8.2 Developing Questions About Trust\nYoung’s study of trust in a women’s prison uses two stages [@young2026culturetrust]. In the first, qualitative inquiry with 29 participants identifies themes about what trust means in that setting. The second study uses data from 198 participants to develop and examine quantitative measures of a cultural model of trust.\nThis sequence shows how listening to people describe a concept can help researchers decide what to ask in a later questionnaire. As you read, consider: What did the first study help researchers learn? How might that knowledge have shaped the questions and measures used in the second study?\n\n\n8.8.3 Asking about Peer Behavior\nThe peer-measurement studies compare different ways of learning about peer delinquency [@youngbarnesmeldrumweerman2011misperceptions; @youngrebellonbarnesweerman2015peer]. A survey question asking respondents what their peers do captures respondents’ reports or perceptions. It does not automatically tell us what those peers actually did.\nAs you read these papers, pay attention to who answers each question and whose behavior the answer describes. What does each source of information allow the researchers to measure? How might the wording of a question—or the respondent’s knowledge of their peers—shape the answer?\nAcross these examples, questionnaire design involves choices about concepts, wording, respondents, referents, response options, and setting. Those choices affect what the answers mean and what conclusions researchers can draw from them.",
+    "crumbs": [
+      "<span class='chapter-number'>8</span>  <span class='chapter-title'>Survey Research and Questionnaire Design</span>"
+    ]
+  },
+  {
+    "objectID": "chapter-08-surveys.html#check-your-understanding",
+    "href": "chapter-08-surveys.html#check-your-understanding",
+    "title": "8  Survey Research and Questionnaire Design",
+    "section": "8.9 Check Your Understanding",
+    "text": "8.9 Check Your Understanding\nFor each question, identify the main design problem: double-barreled wording, vague wording, missing time frame, or leading wording.\n\n“Do you trust the police and think they are fair?”\n“How often do you get into trouble?”\n“How many times have you been stopped by police?”\n\n“Don’t you agree that body cameras improve police behavior?”\n\n\n\n\n\n\n\nNoteCheck your answers\n\n\n\n\n\n\nDouble-barreled wording: It asks about trust and fairness at the same time.\nVague wording: “Get into trouble” can mean different things to different people.\nMissing time frame: Respondents need to know whether to report events from the past month, year, or entire life.\nLeading wording: “Don’t you agree” encourages agreement and the question assumes cameras improve behavior.",
+    "crumbs": [
+      "<span class='chapter-number'>8</span>  <span class='chapter-title'>Survey Research and Questionnaire Design</span>"
+    ]
+  },
+  {
+    "objectID": "chapter-08-surveys.html#test-your-knowledge-improve-a-questionnaire",
+    "href": "chapter-08-surveys.html#test-your-knowledge-improve-a-questionnaire",
+    "title": "8  Survey Research and Questionnaire Design",
+    "section": "8.10 Test Your Knowledge: Improve a Questionnaire",
+    "text": "8.10 Test Your Knowledge: Improve a Questionnaire\n\n8.10.1 The Scenario\nA researcher wants to learn whether students feel safe walking across campus at night. The questionnaire includes this item:\n\n“Don’t you agree that students feel safe walking across campus at night because security is good?”\n\n\n\n8.10.2 Your Task\n\nWhat concept is the researcher trying to learn about?\nWhat parts of the question might influence or confuse respondents?\nWho is the respondent, and who is the question about?\nRewrite the item so it asks about one idea in neutral language.\nWhat response options would you provide?\n\n\n\n\n\n\n\nNoteReview the answers\n\n\n\n\n\nThe researcher wants to learn about students’ perceived safety. The original item is leading, assumes that security is good, and asks students to answer about students generally rather than clearly asking about their own experience. A clearer item might be: “How safe do you feel walking across campus at night?” Response options could range from “very unsafe” to “very safe,” with a “not sure” option if appropriate.",
+    "crumbs": [
+      "<span class='chapter-number'>8</span>  <span class='chapter-title'>Survey Research and Questionnaire Design</span>"
+    ]
+  },
+  {
+    "objectID": "chapter-08-surveys.html#data-investigation-examine-a-questionnaire",
+    "href": "chapter-08-surveys.html#data-investigation-examine-a-questionnaire",
+    "title": "8  Survey Research and Questionnaire Design",
+    "section": "8.11 Data Investigation: Examine a Questionnaire",
+    "text": "8.11 Data Investigation: Examine a Questionnaire\nChoose one of the studies discussed in this chapter. Find a question, item, or description of how information was collected.\n\nWhat concept or behavior was the question intended to capture?\nWho answered it?\nWho or what was the answer about?\nWas the wording clear and specific?\nWhat response options or data source did the researchers use?\nWhat might the question or format miss?",
+    "crumbs": [
+      "<span class='chapter-number'>8</span>  <span class='chapter-title'>Survey Research and Questionnaire Design</span>"
+    ]
+  },
+  {
+    "objectID": "chapter-08-surveys.html#project-connection-draft-survey-items",
+    "href": "chapter-08-surveys.html#project-connection-draft-survey-items",
+    "title": "8  Survey Research and Questionnaire Design",
+    "section": "8.12 Project Connection: Draft Survey Items",
+    "text": "8.12 Project Connection: Draft Survey Items\nReturn to your Methods Portfolio question. Draft three to five survey items that could provide evidence relevant to it.\nFor each item, identify:\n\nthe concept or behavior it addresses;\nwho should answer;\nwho or what the answer is about;\nany time period or situation the respondent should consider; and\nthe response options you would provide.\n\nThen review each question for unclear wording, multiple ideas, leading language, and response options that overlap or leave out likely answers.",
+    "crumbs": [
+      "<span class='chapter-number'>8</span>  <span class='chapter-title'>Survey Research and Questionnaire Design</span>"
+    ]
+  },
+  {
+    "objectID": "chapter-08-surveys.html#looking-ahead",
+    "href": "chapter-08-surveys.html#looking-ahead",
+    "title": "8  Survey Research and Questionnaire Design",
+    "section": "8.13 Looking Ahead",
+    "text": "8.13 Looking Ahead\nSurveys gather information by asking people questions. The next chapter examines a different way to investigate a question: experiments, where researchers manipulate a condition and compare outcomes.",
+    "crumbs": [
+      "<span class='chapter-number'>8</span>  <span class='chapter-title'>Survey Research and Questionnaire Design</span>"
+    ]
+  },
+  {
+    "objectID": "chapter-08-surveys.html#chapter-summary",
+    "href": "chapter-08-surveys.html#chapter-summary",
+    "title": "8  Survey Research and Questionnaire Design",
+    "section": "8.14 Chapter Summary",
+    "text": "8.14 Chapter Summary\n\nSurvey research collects structured information by asking people questions; a questionnaire is one instrument for doing so.\nSurvey responses reflect what respondents understood and chose to report.\nResearchers should identify the concept, respondent, referent, and time period before writing a question.\nDouble-barreled, vague, and leading questions can make answers difficult to interpret.\nResponse options, question order, and survey format shape the information researchers collect.\nComparing survey reports with other data sources can clarify what a response does—and does not—tell us.",
+    "crumbs": [
+      "<span class='chapter-number'>8</span>  <span class='chapter-title'>Survey Research and Questionnaire Design</span>"
+    ]
+  },
+  {
+    "objectID": "chapter-08-surveys.html#key-terms",
+    "href": "chapter-08-surveys.html#key-terms",
+    "title": "8  Survey Research and Questionnaire Design",
+    "section": "8.15 Key Terms",
+    "text": "8.15 Key Terms\n\nQuestionnaire: A set of questions used to collect information from respondents.\nReferent: The person, group, event, or situation a response is about.\nRespondent: The person who answers a survey question.\nSurvey research: A method of collecting structured information from people by asking questions.",
+    "crumbs": [
+      "<span class='chapter-number'>8</span>  <span class='chapter-title'>Survey Research and Questionnaire Design</span>"
     ]
   }
 ]
