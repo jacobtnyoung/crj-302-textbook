@@ -1,0 +1,221 @@
+# Operationalization and Measurement
+
+## The Question
+
+::: {.callout-note title="Central question"}
+**How can researchers observe an idea like popularity?**
+:::
+
+In the previous chapter, we asked what it means to be popular. 
+Does popularity mean being liked, having status, or attracting attention? 
+Once researchers settle on the meaning that fits their question, they face a new challenge: what evidence could represent that idea?
+
+This is the work of **operationalization**. 
+Researchers decide how to connect an abstract concept to observable information. 
+The choices matter because different indicators can represent different parts of the same concept.
+
+We can see this in three of the studies we have been discussing. 
+Young’s study examines popularity trajectories among adolescents with different patterns of violence [@young2014rolemagnets]. 
+The women’s-prison study examines concepts including sexual identity, friendship, influence, and health [@kreager2024sexuality]. 
+The body-camera network study examines officers’ views of camera legitimacy, camera use, and shared work experiences [@youngready2015diffusion].
+
+In all of these studies, the researchers followed the sequence of concept development, conceptualization, and operationalization.
+Here, we want to focus on how operationalization works in the research process.
+
+## What You Will Learn
+
+After completing this chapter, you should be able to:
+
+1. Explain what operationalization means.
+2. Identify the connection between a concept, an indicator, and an observed measure.
+3. Describe how researchers represent concepts using different sources of information.
+4. Explain why different measures of a concept may lead to different findings.
+5. Develop a preliminary operationalization for a concept in your research question.
+
+## The Roadmap: Where We Are
+
+In this chapter, we move from defining concepts to deciding how to represent them with evidence.
+
+::: {.chapter-05}
+
+{{< include /_roadmap.qmd >}}
+
+:::
+
+Chapter 4 focused on what concepts mean. 
+This chapter focuses on how researchers turn those concepts into observable information. 
+Chapter 6 will examine how to evaluate measurement quality, including reliability and validity.
+
+## From a Concept to a Measure
+
+As we have seen, a concept is an idea researchers want to understand and that idea is made precise through the process of conceptualization. 
+A **measure** is the specific information used to represent that idea and is developed through operationalization.
+
+For example, if the concept is popularity, and it has been conceptualized as having many friends, then a researcher might use the number of peer friendship nominations a person receives to operationalize the concept. 
+That count is a *measure* of popularity.
+It does not capture every possible meaning of popularity, but it provides evidence that researchers can examine. 
+
+A simple way to map the decisions is:
+
+| Research decision | Example |
+|:--|:--|
+| Concept | Popularity |
+| Operational definition | Popularity is a person’s position in their peer network |
+| Measure | Number of peer friendship nominations received |
+
+The operational definition explains what the concept means for the study. The measure specifies what information will represent it.
+
+::: {.callout-important title="A measure represents a concept"}
+A measure is evidence about a concept, not the concept itself. 
+Researchers should explain why the measure fits the meaning they intend to study.
+:::
+
+## Three Studies, Three Measurement Strategies
+
+The studies we have discussed use different kinds of information to represent their concepts. 
+Comparing them helps show that operationalization involves choices, not a single formula.
+
+| Study | Concept | How the study measured it |
+|:--|:--|:--|
+| **Young (2014)** | Popularity | Peer-network information represented adolescents’ popularity across time. |
+| **Kreager et al. (2024)** | Friendship and social influence | Women nominated peers they got along with and peers they viewed as powerful or influential. Researchers counted nominations received. |
+| **Young and Ready (2015)** | Camera legitimacy | Officers answered three survey items about support for camera use; researchers averaged the responses into a legitimacy measure. |
+
+In the women’s-prison study, asking “Who do you get along with most?” measured friendship ties. 
+Asking “Unit residents you feel are the most powerful and influential?” measured a related but different concept: social status. 
+Women could nominate as many peers as they wished, and researchers counted the nominations each person received [@kreager2024sexuality].
+
+The study measured other concepts in other ways. 
+Sexual minority status was based on women’s responses about whom they were sexually attracted to. 
+Mental health was measured using seven items from a depression scale, while perceived health change came from a separate question asking women to compare their health with the period before their current prison stay [@kreager2024sexuality].
+
+The body-camera study used a different strategy. 
+Officers answered three survey questions about whether cameras should be expanded, adopted throughout the department, and whether their advantages outweighed their disadvantages. 
+Each response used a four-point agreement scale. 
+The researchers averaged the three responses to create a measure of camera legitimacy [@youngready2015diffusion].
+
+The researchers also used field contact forms to record whether a camera was activated during an encounter. 
+Those forms helped identify incidents shared by multiple officers and construct a network linking officers who worked together on the same incidents [@youngready2015diffusion].
+
+These examples show how a single study can use surveys, peer nominations, and incident reports to measure different concepts. 
+
+## One Concept Can Have More Than One Measure
+
+Researchers may use more than one measure for a concept, especially when the concept has multiple dimensions. 
+They may also compare measures to see whether they tell a similar story.
+
+In the women’s-prison study, **friendship** and **power or influence** were measured separately. 
+Both involve relationships among women, but they answer different questions. 
+Friendship nominations indicated whom respondents got along with, while power or influence nominations indicated whom respondents saw as powerful and influential. 
+Treating these as interchangeable would erase an important distinction.
+
+The body-camera study also separated officers’ views from their behavior. 
+The legitimacy scale measured officers’ attitudes toward camera use. 
+Camera activation records showed whether the device was turned on during an incident. 
+These measures may be related, but they are not the same: supporting a technology does not guarantee that someone uses it in every situation.
+
+Researchers need to decide whether their question calls for one measure, several measures, or measures of different dimensions. 
+The goal is to make the relationship between the concept and the evidence clear.
+
+::: {.callout-tip title="Ask what the measure can tell you"}
+For each measure, ask:
+
+- What information does it capture?
+- What part of the concept might it miss?
+- Does it represent the concept as the study defined it?
+:::
+
+## Measurement Choices Shape the Evidence
+
+Suppose two researchers want to study popularity. 
+One counts the number of friendship nominations a student receives. 
+Another asks students to name the most influential people in their school. Both collect information about peer standing, but they measure different ideas: being liked and being influential.
+
+If the researchers reach different conclusions, that difference may reflect the concepts and measures they chose. The results do not automatically show that one study is wrong. They may show that the studies asked different questions.
+
+This is why researchers should describe their measures clearly. Readers need to know what questions were asked, what records were used, how responses were coded, and how individual pieces of information were combined. Those details help readers understand what the evidence supports.
+
+## Check Your Understanding
+
+For each example, identify the concept and the measure.
+
+1. A researcher measures fear of crime by asking residents how safe they feel walking alone at night.
+2. A researcher measures friendship by counting how many classmates nominate each student as someone they spend time with.
+3. A researcher measures camera legitimacy by averaging officers’ responses to three questions about camera use.
+4. A researcher measures camera activation using field reports that record whether the camera was turned on during an encounter.
+
+::: {.callout-note collapse="true" title="Check your answers"}
+1. **Concept:** Fear of crime or perceived safety. **Measure:** Residents’ reported feelings of safety while walking alone at night.
+2. **Concept:** Friendship or social connection, as defined by the study. **Measure:** The number of classmates nominating each student.
+3. **Concept:** Camera legitimacy. **Measure:** The average of officers’ responses to the three survey questions.
+4. **Concept:** Camera use or activation. **Measure:** The field report’s record of whether the camera was turned on during the encounter.
+:::
+
+## Test Your Knowledge: Choose a Measure
+
+### The Scenario
+
+A researcher wants to study whether people feel connected to their neighbors.
+
+### Your Task
+
+Consider these possible measures:
+
+- how many neighbors a person knows by name;
+- how often the person talks with neighbors;
+- whether the person believes neighbors would help in an emergency; and
+- how many neighbors the person identifies as friends.
+
+1. What concept is the researcher trying to understand?
+2. What does each possible measure capture?
+3. Which measure or combination of measures best fits the idea of feeling connected?
+4. What part of the concept might your choice leave out?
+5. How could the researcher explain the connection between the concept and the selected measure?
+
+::: {.callout-note collapse="true" title="Review the answers"}
+The concept is connection to neighbors. Knowing names, talking, expecting help, and identifying friends each capture a different aspect of connection. There is no single required answer. The researcher should choose measures that fit the study’s definition and explain what those measures represent.
+:::
+
+## Data Investigation: Trace a Measure
+
+Choose a measure from a published study, report, or public data source.
+
+1. Identify the concept the measure is intended to represent.
+2. Describe the specific information used.
+3. Explain how the information became a measure, such as a count, category, or scale.
+4. What does the measure capture?
+5. What might it leave out?
+
+## Project Connection: Operationalize One Concept
+
+Return to your research question and the concept definition you developed in Chapter 4. Choose one concept to operationalize.
+
+1. Restate what the concept means in your study.
+2. Identify one or more ways you could measure it.
+3. Name the source of that information, such as a survey response, interview, observation, or record.
+4. Explain how you would turn the information into a measure.
+5. Identify one aspect of the concept your measure might not capture.
+
+You are developing a preliminary plan. Chapter 6 will help you evaluate how well a measure represents its concept and how consistently it works.
+
+## Looking Ahead
+
+Operationalization connects concepts to observable evidence. But a measure can be consistent without representing the concept well, or it can be relevant in theory but difficult to apply consistently. Chapter 6 focuses on reliability, validity, and measurement choices.
+
+## Chapter Summary
+
+- **Operationalization** is the process of deciding how to represent a concept with observable information.
+- A **measure** is the specific information used to represent a concept.
+- Different measures can represent different dimensions or meanings of the same broad concept.
+- Researchers may draw on surveys, peer nominations, incident reports, administrative records, and other sources.
+- Clear descriptions of measures help readers understand what the evidence can and cannot show.
+- The studies of popularity, women’s-prison social organization, and camera legitimacy illustrate different ways to connect concepts with data.
+- Chapter 6 will examine reliability, validity, and how to evaluate measurement choices.
+
+## Key Terms
+
+- **Concept:** An idea that researchers want to understand.
+- **Measure:** Specific information used to represent a concept.
+- **Operational definition:** A study-specific explanation of how a concept will be represented with observable information.
+- **Operationalization:** The process of connecting a concept to a measure.
+- **Scale:** A measure that combines responses to multiple related items.

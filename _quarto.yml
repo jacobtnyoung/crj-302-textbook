@@ -16,6 +16,8 @@ book:
     - chapter-02-purpose-theory-units.qmd
     - chapter-03-relationships.qmd
     - chapter-04-conceptualization.qmd
+    - chapter-05-operationalization.qmd
+    - chapter-06-reliability-validity.qmd
     - references.qmd
 
 format:

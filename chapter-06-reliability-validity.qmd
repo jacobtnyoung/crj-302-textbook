@@ -1,0 +1,257 @@
+# Reliability, Validity, and Measurement Choices
+
+## The Question
+
+::: {.callout-note title="Central question"}
+**How do we know whether a measure works well?**
+:::
+
+A measure can be clear and easy to use, but does it produce consistent information? 
+And does it capture the idea researchers want to understand?
+
+These questions matter because research conclusions depend on the evidence gathered. 
+If a measure changes unpredictably, it can be hard to tell whether a pattern is real or reflects measurement error. 
+If a measure is consistent but represents the wrong idea, it can still lead researchers to the wrong conclusion.
+
+In the previous chapters, we saw how researchers operationalized concepts such as popularity, friendship, health, and camera legitimacy. 
+Now we ask how to evaluate those measures. 
+How do we know whether a measure is a good measure?
+What criteria do we use to determine whether a measure is "good"?
+
+We will use the body-camera network study by Justin Ready and me [@youngready2015diffusion] and the study of sexuality, social organization, and health in a women’s prison [@kreager2024sexuality] to explore **reliability**, **validity**, and the choices researchers make when measuring concepts.
+
+## What You Will Learn
+
+After completing this chapter, you should be able to:
+
+1. Explain the difference between reliability and validity.
+2. Identify common sources of measurement error.
+3. Describe evidence researchers can use to evaluate a measure.
+4. Explain why a reliable measure may still fail to capture its intended concept.
+5. Evaluate the fit between a concept and its measure.
+
+## The Roadmap: Where We Are
+
+The roadmap shows where this chapter fits in the book. 
+In Chapter 4, we clarified what concepts mean. 
+In Chapter 5, we considered how researchers represent those concepts with measures. 
+This chapter asks how well those measures work.
+
+::: {.chapter-06}
+
+{{< include /_roadmap.qmd >}}
+
+:::
+
+Reliability and validity help researchers evaluate the evidence they have chosen to collect. 
+These ideas also matter when deciding whether a measure developed in one setting will work in another.
+
+## Reliability: Does the Measure Work Consistently?
+
+**Reliability** refers to the consistency of a measure. 
+If the same concept is measured under similar conditions, a reliable measure should produce reasonably consistent information.
+
+Imagine a bathroom scale that shows a different weight every time a person steps on it, even when nothing has changed. 
+The scale is *un*reliable. 
+In research, inconsistency can come from unclear questions, different interpretations, inconsistent coding, or changes in how a measure is administered.
+
+Researchers can examine reliability in several ways:
+
+- Across items: Do questions intended to measure the same idea tend to produce similar responses?
+- Across time: Does the measure produce similar results when the same people are measured again under similar conditions?
+- Across observers: Do different researchers or observers record the same event in similar ways?
+
+The relevant form of reliability depends on the measure. 
+If a study combines several survey questions into one scale, researchers may examine consistency across those questions. 
+If researchers code observations or written material, they may examine whether different coders make similar decisions. 
+
+### An Example: Camera Legitimacy
+
+In the body-camera network study, officers answered three questions about support for camera use. 
+The questions asked whether cameras should be expanded to other departments, adopted throughout the department, and whether their advantages outweighed their disadvantages. 
+The responses were combined into a measure of camera legitimacy [@youngready2015diffusion].
+
+How does reliability come into play here? 
+Let's examine an analogy.
+Imagine stepping on a bathroom scale three times in a row, without your weight changing. 
+If it reads 150, then 163, then 148 pounds, the scale is not giving consistent readings. 
+If the readings are close to one another, that is evidence of reliability.
+
+When we create measures and examine reliability, we try to approximate this situation of "stepping on the same scale" multiple times. 
+A survey cannot usually repeat the exact same question three times and learn much. 
+If I asked you "whether cameras should be expanded to other departments" three times in a row, you would probably give me the same answer (I hope).
+Instead, surveys often ask several related questions about the same concept. 
+For camera legitimacy, the three questions approached officers’ support for cameras in slightly different ways. 
+If officers who supported one statement tended to support the others too, the answers “hang together.” 
+That pattern gives researchers evidence that the items are consistently measuring a shared attitude—much like repeated, similar readings from the scale.
+
+If officers who agreed with one statement also tended to agree with the other two, their answers fit together as a group. 
+This is called **internal consistency** and researchers often summarize it using **Cronbach’s alpha**, a statistic that shows how closely the responses to related questions tend to move together and varies from 0 to 1, where a value of 1 means that each item’s responses line up perfectly with the others.
+
+The study reported Cronbach’s alpha values of .867 at the first survey and .885 at the second. 
+These values suggest that the three responses tended to fit together fairly closely at each survey. 
+Not all the time, but most of the time officers who agreed that cameras should be expanded to other departments also agreed that they should be adopted and that their advantages outweighted their disadvantages. 
+
+Cronbach’s alpha answers a limited question: Do responses to these items tend to *move* together? 
+And that is one way of telling us whether a measure is reliable.
+
+::: {.callout-tip title="Reliability is about consistency"}
+A measure can be reliable without being valid. A scale may produce consistent results while consistently measuring an idea other than the one researchers intended.
+:::
+
+## Validity: Does the Measure Fit the Concept?
+
+**Validity** concerns whether the evidence supports the interpretation researchers want to make from a measure. 
+Researchers ask whether the measure represents the concept as they have defined it and whether the resulting conclusions are appropriate.
+
+Validity is not established by one statistic alone. 
+Researchers build a case using several kinds of evidence, including:
+
+- whether the measure covers the important parts of the concept;
+- whether it behaves as expected in relation to other concepts;
+- whether it differs from concepts it should not represent; and
+- whether it is appropriate for the population and setting.
+
+For example, suppose a researcher wants to measure *social connection* but asks only how many people someone knows. 
+That question may capture the size of a person’s social circle. 
+It may not capture whether those relationships are close, supportive, or meaningful. 
+The measure might be consistent while representing only one part of social connection.
+
+### An Example: Friendship and Social Status
+
+In the women’s-prison study, participants nominated people they “get along with most” and separately nominated residents they viewed as “most powerful and influential.” 
+These measures were related to social relationships, but they represented different concepts: peer acceptance and social status [@kreager2024sexuality].
+
+Keeping them separate helps the researchers make clearer claims. 
+A person could be liked by many peers without being viewed as powerful. 
+Another person could be influential without having many close or positive relationships. 
+Combining the two measures into one general score would obscure that difference.
+
+Validity also depends on the meaning a study assigns to a concept. 
+In the previous chapters, we used popularity as an example. 
+If popularity means being well liked, friendship nominations may fit that definition. 
+If popularity means having status or influence, friendship nominations may not capture the intended idea as directly. 
+Researchers need to align the measure with the concept and explain their reasoning.
+
+## Measurement Error: When the Recorded Information Misses
+
+**Measurement error** is the difference between the information a measure records and the information researchers intended to capture. Error may be random, making results less consistent, or systematic, pushing results in a particular direction.
+
+Common sources include:
+
+- Unclear wording: People interpret a question differently.
+- Recall problems: People have difficulty remembering past events or behavior.
+- Social desirability: People report what seems acceptable rather than what happened.
+- Observer differences: Researchers apply coding rules differently.
+- Incomplete records: Administrative data may omit events or record them inconsistently.
+- Mismatch with context: A measure developed for one population or setting may not fit another.
+
+Consider a question asking whether an officer “supports body cameras.” One officer might interpret support as believing cameras improve accountability. Another might think it means supporting mandatory activation in every encounter. If the question does not make its meaning clear, answers may vary for reasons unrelated to the intended concept.
+
+Researchers can reduce some measurement error by defining concepts carefully, writing clear questions, training observers, establishing coding rules, and checking whether measures work as intended in the study population.
+
+## Reliability and Validity Work Together
+
+Reliability and validity are connected, but they are not interchangeable.
+
+| Measure | Reliable? | Valid for the intended concept? |
+|:--|:--|:--|
+| A scale produces similar results, and its items represent the concept well | Likely | Likely |
+| A scale produces similar results, but its items capture only a different concept | Likely | Not necessarily |
+| Different observers apply a coding rule inconsistently | Unclear | Difficult to establish |
+| A measure captures the concept in theory, but responses vary unpredictably | Not reliably | Difficult to establish |
+
+Reliability is generally necessary for strong validity evidence: if a measure behaves inconsistently, it is hard to interpret what it captures. But consistency alone is not enough. Researchers need evidence that the measure fits the concept and the conclusions they want to draw.
+
+::: {.callout-important title="Ask both questions"}
+**Reliability:** Is the measure consistent?
+
+**Validity:** Does the measure support the interpretation we want to make?
+:::
+
+## Choosing a Measure Involves Tradeoffs
+
+Researchers often choose among several possible measures. A detailed measure may capture more of a concept but take more time to complete. A brief question may be easier to use but leave out important dimensions. Self-reports can capture people’s experiences and perceptions, while records can document events collected for another purpose. Each source has strengths and limitations.
+
+The women’s-prison study illustrates this variety. Friendship and power or influence were measured through peer nominations. Mental health was represented with seven items adapted from a depression scale, while perceived health change was measured with a separate question comparing current health with health before the current prison stay [@kreager2024sexuality].
+
+These measures provide different kinds of information. A mental health scale and a single question about perceived health change should not be treated as interchangeable measures of “health.” Each supports a different interpretation.
+
+The best measure depends on the research question, the study’s definition of the concept, the population, and the kind of evidence researchers can reasonably collect. Chapter 7 will take up questions about populations and samples; later chapters will examine how particular methods shape the information researchers gather.
+
+## Check Your Understanding
+
+For each example, decide whether the main concern is reliability, validity, or both.
+
+1. Two observers watch the same interaction but record different levels of aggression.
+2. A survey scale consistently measures how much respondents trust the police, but researchers describe it as a measure of police fairness.
+3. A question asks people how many times they were arrested in the past ten years, and many respondents cannot remember accurately.
+4. A scale includes several questions about camera support, but none asks about whether officers consider the policy fair.
+
+::: {.callout-note collapse="true" title="Check your answers"}
+1. **Reliability.** The observers are not recording the same event consistently. The coding rules may need clarification or additional training.
+2. **Validity.** The measure may consistently capture trust, but that does not establish that it measures fairness.
+3. **Reliability and validity may both be affected.** Inaccurate recall can produce inconsistent responses and make the measure a poor record of actual arrests.
+4. **Validity.** The items may consistently measure support for cameras, but they may not cover the intended concept of perceived fairness.
+:::
+
+## Test Your Knowledge: Evaluate a Measure
+
+### The Scenario
+
+A researcher wants to measure whether students feel safe on campus. The researcher asks one question: “How many crimes occurred on campus last month?”
+
+### Your Task
+
+1. What concept is the researcher trying to measure?
+2. What information does the question actually collect?
+3. Could the measure be reliable?
+4. Does it directly capture students’ feelings of safety? Explain.
+5. What additional measure might help the researcher understand students’ perceived safety?
+
+::: {.callout-note collapse="true" title="Review the answers"}
+The researcher wants to measure perceived safety, but the question collects information about the number of crimes. The crime count could be recorded consistently and still fail to capture students’ feelings of safety. A question asking students how safe they feel in specific campus locations could provide more direct evidence about perceived safety.
+:::
+
+## Data Investigation: Evaluate a Published Measure
+
+Choose a measure from a published study or public data source.
+
+1. What concept is the measure intended to represent?
+2. What information does the measure use?
+3. What evidence suggests that it is reliable?
+4. What evidence suggests that it is valid for the study’s purpose?
+5. What might the measure miss or record inaccurately?
+6. Would the measure fit a different population or setting? Why or why not?
+
+## Project Connection: Assess Your Measure
+
+Return to the concept and measure you developed in Chapter 5.
+
+1. What could make your measure inconsistent?
+2. What evidence would suggest that it represents your concept well?
+3. What important part of the concept might it miss?
+4. Would the measure work in the population and setting you have in mind?
+5. What is one change that could improve the measure?
+
+You do not need to solve every measurement problem at this stage. The goal is to identify where your evidence is strong and where it may be limited.
+
+## Looking Ahead
+
+We have considered whether measures are consistent and whether they fit the concepts they are intended to represent. The next chapter turns to **sampling and research populations**: deciding which people, events, or other cases a study will examine and what conclusions the evidence can support.
+
+## Chapter Summary
+
+- **Reliability** concerns the consistency of a measure.
+- **Validity** concerns whether a measure supports the interpretation researchers want to make.
+- A measure can be reliable without being valid for the intended concept.
+- Measurement error can result from unclear wording, recall problems, social desirability, inconsistent coding, incomplete records, or a poor fit with the setting.
+- Researchers may choose among multiple measures, each with its own strengths and limitations.
+- The camera-network and women’s-prison studies show how researchers use different measures for attitudes, relationships, social status, and health.
+- Chapter 7 will examine populations, samples, and the scope of research conclusions.
+
+## Key Terms
+
+- **Measurement error:** The difference between what a measure records and the information researchers intended to capture.
+- **Reliability:** The consistency of a measure.
+- **Validity:** The degree to which evidence supports the interpretation of a measure for a particular purpose.

@@ -668,5 +668,175 @@
     "crumbs": [
       "<span class='chapter-number'>4</span>  <span class='chapter-title'>Conceptualization</span>"
     ]
+  },
+  {
+    "objectID": "chapter-05-operationalization.html",
+    "href": "chapter-05-operationalization.html",
+    "title": "5  Operationalization and Measurement",
+    "section": "",
+    "text": "5.1 The Question\nIn the previous chapter, we asked what it means to be popular. Does popularity mean being liked, having status, or attracting attention? Once researchers settle on the meaning that fits their question, they face a new challenge: what evidence could represent that idea?\nThis is the work of operationalization. Researchers decide how to connect an abstract concept to observable information. The choices matter because different indicators can represent different parts of the same concept.\nWe can see this in three of the studies we have been discussing. Young’s study examines popularity trajectories among adolescents with different patterns of violence [@young2014rolemagnets]. The women’s-prison study examines concepts including sexual identity, friendship, influence, and health [@kreager2024sexuality]. The body-camera network study examines officers’ views of camera legitimacy, camera use, and shared work experiences [@youngready2015diffusion].\nIn all of these studies, the researchers followed the sequence of concept development, conceptualization, and operationalization. Here, we want to focus on how operationalization works in the research process.",
+    "crumbs": [
+      "<span class='chapter-number'>5</span>  <span class='chapter-title'>Operationalization and Measurement</span>"
+    ]
+  },
+  {
+    "objectID": "chapter-05-operationalization.html#the-question",
+    "href": "chapter-05-operationalization.html#the-question",
+    "title": "5  Operationalization and Measurement",
+    "section": "",
+    "text": "NoteCentral question\n\n\n\nHow can researchers observe an idea like popularity?",
+    "crumbs": [
+      "<span class='chapter-number'>5</span>  <span class='chapter-title'>Operationalization and Measurement</span>"
+    ]
+  },
+  {
+    "objectID": "chapter-05-operationalization.html#what-you-will-learn",
+    "href": "chapter-05-operationalization.html#what-you-will-learn",
+    "title": "5  Operationalization and Measurement",
+    "section": "5.2 What You Will Learn",
+    "text": "5.2 What You Will Learn\nAfter completing this chapter, you should be able to:\n\nExplain what operationalization means.\nIdentify the connection between a concept, an indicator, and an observed measure.\nDescribe how researchers represent concepts using different sources of information.\nExplain why different measures of a concept may lead to different findings.\nDevelop a preliminary operationalization for a concept in your research question.",
+    "crumbs": [
+      "<span class='chapter-number'>5</span>  <span class='chapter-title'>Operationalization and Measurement</span>"
+    ]
+  },
+  {
+    "objectID": "chapter-05-operationalization.html#the-roadmap-where-we-are",
+    "href": "chapter-05-operationalization.html#the-roadmap-where-we-are",
+    "title": "5  Operationalization and Measurement",
+    "section": "5.3 The Roadmap: Where We Are",
+    "text": "5.3 The Roadmap: Where We Are\nIn this chapter, we move from defining concepts to deciding how to represent them with evidence.\n\n\n\n\n\n\n\nflowchart TD\n    A[\"An observation or problem\"] --&gt; B[\"A researchable question\"]\n\n    subgraph P1[\"Part I: Build the question\"]\n        direction LR\n        C[\"Purpose and theory\"] --&gt; D[\"Relationships and concepts\"]\n        D --&gt; E[\"Define concepts\"]\n        E --&gt; F[\"Operationalize and measure concepts\"]\n        F --&gt; G[\"Reliability, validity, population, and sample\"]\n    end\n\n    subgraph P2[\"Part II: Investigate the question\"]\n        direction LR\n        H[\"Study the same question using different methods&lt;br/&gt;Surveys, experiments, interviews, observation,&lt;br/&gt;administrative and network data, content analysis, and more\"]\n        H --&gt; I[\"Compare the evidence each method produces\"]\n    end\n\n    B --&gt; P1\n    P1 --&gt; P2\n    P2 --&gt; J[\"Draw conclusions and identify what remains uncertain\"]\n\n    classDef endpoint fill:#ffffff,stroke:#52677a,stroke-width:1.5px,color:#1b2e40;\n    classDef stage fill:#ffffff,stroke:#8292a2,stroke-width:1px,color:#1b2e40;\n\n    class A,B,J endpoint;\n    class C,D,E,F,G,H,I stage;\n    class C purpose_theory;\n    class D relationships_concepts;\n    class E conceptualization;\n    class F operationalization;\n\n    style P1 fill:#f4f7fa,stroke:#52677a,stroke-width:1.5px,color:#1b2e40;\n    style P2 fill:#f4f7fa,stroke:#52677a,stroke-width:1.5px,color:#1b2e40;\n\n\n\n\n\n\n\nChapter 4 focused on what concepts mean. This chapter focuses on how researchers turn those concepts into observable information. Chapter 6 will examine how to evaluate measurement quality, including reliability and validity.",
+    "crumbs": [
+      "<span class='chapter-number'>5</span>  <span class='chapter-title'>Operationalization and Measurement</span>"
+    ]
+  },
+  {
+    "objectID": "chapter-05-operationalization.html#from-a-concept-to-an-indicator",
+    "href": "chapter-05-operationalization.html#from-a-concept-to-an-indicator",
+    "title": "5  Operationalization and Measurement",
+    "section": "5.4 From a Concept to an Indicator",
+    "text": "5.4 From a Concept to an Indicator\nA concept is an idea researchers want to understand. An indicator is something observable that provides information about that concept. The measure is the specific way the indicator is recorded or summarized.\nFor example, if the concept is popularity, possible indicators could include:\n\nhow many peers nominate a person as a friend;\nhow many peers identify the person as influential; or\nhow the person rates their own popularity.\n\nEach indicator provides different information. A person may receive many friendship nominations without being viewed as influential. Someone may believe they are popular even if peers do not nominate them often. Researchers must choose an indicator that fits the concept as they defined it and the question they are asking.\nA simple way to map the decisions is:\n\n\n\n\n\n\n\nResearch decision\nExample\n\n\n\n\nConcept\nPopularity\n\n\nOperational definition\nPopularity is a person’s position in their peer network\n\n\nIndicator\nThe number of peer friendship nominations received\n\n\nObserved measure\nA count of nominations received by each person\n\n\n\nThe operational definition explains what the concept means for the study. The indicator specifies what information will stand in for it. The observed measure is the value recorded for each person or case.\n\n\n\n\n\n\nImportantA measure represents a concept\n\n\n\nA measure is evidence about a concept, not the concept itself. Researchers should explain why the indicator fits the meaning they intend to study.",
+    "crumbs": [
+      "<span class='chapter-number'>5</span>  <span class='chapter-title'>Operationalization and Measurement</span>"
+    ]
+  },
+  {
+    "objectID": "chapter-05-operationalization.html#three-studies-three-measurement-strategies",
+    "href": "chapter-05-operationalization.html#three-studies-three-measurement-strategies",
+    "title": "5  Operationalization and Measurement",
+    "section": "5.5 Three Studies, Three Measurement Strategies",
+    "text": "5.5 Three Studies, Three Measurement Strategies\nThe studies we have discussed use different kinds of information to represent their concepts. Comparing them helps show that operationalization involves choices, not a single formula.\n\n\n\n\n\n\n\n\nStudy\nConcept\nHow the study measured it\n\n\n\n\nYoung (2014)\nPopularity\nPeer-network information represented adolescents’ popularity across time.\n\n\nKreager et al. (2024)\nFriendship and social influence\nWomen nominated peers they got along with and peers they viewed as powerful or influential. Researchers counted nominations received.\n\n\nYoung and Ready (2015)\nCamera legitimacy\nOfficers answered three survey items about support for camera use; researchers averaged the responses into a legitimacy measure.\n\n\n\nIn the women’s-prison study, asking “Who do you get along with most?” measured friendship ties. Asking “Unit residents you feel are the most powerful and influential?” measured a related but different concept: social status. Women could nominate as many peers as they wished, and researchers counted the nominations each person received [@kreager2024sexuality].\nThe study measured other concepts in other ways. Sexual minority status was based on women’s responses about whom they were sexually attracted to. Mental health was measured using seven items from a depression scale, while perceived health change came from a separate question asking women to compare their health with the period before their current prison stay [@kreager2024sexuality].\nThe body-camera study used a different strategy. Officers answered three survey questions about whether cameras should be expanded, adopted throughout the department, and whether their advantages outweighed their disadvantages. Each response used a four-point agreement scale. The researchers averaged the three responses to create a measure of camera legitimacy [@youngready2015diffusion].\nThe researchers also used field contact forms to record whether a camera was activated during an encounter. Those forms helped identify incidents shared by multiple officers and construct a network linking officers who worked together on the same incidents [@youngready2015diffusion].\nThese examples show how a single study can use surveys, peer nominations, and incident reports to measure different concepts. They also show why measures must be understood in context: a count of friendship nominations tells us something different from a survey scale or an incident record.",
+    "crumbs": [
+      "<span class='chapter-number'>5</span>  <span class='chapter-title'>Operationalization and Measurement</span>"
+    ]
+  },
+  {
+    "objectID": "chapter-05-operationalization.html#one-concept-can-have-more-than-one-measure",
+    "href": "chapter-05-operationalization.html#one-concept-can-have-more-than-one-measure",
+    "title": "5  Operationalization and Measurement",
+    "section": "5.6 One Concept Can Have More Than One Measure",
+    "text": "5.6 One Concept Can Have More Than One Measure\nResearchers may use more than one measure for a concept, especially when the concept has multiple dimensions. They may also compare measures to see whether they tell a similar story.\nIn the women’s-prison study, friendship and power or influence were measured separately. Both involve relationships among women, but they answer different questions. Friendship nominations indicated whom respondents got along with; power or influence nominations indicated whom respondents saw as powerful and influential. Treating these as interchangeable would erase an important distinction.\nThe body-camera study also separated officers’ views from their behavior. The legitimacy scale measured officers’ attitudes toward camera use. Camera activation records showed whether the device was turned on during an incident. These measures may be related, but they are not the same: supporting a technology does not guarantee that someone uses it in every situation.\nResearchers need to decide whether their question calls for one measure, several measures, or measures of different dimensions. The goal is to make the relationship between the concept and the evidence clear.\n\n\n\n\n\n\nTipAsk what the measure can tell you\n\n\n\nFor each measure, ask:\n\nWhat information does it capture?\nWhat part of the concept might it miss?\nDoes it represent the concept as the study defined it?",
+    "crumbs": [
+      "<span class='chapter-number'>5</span>  <span class='chapter-title'>Operationalization and Measurement</span>"
+    ]
+  },
+  {
+    "objectID": "chapter-05-operationalization.html#measurement-choices-shape-the-evidence",
+    "href": "chapter-05-operationalization.html#measurement-choices-shape-the-evidence",
+    "title": "5  Operationalization and Measurement",
+    "section": "5.7 Measurement Choices Shape the Evidence",
+    "text": "5.7 Measurement Choices Shape the Evidence\nSuppose two researchers want to study popularity. One counts the number of friendship nominations a student receives. Another asks students to name the most influential people in their school. Both collect information about peer standing, but they measure different ideas: being liked and being influential.\nIf the researchers reach different conclusions, that difference may reflect the concepts and measures they chose. The results do not automatically show that one study is wrong. They may show that the studies asked different questions.\nThis is why researchers should describe their measures clearly. Readers need to know what questions were asked, what records were used, how responses were coded, and how individual pieces of information were combined. Those details help readers understand what the evidence supports.",
+    "crumbs": [
+      "<span class='chapter-number'>5</span>  <span class='chapter-title'>Operationalization and Measurement</span>"
+    ]
+  },
+  {
+    "objectID": "chapter-05-operationalization.html#check-your-understanding",
+    "href": "chapter-05-operationalization.html#check-your-understanding",
+    "title": "5  Operationalization and Measurement",
+    "section": "5.8 Check Your Understanding",
+    "text": "5.8 Check Your Understanding\nFor each example, identify the concept and the measure.\n\nA researcher measures fear of crime by asking residents how safe they feel walking alone at night.\nA researcher measures friendship by counting how many classmates nominate each student as someone they spend time with.\nA researcher measures camera legitimacy by averaging officers’ responses to three questions about camera use.\nA researcher measures camera activation using field reports that record whether the camera was turned on during an encounter.\n\n\n\n\n\n\n\nNoteCheck your answers\n\n\n\n\n\n\nConcept: Fear of crime or perceived safety. Measure: Residents’ reported feelings of safety while walking alone at night.\nConcept: Friendship or social connection, as defined by the study. Measure: The number of classmates nominating each student.\nConcept: Camera legitimacy. Measure: The average of officers’ responses to the three survey questions.\nConcept: Camera use or activation. Measure: The field report’s record of whether the camera was turned on during the encounter.",
+    "crumbs": [
+      "<span class='chapter-number'>5</span>  <span class='chapter-title'>Operationalization and Measurement</span>"
+    ]
+  },
+  {
+    "objectID": "chapter-05-operationalization.html#test-your-knowledge-choose-an-indicator",
+    "href": "chapter-05-operationalization.html#test-your-knowledge-choose-an-indicator",
+    "title": "5  Operationalization and Measurement",
+    "section": "5.9 Test Your Knowledge: Choose an Indicator",
+    "text": "5.9 Test Your Knowledge: Choose an Indicator\n\n5.9.1 The Scenario\nA researcher wants to study whether people feel connected to their neighbors.\n\n\n5.9.2 Your Task\nConsider these possible indicators:\n\nhow many neighbors a person knows by name;\nhow often the person talks with neighbors;\nwhether the person believes neighbors would help in an emergency;\nhow many neighbors the person identifies as friends.\n\n\nWhich concept is the researcher trying to understand?\nWhat does each indicator capture?\nWhich indicator or combination of indicators best fits the idea of feeling connected?\nWhat part of the concept might your choice leave out?\nHow could the researcher explain the connection between the concept and the selected indicator?\n\n\n\n\n\n\n\nNoteReview the answers\n\n\n\n\n\nThe concept is connection to neighbors. Knowing names, talking, expecting help, and identifying friends each capture a different aspect of connection. There is no single required answer. The researcher should choose indicators that fit the study’s definition and explain what those indicators represent.",
+    "crumbs": [
+      "<span class='chapter-number'>5</span>  <span class='chapter-title'>Operationalization and Measurement</span>"
+    ]
+  },
+  {
+    "objectID": "chapter-05-operationalization.html#data-investigation-trace-a-measure",
+    "href": "chapter-05-operationalization.html#data-investigation-trace-a-measure",
+    "title": "5  Operationalization and Measurement",
+    "section": "5.10 Data Investigation: Trace a Measure",
+    "text": "5.10 Data Investigation: Trace a Measure\nChoose a measure from a published study, report, or public data source.\n\nIdentify the concept the measure is intended to represent.\nDescribe the specific information used.\nExplain how the information became a measure, such as a count, category, or scale.\nWhat does the measure capture?\nWhat might it leave out?",
+    "crumbs": [
+      "<span class='chapter-number'>5</span>  <span class='chapter-title'>Operationalization and Measurement</span>"
+    ]
+  },
+  {
+    "objectID": "chapter-05-operationalization.html#project-connection-operationalize-one-concept",
+    "href": "chapter-05-operationalization.html#project-connection-operationalize-one-concept",
+    "title": "5  Operationalization and Measurement",
+    "section": "5.11 Project Connection: Operationalize One Concept",
+    "text": "5.11 Project Connection: Operationalize One Concept\nReturn to your research question and the concept definition you developed in Chapter 4. Choose one concept to operationalize.\n\nRestate what the concept means in your study.\nIdentify one or more ways you could measure it.\nName the source of that information, such as a survey response, interview, observation, record, or network nomination.\nExplain how you would turn the information into a measure.\nIdentify one aspect of the concept your measure might not capture.\n\nYou are developing a preliminary plan. Chapter 6 will help you evaluate how well a measure represents its concept and how consistently it works.",
+    "crumbs": [
+      "<span class='chapter-number'>5</span>  <span class='chapter-title'>Operationalization and Measurement</span>"
+    ]
+  },
+  {
+    "objectID": "chapter-05-operationalization.html#looking-ahead",
+    "href": "chapter-05-operationalization.html#looking-ahead",
+    "title": "5  Operationalization and Measurement",
+    "section": "5.12 Looking Ahead",
+    "text": "5.12 Looking Ahead\nOperationalization connects concepts to observable evidence. But a measure can be consistent without representing the concept well, or it can be relevant in theory but difficult to apply consistently. Chapter 6 focuses on reliability, validity, and measurement choices.",
+    "crumbs": [
+      "<span class='chapter-number'>5</span>  <span class='chapter-title'>Operationalization and Measurement</span>"
+    ]
+  },
+  {
+    "objectID": "chapter-05-operationalization.html#chapter-summary",
+    "href": "chapter-05-operationalization.html#chapter-summary",
+    "title": "5  Operationalization and Measurement",
+    "section": "5.13 Chapter Summary",
+    "text": "5.13 Chapter Summary\n\nOperationalization is the process of deciding how to represent a concept with observable information.\nA measure is the specific information used to represent a concept. Some researchers use indicator to refer to this idea; this book does not distinguish the terms.\nDifferent measures can represent different dimensions or meanings of the same broad concept.\nResearchers may draw on surveys, peer nominations, incident reports, administrative records, and other sources.\nClear descriptions of measures help readers understand what the evidence can and cannot show.\nThe studies of popularity, women’s-prison social organization, and camera legitimacy illustrate different ways to connect concepts with data.\nChapter 6 will examine reliability, validity, and how to evaluate measurement choices.",
+    "crumbs": [
+      "<span class='chapter-number'>5</span>  <span class='chapter-title'>Operationalization and Measurement</span>"
+    ]
+  },
+  {
+    "objectID": "chapter-05-operationalization.html#key-terms",
+    "href": "chapter-05-operationalization.html#key-terms",
+    "title": "5  Operationalization and Measurement",
+    "section": "5.14 Key Terms",
+    "text": "5.14 Key Terms\n\nConcept: An idea that researchers want to understand.\nMeasure: Specific information used to represent a concept.\nOperational definition: A study-specific explanation of how a concept will be represented with observable information.\nOperationalization: The process of connecting a concept to a measure.\nScale: A measure that combines responses to multiple related items.",
+    "crumbs": [
+      "<span class='chapter-number'>5</span>  <span class='chapter-title'>Operationalization and Measurement</span>"
+    ]
+  },
+  {
+    "objectID": "chapter-05-operationalization.html#from-a-concept-to-a-measure",
+    "href": "chapter-05-operationalization.html#from-a-concept-to-a-measure",
+    "title": "5  Operationalization and Measurement",
+    "section": "5.4 From a Concept to a Measure",
+    "text": "5.4 From a Concept to a Measure\nA concept is an idea researchers want to understand. A measure is the specific information used to represent that idea.\nFor example, if the concept is popularity, a researcher might use the number of peer friendship nominations a person receives. That count is a measure of popularity. It does not capture every possible meaning of popularity, but it provides evidence that researchers can examine.\nResearchers sometimes use the word indicator for information that represents a concept. In this book, we will use measure for this idea and will not draw a distinction between indicator and measure.\nA simple way to map the decisions is:\n\n\n\n\n\n\n\nResearch decision\nExample\n\n\n\n\nConcept\nPopularity\n\n\nOperational definition\nPopularity is a person’s position in their peer network\n\n\nMeasure\nNumber of peer friendship nominations received\n\n\n\nThe operational definition explains what the concept means for the study. The measure specifies what information will represent it.\n\n\n\n\n\n\nImportantA measure represents a concept\n\n\n\nA measure is evidence about a concept, not the concept itself. Researchers should explain why the measure fits the meaning they intend to study.",
+    "crumbs": [
+      "<span class='chapter-number'>5</span>  <span class='chapter-title'>Operationalization and Measurement</span>"
+    ]
+  },
+  {
+    "objectID": "chapter-05-operationalization.html#test-your-knowledge-choose-a-measure",
+    "href": "chapter-05-operationalization.html#test-your-knowledge-choose-a-measure",
+    "title": "5  Operationalization and Measurement",
+    "section": "5.9 Test Your Knowledge: Choose a Measure",
+    "text": "5.9 Test Your Knowledge: Choose a Measure\n\n5.9.1 The Scenario\nA researcher wants to study whether people feel connected to their neighbors.\n\n\n5.9.2 Your Task\nConsider these possible measures:\n\nhow many neighbors a person knows by name;\nhow often the person talks with neighbors;\nwhether the person believes neighbors would help in an emergency; and\nhow many neighbors the person identifies as friends.\n\n\nWhat concept is the researcher trying to understand?\nWhat does each possible measure capture?\nWhich measure or combination of measures best fits the idea of feeling connected?\nWhat part of the concept might your choice leave out?\nHow could the researcher explain the connection between the concept and the selected measure?\n\n\n\n\n\n\n\nNoteReview the answers\n\n\n\n\n\nThe concept is connection to neighbors. Knowing names, talking, expecting help, and identifying friends each capture a different aspect of connection. There is no single required answer. The researcher should choose measures that fit the study’s definition and explain what those measures represent.",
+    "crumbs": [
+      "<span class='chapter-number'>5</span>  <span class='chapter-title'>Operationalization and Measurement</span>"
+    ]
   }
 ]
