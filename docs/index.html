@@ -2,7 +2,7 @@
 <html xmlns="http://www.w3.org/1999/xhtml" lang="en" xml:lang="en"><head>
 
 <meta charset="utf-8">
-<meta name="generator" content="quarto-1.9.37">
+<meta name="generator" content="quarto-1.10.18">
 
 <meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=yes">
 
@@ -13,10 +13,13 @@
 /* Default styles provided by pandoc.
 ** See https://pandoc.org/MANUAL.html#variables-for-html for config info.
 */
-code{white-space: pre-wrap;}
 span.smallcaps{font-variant: small-caps;}
-div.columns{display: flex; gap: min(4vw, 1.5em);}
-div.column{flex: auto; overflow-x: auto;}
+div.columns{display: flex; gap: 1.5em;}
+div.column{flex: auto;}
+@media screen {
+div.columns{gap: min(4vw, 1.5em);}
+div.column{overflow-x: auto;}
+}
 div.hanging-indent{margin-left: 1.5em; text-indent: -1.5em;}
 ul.task-list{list-style: none;}
 ul.task-list li input[type="checkbox"] {
@@ -41,10 +44,10 @@ ul.task-list li input[type="checkbox"] {
 <script src="site_libs/quarto-html/tippy.umd.min.js"></script>
 <script src="site_libs/quarto-html/anchor.min.js"></script>
 <link href="site_libs/quarto-html/tippy.css" rel="stylesheet">
-<link href="site_libs/quarto-html/quarto-syntax-highlighting-7f8f88aac4f3542376d5c11b86a4c14d.css" rel="stylesheet" id="quarto-text-highlighting-styles">
+<link href="site_libs/quarto-html/quarto-syntax-highlighting-64a204ab8560d761af7679ceaba22944.css" rel="stylesheet" id="quarto-text-highlighting-styles">
 <script src="site_libs/bootstrap/bootstrap.min.js"></script>
 <link href="site_libs/bootstrap/bootstrap-icons.css" rel="stylesheet">
-<link href="site_libs/bootstrap/bootstrap-199e189dbb728026a9de99ecd9d4217b.min.css" rel="stylesheet" append-hash="true" id="quarto-bootstrap" data-mode="light">
+<link href="site_libs/bootstrap/bootstrap-2202478e21b5d5705478b75c28beab00.min.css" rel="stylesheet" append-hash="true" id="quarto-bootstrap" data-mode="light">
 <script id="quarto-search-options" type="application/json">{
   "location": "sidebar",
   "copy-button": false,
@@ -149,6 +152,36 @@ ul.task-list li input[type="checkbox"] {
 </li>
         <li class="sidebar-item">
   <div class="sidebar-item-container"> 
+  <a href="./chapter-05-operationalization.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">5</span>&nbsp; <span class="chapter-title">Operationalization and Measurement</span></span></a>
+  </div>
+</li>
+        <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./chapter-06-reliability-validity.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">6</span>&nbsp; <span class="chapter-title">Reliability, Validity, and Measurement Choices</span></span></a>
+  </div>
+</li>
+        <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./chapter-07-sampling.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">7</span>&nbsp; <span class="chapter-title">Sampling and Research Populations</span></span></a>
+  </div>
+</li>
+        <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./chapter-08-surveys.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">8</span>&nbsp; <span class="chapter-title">Survey Research and Questionnaire Design</span></span></a>
+  </div>
+</li>
+        <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./chapter-09-experiments.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">9</span>&nbsp; <span class="chapter-title">Experiments and Causal Claims</span></span></a>
+  </div>
+</li>
+        <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
   <a href="./references.html" class="sidebar-item-text sidebar-link">
  <span class="menu-text">References</span></a>
   </div>
@@ -195,29 +228,30 @@ ul.task-list li input[type="checkbox"] {
 
 <section id="preface" class="level1 unnumbered">
 <h1 class="unnumbered">Preface</h1>
-<p>Statistics is an essential part of understanding crime, justice, and the institutions created to respond to them. Claims about crime rates, disparities, program effectiveness, public opinion, and system performance all rely on data. To evaluate those claims, students need more than formulas: they need to understand where data come from, what statistical results mean, and what conclusions the evidence can support.</p>
-<p>This book was created as an accessible introduction to statistics for students of criminology and criminal justice. It emphasizes statistical reasoning, interpretation, and application. Mathematical notation and calculation are included when they help explain an idea, but the main goal is to help students use statistics thoughtfully and communicate conclusions clearly.</p>
+<p>Criminology is full of questions about people, institutions, and the conditions that shape crime and justice. How do researchers know whether a policy works? How do people develop views about the police or prison life? What can we learn from interviews, surveys, observations, or records?</p>
+<p>Answering these questions takes more than choosing a research method. Researchers must define what they want to understand, decide what evidence would help, and consider how their choices shape what they can conclude. This book introduces that process. It emphasizes asking useful questions, making research decisions carefully, and evaluating both the strengths and limits of the evidence.</p>
+<p>The book uses examples from criminological research, including studies by the author and collaborators. These examples are not recipes to copy. They offer opportunities to see how researchers make decisions and how different decisions can produce different kinds of evidence.</p>
 <section id="what-this-book-covers" class="level2">
 <h2 class="anchored" data-anchor-id="what-this-book-covers">What This Book Covers</h2>
-<p>The book is organized in three parts. <strong>Part I: Understanding and Describing Data</strong> introduces the foundations of statistical reasoning. It examines how questions become data, how concepts are measured, and how distributions can be organized and displayed. It also introduces measures of central tendency and variation, which summarize what is typical in a distribution and how much observations differ from one another.</p>
-<p><strong>Part II: Statistical Inference</strong> explains how researchers use samples to learn about larger populations. It introduces probability, the normal distribution, sampling distributions, estimation, confidence intervals, and hypothesis testing. The final chapters apply these ideas using the <em>t</em> distribution to evaluate one mean and to compare two means.</p>
-<p><strong>Part III: Examining Relationships</strong> turns from individual variables and group means to relationships between variables. It introduces bivariate tables and conditional proportions, uses the chi-square test to evaluate relationships between categorical variables, and uses scatterplots and correlation to examine relationships between quantitative variables.</p>
-<p>Together, the three parts move from describing the data we have, to evaluating what a sample may tell us about a broader population, to examining how variables are related. Throughout the book, examples are drawn from criminal justice settings so that statistical ideas remain connected to substantive questions.</p>
+<p>The book is organized in two parts. <strong>Part I: Build the Question</strong> develops a researchable question and clarifies what it means. It considers the purpose of a study, the theory and units of analysis, the relationships and concepts in a question, and how concepts can be defined and measured. It then examines how researchers evaluate measures and decide which people or cases to study.</p>
+<p><strong>Part II: Examine the Question</strong> considers how researchers investigate questions using different methods. It covers surveys, experiments, quasi-experiments, interviews and focus groups, field observation, content analysis, and mixed methods. The final chapter brings these approaches together and considers how different methods can answer the same question in different ways.</p>
+<p>Together, the parts move from developing a question to choosing and evaluating ways to investigate it. The book emphasizes that methods are not interchangeable. Each method makes some kinds of evidence easier to collect and others harder to obtain. The method a researcher chooses shapes what can be learned and what remains uncertain.</p>
 </section>
 <section id="how-to-use-this-book" class="level2">
 <h2 class="anchored" data-anchor-id="how-to-use-this-book">How to Use This Book</h2>
 <p>The chapters build on one another, so they are best read in order. As you work through each chapter:</p>
 <ul>
 <li>Begin with the opening question and learning objectives. They identify the main ideas you should be able to explain or apply.</li>
-<li>Work through the examples rather than reading past them. Pause before each solution and try to determine what you would do next.</li>
-<li>Use the <strong>Check Your Understanding</strong> questions to make sure the central ideas are clear before continuing.</li>
-<li>Complete the <strong>Test Your Knowledge</strong> exercises without looking at the answers first. The answer explanations are designed to help you identify and correct misunderstandings.</li>
-<li>Use the <strong>Data Investigation</strong> activities to practice connecting statistical concepts to real data and research decisions.</li>
-<li>Review the chapter summary and key terms before moving on. If a term is unfamiliar, return to the section where it was introduced.</li>
+<li>Follow the roadmap to see how the chapter connects to the larger research process.</li>
+<li>Work through the examples rather than reading past them. Pause to consider what decision a researcher faces and what you would do next.</li>
+<li>Use the <strong>Check Your Understanding</strong> questions to revisit important ideas.</li>
+<li>Complete the <strong>Test Your Knowledge</strong> exercises before looking at the answers.</li>
+<li>Use the <strong>Data Investigation</strong> activities to practice reading research papers and evaluating researchers’ decisions.</li>
+<li>Return to your <strong>Methods Portfolio</strong> as you develop one criminological question through a series of short milestones.</li>
+<li>Review the chapter summary and key terms before moving on.</li>
 </ul>
-<p>The appendices provide the standard normal, <em>t</em>, and chi-square tables used in Parts II and III. You do not need to memorize these tables. Instead, practice identifying the correct table, locating the appropriate value, and explaining how that value contributes to a statistical conclusion.</p>
-<p>Statistics becomes easier through repeated practice. Focus first on the question being asked, the meaning of the variables, and the conclusion the analysis is intended to support. Calculations matter, but a correct calculation is useful only when it is paired with careful interpretation.</p>
-<p>The aim of this book is not simply to teach a collection of statistical procedures. It is to help you become a more careful reader, user, and evaluator of evidence in criminology and criminal justice.</p>
+<p>Research methods are learned through practice. As you read, pay attention not only to what researchers did, but also to why they made those choices and how those choices affect their conclusions. A method is useful when it fits the question and when researchers are clear about what its evidence can—and cannot—show.</p>
+<p>The aim of this book is to help you become a more careful reader and evaluator of criminological research, and a more thoughtful designer of research of your own.</p>
 
 
 </section>

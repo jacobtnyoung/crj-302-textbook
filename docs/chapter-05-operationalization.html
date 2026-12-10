@@ -174,6 +174,18 @@ ul.task-list li input[type="checkbox"] {
 </li>
         <li class="sidebar-item">
   <div class="sidebar-item-container"> 
+  <a href="./chapter-08-surveys.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">8</span>&nbsp; <span class="chapter-title">Survey Research and Questionnaire Design</span></span></a>
+  </div>
+</li>
+        <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./chapter-09-experiments.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">9</span>&nbsp; <span class="chapter-title">Experiments and Causal Claims</span></span></a>
+  </div>
+</li>
+        <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
   <a href="./references.html" class="sidebar-item-text sidebar-link">
  <span class="menu-text">References</span></a>
   </div>
@@ -267,6 +279,15 @@ ul.task-list li input[type="checkbox"] {
 <p>In this chapter, we move from defining concepts to deciding how to represent them with evidence.</p>
 <div class="chapter-05">
 <style>
+/* Increase roadmap text size in rendered HTML */
+.mermaid .nodeLabel,
+.mermaid .nodeLabel p,
+.mermaid .cluster-label,
+.mermaid .cluster-label span {
+  font-size: 20px !important;
+  line-height: 1.2 !important;
+}
+
 /* Highlight the current chapter */
 .chapter-01 .step01 rect, .chapter-01 .step01 polygon,
 .chapter-02 .step02 rect, .chapter-02 .step02 polygon,
@@ -281,9 +302,7 @@ ul.task-list li input[type="checkbox"] {
 .chapter-11 .step11 rect, .chapter-11 .step11 polygon,
 .chapter-12 .step12 rect, .chapter-12 .step12 polygon,
 .chapter-13 .step13 rect, .chapter-13 .step13 polygon,
-.chapter-14 .step14 rect, .chapter-14 .step14 polygon,
-.chapter-15 .step15 rect, .chapter-15 .step15 polygon,
-.chapter-16 .step16 rect, .chapter-16 .step16 polygon {
+.chapter-14 .step14 rect, .chapter-14 .step14 polygon {
   fill: #f8dfa0 !important;
   stroke: #8a5a00 !important;
   stroke-width: 2px !important;
@@ -302,9 +321,7 @@ ul.task-list li input[type="checkbox"] {
 .chapter-11 .step11 .nodeLabel,
 .chapter-12 .step12 .nodeLabel,
 .chapter-13 .step13 .nodeLabel,
-.chapter-14 .step14 .nodeLabel,
-.chapter-15 .step15 .nodeLabel,
-.chapter-16 .step16 .nodeLabel {
+.chapter-14 .step14 .nodeLabel {
   color: #3f2b00 !important;
 }
 </style>
@@ -313,7 +330,8 @@ ul.task-list li input[type="checkbox"] {
 <div>
 <p></p><figure class="figure"><p></p>
 <div>
-<pre class="mermaid mermaid-js">flowchart TD
+<pre class="mermaid mermaid-js">%%{init: {"themeVariables": {"fontSize": "20px"}}}%%
+flowchart TD
     A["An observation or problem"] --&gt; B["1. Research questions and&lt;br/&gt;scientific inquiry"]
 
     subgraph P1["Part I: Build the question"]
@@ -327,25 +345,13 @@ ul.task-list li input[type="checkbox"] {
 
     subgraph P2["Part II: Examine the question"]
         direction LR
-        I["Study the same question&lt;br/&gt;using different methods"]
-
-        I --&gt; J["8. Surveys and&lt;br/&gt;questionnaire design"]
-        I --&gt; K["9. Experiments and&lt;br/&gt;causal claims"]
-        I --&gt; L["10. Quasi-experiments and&lt;br/&gt;evaluation research"]
-        I --&gt; M["11. Interviews and&lt;br/&gt;focus groups"]
-        I --&gt; N["12. Field observation"]
-        I --&gt; O["13. Administrative and&lt;br/&gt;secondary data"]
-        I --&gt; P["14. Content analysis&lt;br/&gt;and coding"]
-        I --&gt; Q["15. Mixed methods"]
-
-        J --&gt; R["16. Compare methods&lt;br/&gt;and synthesize evidence"]
-        K --&gt; R
-        L --&gt; R
-        M --&gt; R
-        N --&gt; R
-        O --&gt; R
-        P --&gt; R
-        Q --&gt; R
+        J["8. Survey research&lt;br/&gt;and questionnaires"] ~~~
+        K["9. Experiments&lt;br/&gt;and causal claims"] ~~~
+        L["10. Quasi-experiments&lt;br/&gt;and evaluation"] ~~~
+        M["11. Interviews and&lt;br/&gt;focus groups"] ~~~
+        N["12. Field observation"] ~~~
+        O["13. Content analysis&lt;br/&gt;and coding"] ~~~
+        P["14. Mixed methods"]
     end
 
     B --&gt; P1
@@ -368,8 +374,6 @@ ul.task-list li input[type="checkbox"] {
     classDef step12 fill:#ffffff,stroke:#8292a2,stroke-width:1px,color:#1b2e40;
     classDef step13 fill:#ffffff,stroke:#8292a2,stroke-width:1px,color:#1b2e40;
     classDef step14 fill:#ffffff,stroke:#8292a2,stroke-width:1px,color:#1b2e40;
-    classDef step15 fill:#ffffff,stroke:#8292a2,stroke-width:1px,color:#1b2e40;
-    classDef step16 fill:#ffffff,stroke:#8292a2,stroke-width:1px,color:#1b2e40;
 
     class A,T endpoint;
     class B step01;
@@ -386,9 +390,6 @@ ul.task-list li input[type="checkbox"] {
     class N step12;
     class O step13;
     class P step14;
-    class Q step15;
-    class R step16;
-    class I stage;
 
     style P1 fill:#f4f7fa,stroke:#52677a,stroke-width:1.5px,color:#1b2e40;
     style P2 fill:#f4f7fa,stroke:#52677a,stroke-width:1.5px,color:#1b2e40;
